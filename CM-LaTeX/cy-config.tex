@@ -1,0 +1,85 @@
+% cy-config.tex
+
+%------------------------------------------------------------------------------
+% Font setup 
+%------------------------------------------------------------------------------
+\usepackage{fontspec}
+
+% Set main font to Inclusive Sans (or a fallback)
+\setsansfont[
+    Path = ./fonts/Inclusive-Sans/static/,
+    Extension = .ttf,
+    UprightFont = InclusiveSans-Regular,
+    BoldFont = InclusiveSans-Bold,
+    ItalicFont = InclusiveSans-Italic,
+    BoldItalicFont = InclusiveSans-BoldItalic
+]{InclusiveSans}
+
+
+% Set title font to Neue Machina (or a fallback)
+\newfontfamily\titlefont{NeueMachina}[
+    Path = fonts/neue-machina/, % Only if fonts are not system-installed
+    Extension = .otf,
+    UprightFont = NeueMachina-Regular,
+    BoldFont = NeueMachina-Ultrabold
+]
+
+% Set fonts for Beamer elements
+\setbeamerfont{title}{family={\titlefont}, size=\Large}
+\setbeamerfont{frametitle}{family={\titlefont}, size=\large}
+\setbeamerfont{structure}{family={\titlefont}, size=\normalsize}
+
+% Use sans-serif for everything
+\usefonttheme{professionalfonts}
+
+%------------------------------------------------------------------------------
+% Pictures and images setup
+%------------------------------------------------------------------------------
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+
+
+% Custom command for images with borders
+\newcommand{\borderimage}[2][]{%
+    \begin{tikzpicture}
+        \node[draw=notquiteblack, line width=0.5pt, inner sep=0pt] {\includegraphics[#1]{#2}};
+    \end{tikzpicture}%
+}
+
+% Use the ensai logo, except on the first page 
+\logo{%
+    \only<2->{\includegraphics[height=.1in]{figs/ensai.png}}%
+}
+
+
+\AtBeginSection{
+  \begin{frame}[plain,noframenumbering]
+      \sectionpage
+  \end{frame}
+
+
+\AtBeginSubsection{
+  \begin{frame}[plain,noframenumbering]
+    \subsectionpage
+  \end{frame}
+}
+}
+
+% \proscons{<pros items>}{<cons items>}
+% Small two-column "Pros / Cons" blocks, to place just before \end{frame}.
+% Each argument is a list of \item entries, e.g.
+%   \proscons{\item Free labels \item Easy to automate}{\item Fragile \item Legal grey area}
+\newcommand{\proscons}[2]{%
+  \vfill
+  \begin{columns}[T,onlytextwidth]
+    \column{0.48\textwidth}
+      \begin{block}{Pros}
+        \small\begin{itemize}#1\end{itemize}
+      \end{block}
+    \column{0.48\textwidth}
+      \begin{block}{Cons}
+        \small\begin{itemize}#2\end{itemize}
+      \end{block}
+  \end{columns}%
+}

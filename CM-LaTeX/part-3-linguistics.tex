@@ -1,0 +1,610 @@
+
+% ======================================================================
+\section{Linguistics: basic aspects}
+
+
+% ----------------------------------------------------------------------
+\subsection{Morphemes, lexemes and the levels of language}
+
+\begin{frame}{Language : a complex multilevel process}
+  % Levels of language
+  \begin{itemize}
+  \item Phonological
+  \item Graphical
+  \item Lexical and morphological
+  \item Syntactic
+  \item Semantic
+  \item Pragmatic
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Phonological \& graphical}
+  % Phonology and graphemes
+  \textbf{Phonology} : the sounds and the way they are organized
+
+\vspace{2em}
+
+  \textbf{Grapheme} : a depiction associated with a sound or sets of sounds
+\end{frame}
+
+\begin{frame}{Lexical \& morphological}
+  % Lexical and morphological levels
+  \textbf{Lexical} : the "words" used, having intrinsic meaning
+
+\vspace{2em}
+
+  \textbf{Morphological} : the forms the words take in a sentence to carry meaning
+\end{frame}
+
+\begin{frame}{To word or not to word}
+  % Why not use "word"
+  Sentences, tokens, sub-tokens... why not WORD ?
+  \begin{itemize}
+  \item is too broad
+  \item covers many different levels of meaning : surface and sign
+  \item does not reach consensus among linguists
+  \item does not allow us to talk specifically about one aspect (semantic, syntactic or pragmatic) of language
+  \end{itemize}
+ 
+  In NLP we discuss tokens. \\
+  In linguistics, we discuss.... many many things.
+\end{frame}
+
+\begin{frame}{So what "word" do we use ?}
+  % Lexicology
+  Lexicology : inventory and classification of the usages of "words"
+  \begin{itemize}
+  \item lexical unit $\simeq$ entry in a lexicon or dictionary
+  \item existence of many forms: love, loves, loving, loved, etc.
+  \item categories of lexical units: noun, verb, adjective, preposition, etc.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{So what "word" do we use ?}
+  % Morphology
+  Morphology = process of the formation of "words"
+  \begin{itemize}
+  \item inflection: gender, plural, conjugation, etc. (no category change)
+    \begin{itemize}
+    \item[] love $\rightarrow$ loved, loves, love'.
+    \end{itemize}
+  \item derivation: new lexeme derived from existing ones (category change)
+    \begin{itemize}
+    \item[] happy $\rightarrow$ happiness, happening
+    \end{itemize}
+  \item composition: combination/concatenation of forms
+    \begin{itemize}
+    \item[] can opener, neural network, pomme de terre
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{So instead of word....}
+  % Terminology
+  \begin{itemize}
+    \item \textcolor{accent2}{Token} : a graphical string, with no meaning ("computer text")
+    \item \textcolor{accent2}{Lexeme} : a unit of meaning, a concept, object or thing that exists independently of its forms.  Comes with forms (signifier), its meaning (signified), a part-of-speech (grammatical category), and usually is present in a dictionary through its lemma.
+    \item \textcolor{accent2}{Form / wordform} : all the morphological forms of a single lexeme
+    \item \textcolor{accent2}{Morpheme} : smallest unit of form that carries meaning or grammatical function.
+    \item \textcolor{accent2}{Lexicon} : sum of all lexemes of a language
+    \item \textcolor{accent2}{Lemma} : canonical form of a lexeme
+    \item \textcolor{accent2}{Stem} : "root", morphological part of the word responsible for the lexical meaning
+    \item \textcolor{accent2}{Part-of-speech} : category of lexical items that have similar grammatical properties
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{Lemmatization, stemming and POS tagging}
+  % Lemmatization, stemming, POS tagging
+  \begin{block}{Stemming}
+    wordform $\rightarrow$ stem (usually morphological analysis)
+  \end{block}
+  \begin{block}{POS tagging}
+    wordform (token) $\rightarrow$ POS tag
+  \end{block}
+  \begin{block}{Lemmatizing}
+    wordform (token)  $\rightarrow$ token + POS tag $\rightarrow$ lemma
+  \end{block}
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Semantics vs. the rest: the story of context}
+
+\begin{frame}{Language is complex}
+  % Complexity of language interpretation
+  Implicit knowledge and common sense in (human) language interpretation :
+  \begin{itemize}
+  \item ``Obvious'' interpretation (anaphora/coreference resolution)
+      \begin{itemize}
+      \item She ordered a beer to the waitress. Then she left without paying.
+      \item The professor sent the pupil to the principal because
+        \begin{itemize}
+        \item he was throwing pellets
+        \item he wanted peace
+        \item he wanted to see him
+        \end{itemize}
+      \end{itemize}
+  \item Metaphor, metonymy
+      \begin{itemize}
+      \item you're a black sheep, you have her ear, the room applauded
+      \end{itemize}
+  \item Common sense knowledge
+      \begin{itemize}
+      \item I read an article on the accident in the newspaper.
+      \item I read an article on the accident in the metro.
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Syntactic vs semantic vs pragmatic : semiotics}
+  % Syntax, semantics, pragmatics
+  \begin{itemize}
+    \item \textcolor{accent2}{Syntax} : how to put the word together to make "correct" sentences
+    \item \textcolor{accent2}{Semantics} : how these sentences impart meaning
+    \item \textcolor{accent2}{Pragmatics} : how people use these sentences to communicate
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{All levels are strongly intricated}
+
+  \begin{block}{Ex: I saw her duck.}
+    \begin{itemize}
+      \item \textbf{Phonological:} the sounds \ipa{/aɪ/ /sɔː/ /hɜːr/ /dʌk/}
+      \item \textbf{Graphical:} tokenized as “I / saw / her / duck”
+      \item \textbf{Lexical/Morphological:} “saw” = past tense verb; “duck” could be noun or verb; “her” = pronoun
+      \item \textbf{Syntactic:} subject = “I”, verb = “saw”, object = “her duck”
+      \item \textbf{Semantic:} possible meanings:
+        \begin{itemize}
+          \item I observed the bird that belongs to her.
+          \item I observed her quickly lower her head to avoid something.
+        \end{itemize}
+      \item \textbf{Pragmatic:} The intended meaning depends on context (pond → bird; flying ball → movement).
+    \end{itemize}
+  \end{block}
+
+\end{frame}
+
+\begin{frame}{All levels are strongly intricated}
+
+  \begin{block}{Ex 2: I read that book.}
+    \begin{itemize}
+      \item \textbf{Phonology:} \ipa{/riːd/} vs \ipa{/rɛd/}
+      \item \textbf{Pragmatics:} context clarifies tense, syntax, and therefore semantics.
+    \end{itemize}
+  \end{block}
+
+\end{frame}
+
+\begin{frame}{Semantics}
+  % Semantics
+  \begin{columns}
+    \begin{column}{0.8\textwidth}
+      Semantics : beyond NLP \\
+      No commonly adopted framework :
+      \begin{itemize}
+      \item predicate and description logics
+      \item abstract meaning representation (AMR)
+      \item semantic networks
+      \item role semantics, frame semantics
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.2\textwidth}
+      \includegraphics[width=\textwidth]{figs/semnet.eps}
+    \end{column}
+  \end{columns}
+  \vspace{2em}
+  \begin{columns}
+    \begin{column}[t]{0.3\textwidth}
+      AMR \\
+      \ttfamily
+      (w / want-01 \\
+      :arg0 (b / boy) \\
+      :arg1 (g / go-01 :arg0 b))
+    \end{column}
+    \begin{column}[t]{0.7\textwidth}
+      First-order/predicate logic \\
+      \small
+      \begin{eqnarray*}
+        \exists w,b,g : \operatorname{instance}(w, \operatorname{want\_01}) \wedge \operatorname{instance}(g, \operatorname{go\_01}) \\
+        \wedge \operatorname{instance}(w, \operatorname{boy}) \wedge \operatorname{arg0}(w,b) \\
+        \wedge \operatorname{arg1}(w,g) \wedge \operatorname{arg0}(g,b)
+      \end{eqnarray*}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Semantics}
+  % Lexical semantics
+  However many ways and resources for \textbf{lexical} semantics (i.e., representing meaning of words)
+  \begin{itemize}
+    \item co-occurrence and compositionality
+    \item word nets
+    \item frame semantics (FrameNet)
+    \item distributional semantics (more on that later !)
+  \end{itemize}
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Grammar: parsing}
+
+\begin{frame}{Representing the syntactic level}
+  % Parsing
+  \textbf{Parsing}: show the sentence structure.\\
+  Based on the principles and constraints that govern the combination of words into grammatically correct sentences.
+  \vspace{2em}
+  \begin{columns}
+    \begin{column}[b]{0.5\textwidth}
+      \includegraphics[width=\textwidth]{figs/constituency-parse.eps}
+      constituency parse\\
+      phrase structure grammar
+    \end{column}
+    \begin{column}[b]{0.5\textwidth}
+      \includegraphics[width=\textwidth]{figs/dependency-parse.eps}
+      dependency parse\\
+      dependency grammar
+    \end{column}
+  \end{columns}
+  \vspace{3em}
+  \tiny{Illustration borrowed from \href{https://github.com/kobikun/wiki/wiki/Syntactic-Parsing}{byeong il, ko's course}}
+\end{frame}
+
+\begin{frame}[fragile]{Grammatical parsing in practice}
+  % Parsing tools
+  Many tools for dependency parsing: MALT, Stanford CoreNLP, spaCy, etc.
+  \vspace{2em}
+
+  \includegraphics[width=0.6\textwidth]{figs/dependency-parse-fr.eps}
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Grammar: why tag ?}
+
+\begin{frame}{Tagging solves (almost) everything}
+  % Tagging
+  Many NLP tasks can be seen as \textbf{tagging} = assigning a unique tag to each token of an utterance.
+  \begin{itemize}
+  \item \textbf{Sentence boundary detection} = predict if the word ends a sentence
+    \begin{center}
+      \begin{tabular}{cccccccc}
+        The & cat & is & black & The & dog & is & brown \\
+        0 & 0 & 0 & 1 & 0 & 0 & 0 & 1
+      \end{tabular}
+    \end{center}
+  \item \textbf{Part-of-speech tagging}
+    \begin{center}
+      \begin{tabular}{ccccccc}
+        The & cat & drinks & milk \\
+        DET & NOUN & VERB & NOUN
+      \end{tabular}
+    \end{center}
+  \item \textbf{Dependency parsing}
+    \begin{center}
+      \begin{tabular}{ccccccc}
+        The & cat & drinks & milk \\
+        DET & NSUBJ & ROOT & OBJ
+      \end{tabular}
+    \end{center}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Tagging solves (almost) everything illustrated}
+  % Tagging example
+  \begin{center}
+    \includegraphics[width=\textwidth]{figs/spacy-tagging-example.eps}
+  \end{center}
+\end{frame}
+
+\begin{frame}{Tagging solves (almost) everything: the IOB trick}
+  % IOB trick
+  \begin{itemize}
+
+ \item The \textbf{IBO trick} relies on three special tags
+      \begin{itemize}
+      \item[B] beginning of event
+      \item[I] inside event
+      \item[O] outside event
+      \end{itemize}
+  \item generalizes to variety of tasks (chunking, slot filling, parsing), can also tag spans and perform semantic role labeling
+
+\vspace{0.5em}
+
+    {\small
+    \hspace*{-1.5em} % shift to the left
+    \begin{tabular}{ccccccc}
+      Je & veux & un & resto & italien & à & Rennes \\
+      O & O & O & B-WHAT & I-WHAT & O & B-WHERE \\
+    \end{tabular}
+    }
+\vspace{0.5em}
+  \item \textbf{entity detection}: predict if within an entity or not
+
+\vspace{0.5em}
+
+    {\small % make font smaller
+    \hspace*{-3em} % shift to the left
+    \begin{tabular}{cccccccc}
+      \`A & Marseille & Jean-Claude & Gaudin & est & \'elu & depuis & 1995 \\
+      O & B & B & I & O & O & O & B \\
+      O & B-LOC & B-NP & I & O & O & O & B-TIME
+    \end{tabular}
+    }
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{POS Tagging for Downstream Tasks}
+
+  {\small
+  \begin{tabular}{cccccccc}
+    The & quick & brown & fox & jumps & over & the & dog \\
+    DET & ADJ & ADJ & NOUN & VERB & ADP & DET & NOUN \\
+  \end{tabular}
+  }
+\vspace{2em}
+  \begin{itemize}
+      \item \textbf{Stop word removal}: drop function words  
+            (DET, ADP → remove “The”, “over”, “the”)  
+      \item \textbf{Syntactic filtering}: keep only specific classes  
+            (keep ADJ + NOUN → “quick brown fox dog”)  
+      \item \textbf{Meaning-bearing units}: extract content words  
+            (ADJ, NOUN, VERB → “quick brown fox jumps dog”)  
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Other types of tagging}
+
+  \begin{itemize}
+\item \textbf{Chunking}: extract multi-word units  
+
+\vspace{1em}
+    {\small
+    \begin{tabular}{cccccc}
+      a & fast & neural & network & model & works \\
+      B-NP & I-NP & I-NP & I-NP & I-NP & B-VP \\
+    \end{tabular}
+}
+
+  \vspace{0.7em}
+  \item \textbf{Shallow semantic role hints} (with IOB)  
+
+\vspace{1em}
+    {\small
+    \begin{tabular}{ccccccc}
+      John & gave & Mary & a & book & yesterday & . \\
+      B-AGENT & O & B-RECIP & O & B-PATIENT & B-TIME & O \\
+    \end{tabular}
+    }
+  \end{itemize}
+
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Grammar: where tags come from}
+
+\begin{frame}{\href{https://www.ling.upenn.edu/courses/Fall_2003/ling001/penn_treebank_pos.html}{Penn Treebank Tagset (POS)}}
+
+  One of the most influential \textbf{human-annotated} corpora in NLP.  Its POS tagset (45 tags) trained generations of taggers (HMMs, CRFs, RNNs).
+
+  \begin{itemize}
+    \item \textbf{Fine-grained English POS}: NN, NNS, NNP, VB, VBD, VBZ, PRP, DT, IN, ...
+    \item \textbf{Used for}: POS tagging, syntactic parsing, training classical taggers.
+    \item \textbf{Still influential}: many modern datasets map to or derive from PTB tags.
+  \end{itemize}
+
+  \vspace{0.5em}
+  {\small
+  Example:  
+  The /DT quick /JJ brown /JJ fox /NN jumps /VBZ over /IN the /DT dog /NN
+  }
+
+\end{frame}
+
+\begin{frame}{\href{https://nlp.stanford.edu/software/tagger.shtml}{Stanford Tagsets}}
+
+  Stanford CoreNLP built on top of PTB and introduced widely-used  dependency labels and variants of POS tagsets.
+
+  \begin{itemize}
+    \item \textbf{POS Tagset}: largely PTB-compatible, with some additions.
+    \item \textbf{Dependency labels}: nsubj, dobj, amod, advmod, compound, ...
+    \item \textbf{Applications}: dependency parsing, constituency parsing, NER pipelines.
+    \item \textbf{Models}: trained using supervised ML (CRFs → neural parsers).
+  \end{itemize}
+
+  \vspace{0.5em}
+  {\small
+  Example (dependencies):  
+  nsubj(jumps, fox), det(fox, The), amod(fox, quick), obl(jumps, dog)
+  }
+
+\end{frame}
+
+\begin{frame}{\href{https://universaldependencies.org/u/pos/}{Universal Dependencies: UPOS vs XPOS}}
+
+  Universal Dependencies (UD) provides cross-linguistic standards  for POS, morphology, and dependency parsing.
+
+  \begin{itemize}
+    \item \textbf{UPOS}: 17 universal coarse POS tags  
+          (NOUN, VERB, ADJ, ADV, PRON, ADP, AUX, DET, ...)
+    \item \textbf{XPOS}: language-specific fine-grained tags  
+          (e.g., PTB tags for English; rich detailed tags for other languages)
+    \item \textbf{Human-annotated corpora}: foundation for modern neural taggers  
+          (BiLSTMs, transformers, spaCy, Stanza, HuggingFace models)
+    \item \textbf{Resource}: \url{}
+  \end{itemize}
+
+  \vspace{0.5em}
+  {\small
+  Example (English UD):  
+  The /DET dog /NOUN runs /VERB quickly /ADV
+  }
+
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Grammar: modeling approaches, from rules to neural nets}
+
+\begin{frame}{Rule-Based Tagging}
+
+  Tagging is performed using hand-written linguistic
+  rules, lexicons, and pattern-matching (e.g., suffix rules, word lists).
+  Historically the first approach to POS tagging.
+
+  \begin{center}
+    \includegraphics[width=0.7\textwidth]{figs/brill.jpg} % download from Wikipedia
+  \end{center}
+
+  {\small Source: Brill (1995), Transformation-Based Error-Driven Learning}.
+\end{frame}
+
+\begin{frame}{Hidden Markov Models for Tagging}
+
+ Tags form a Markov chain and each tag emits words with some probability.  
+ Predict the best tag sequence using Viterbi decoding.
+
+  \begin{center}
+    \includegraphics[width=0.65\textwidth]{figs/hmm-pos.png} % HMM diagram
+  \end{center}
+
+  {\small Source: Kupiec (1992).}
+\end{frame}
+
+\begin{frame}{Maximum Entropy Markov Models}
+
+Discriminative model predicting  $P(y_t \mid y_{t-1}, x)$ using rich features.  
+Fixes HMM limitations but suffers from label bias.
+
+  \begin{center}
+    \includegraphics[width=0.55\textwidth]{figs/memm.png} % Stanford MEMM graphic
+  \end{center}
+
+  {\small Source: McCallum, Freitag \& Pereira (2000).}
+\end{frame}
+
+\begin{frame}{Conditional Random Fields}
+
+Globally normalized discriminative model for sequence labeling.  
+Avoids label bias by modeling the whole tag sequence jointly.
+
+  \begin{center}
+    \includegraphics[width=0.65\textwidth]{figs/crf-chains.png}
+  \end{center}
+
+  {\small Zidouni, Azeddine \& Rosset, Sophie \& Glotin, Hervé. (2010). Efficient combined approach for named entity recognition in spoken language. }
+\end{frame}
+
+\begin{frame}{Recurrent neural network tagging}
+  % RNN tagging
+  Predict at each position $t$ the distribution probability over the
+  set of tags from the hidden state $h_t$
+
+\vspace{1em}
+
+      \begin{tabular}{ll}
+        Embedding layer  & $x_t = C(w_t)$ \\
+        Merging layer & $\tilde{x}_t = c_t + h_{t-1}$ \\
+        State prediction & $h_t = \sigma(U \tilde{x}_t)$ \\
+        %Output prediction & $\widehat{y}_t = \operatorname{softmax}(V h_t)$
+      \end{tabular}
+
+  \begin{center}
+    \includegraphics[width=0.7\textwidth]{figs/rnn-pos-tag.eps}
+  \end{center}
+\end{frame}
+
+\begin{frame}{Recurrent neural network tagging}
+  % RNN tagging maths
+  \begin{columns}
+    \begin{column}{0.6\textwidth}
+      \begin{tabular}{ll}
+        Output prediction & $\widehat{y}_t = \operatorname{softmax}(V h_t)$  \\
+  {\bf Decision at step $t$}: $\displaystyle \hat{c}_t = \arg\max_i \widehat{y}_t(i)$
+      \end{tabular}
+    \end{column}
+    \begin{column}{0.4\textwidth}
+      \begin{center}
+        \includegraphics[width=\textwidth]{figs/rnn-h-to-dist.eps}
+      \end{center}
+    \end{column}
+  \end{columns}
+\vspace{2em}
+  {\bf Objective function for training} is categorical cross-entropy
+  \[
+  J(\theta=\{C,U,V\}) = -\sum_{i=1}^N \sum_{t=1}^{T_i} \sum_{j=1}^{|C|} \delta_{(y_t^{(i)} = j)} \ln(\widehat{y}_t^{(i)}(i))
+  \]
+  where $y^{(i)}_t$ is the actual label (among $|C|$ labels) for the t-th token of training sample $i$
+\end{frame}
+
+\begin{frame}{Bidirectional RNN tagging}
+  % BiRNN tagging
+  \begin{center}
+    \includegraphics[width=0.75\textwidth]{figs/birnn-tagging.eps}
+  \end{center}
+  \begin{itemize}
+  \item $h_i$: summary of sequence up to position $i$
+  \item $h_i'$: summary of from position $i$
+  \item $h_i + h_i'$: representation of $w_i$ in the context of the sentence
+  \end{itemize}
+\end{frame}
+
+%\begin{frame}{Hierarchical RNN Tagging}
+%
+%  % Hierarchical RNN tagging
+%\begin{columns}
+%\begin{column}{0.5\textwidth}
+%Use a hierarchy of RNNs to capture multiple levels of information:
+%  \begin{itemize}
+%    \item \textbf{Character or subword RNN:} morphology and internal word structure.
+%    \item \textbf{Token-level RNN:} , context across the sentence.
+%    \item \textbf{Prediction level:} richer representations that combine character + word context.
+%  \end{itemize}
+%\end{column}
+%\begin{column}{0.5\textwidth}
+%  \begin{center}
+%    \includegraphics[width=1.1\textwidth]{figs/hrnn-tagging.eps}
+%  \end{center}
+%\end{column}
+%\end{columns}
+%
+% % \vspace{0.3em}
+%  %{\small Example applications: POS tagging, NER, morphologically rich languages.}
+%\end{frame}
+
+\begin{frame}{Neural Approaches to Tagging}
+
+Modern taggers use embeddings, CNNs/BiLSTMs or 
+  transformer encoders, often with a CRF decoder.  
+ End-to-end learning from annotated corpora (PTB, UD).
+
+  \begin{center}
+    \includegraphics[width=0.7\textwidth]{figs/bilstm-crf.png}
+  \end{center}
+
+  {\small Ji et al. (2019). A hybrid approach for named entity recognition in Chinese electronic medical record.}
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Application: simplifying text for an RL model}
+
+% Notes: Application: simplifier pour modele RL (phrase / txt en CM interactif) + kahoot
+\begin{frame}{TBD: Application: simplify a sentence / text for an RL model (interactive)}
+  \centering
+  \vfill
+  {\Huge TBD}
+  \vfill
+\end{frame}
+
+
+% ======================================================================
+% Supplementary Material
+% ======================================================================
+%\section{Supplementary Material}
+%
+%% ----------------------------------------------------------------------
+%\begin{frame}{TO BE CREATED: Advanced Parsing (for Part 4)}
+%  % Advanced parsing
+%\end{frame}

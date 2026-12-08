@@ -1,0 +1,2173 @@
+
+% ======================================================================
+\section{Language data}
+
+
+% ----------------------------------------------------------------------
+\subsection{Language data in the wild}
+
+\begin{frame}[fragile]{You do not want to play with raw text}
+  % Example of raw text
+  \small{[extract from CLS corpus: review polarity classification task]}
+  \begin{lstlisting}[breaklines=true,basicstyle=\footnotesize]
+  I got this as both a book and an audio file.  I had waited to read it and was surprised by both the enthusiasm of the content and its author, but also by how he snuck in some odd biblically unsound thoughts (e.g., I gasped when he suggested Christ went to Hell...what Bible passage evidences this?).
+  I agree with how he suggests the enemy is out to deceive us and keep us asleep...but wonder if I go further how much more Eldredge will slip in of his own peculiar biblical misintrepretations.  Where were his editors when this was being written?  Why take sensible good sections and mar them with oddities?
+  I havent read all the reviews here but as one of those "conservatives" frequently mentioned in them I have to admit I may not even finish this book for fear of what else Eldredge has slipped up on.
+  I did appreciate his story about Daniel and the "delayed" angel...but am left wondering if I need go deeper into researching that as possible
+  misintepretation  too.
+  \end{lstlisting}
+\end{frame}
+
+\begin{frame}[fragile]{...at all}
+  % Example of Twitter text
+  \small{[extract from carblaca/twitter-sentiment-analysis]}
+  \begin{lstlisting}[breaklines=true]
+  @fa6ami86 so happy that salman won. btw the 14sec clip is truely a teaser
+  @phantompoptart .......oops.... I guess I'm kinda out of it.... Blonde moment -blushes- epic fail
+  @bradleyjp decidedly undecided. Depends on the situation. When I'm out with the people I'll be in Chicago with? Maybe.
+  Just grabbed some bagels from Panera for everyone at wk. It's Brittany's last day
+  AHH i'm so HAPPY. I just found my ipod. God is sooo good to me!
+  Hoping for a better day today. Yesterday was fine until I passed out at my desk, fell off chair, and carpet burned my forehead.
+  @poepiandzegiant oops just saw you said hello! Hi there
+  att workkk dyinggg to get the fxckkkkk outt
+  \end{lstlisting}
+\end{frame}
+
+
+\begin{frame}{Tokenization: a crucial step at the graphical level}
+  % Importance of tokenization
+  Tokenization : breaking a text into sentences and sentences into tokens
+  \begin{itemize}
+  \item punctuation marks and spaces
+  \item a huge lot of rules and exceptions
+  \item some arbitrary decisions and a lot of linguists screaming at each other
+  \end{itemize}
+  Our usage of language is not always consistent = headache:
+  \begin{itemize}
+  \item j'ai $\rightarrow$ j' + ai vs/. aujourd'hui $\rightarrow$ aujourd'hui
+  \item 31/12/2019 $\rightarrow$ 31/12/2019 vs/. 31 décembre 2019
+  \item quotation marks?
+  \item parenthesis?
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Tokenization in practice}
+  % Tokenization tools
+  Tokenization has some hassles :
+  \begin{itemize}
+  \item May overlap with lexical and morphological analysis (but not necessarily)
+  \item Language-dependent
+  \item Painfully complex
+  \item Few existing robust tools available
+  \end{itemize}
+  \vspace{2em}
+  \begin{columns}
+    \begin{column}{0.5\textwidth}
+      Stanford: \url{https://nlp.stanford.edu/software/tokenizer.html} \\
+      \vspace{1em}
+      NLTK: \url{http://www.nltk.org/api/nltk.tokenize.html}
+    \end{column}
+    \begin{column}{0.5\textwidth}
+      spaCy: \url{https://spacy.io/api/tokenizer}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}[fragile]{Tokenization in practice}
+  % Example of tokenization
+  \begin{lstlisting}[breaklines=true]
+  "This is an example of a well-thought sentence. This is the 2nd sentence. And for 2€, I add another sentence."
+  \end{lstlisting}%
+\end{frame}
+
+\begin{frame}[fragile]{Sub-word tokenization}
+  % Sub-word tokenization
+\begin{itemize}
+\item Make use of statistical artefacts on sub-parts of tokens. 
+
+\item Sub-parts based on the frequency of occurrence of sub-strings in large amount of data.
+ 
+\item A symbol-based optimization  = not derived from any formal linguistic paradigm
+\end{itemize}
+  \begin{columns}
+    \begin{column}{0.6\textwidth}
+      \begin{itemize}
+      \item byte pair encoding (BPE)
+        \begin{itemize}
+        \item[] $\rightarrow$ used in GPT-3
+        \end{itemize}
+      \item WordPiece
+        \begin{itemize}
+        \item[] $\rightarrow$ used in BERT
+        \end{itemize}
+      \item Unigram / SentencePiece
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.4\textwidth}
+      \ttfamily
+      aaabdaaabac\\
+      AabdAabac\\
+      A=aa\\
+      ABdABac\\
+      A=aa B=ab\\
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}[fragile]{Sub-tokenization in practice}
+  % Example of sub-tokenization
+  \begin{lstlisting}[breaklines=true]
+  "This is an example of a well-thought sentence. This is the 2nd sentence. And for 2€, I add another sentence."
+  \end{lstlisting}%
+\end{frame}
+
+\begin{frame}[fragile]{Popular NLP Frameworks: Tokenization Examples}
+
+\begin{block}{spaCy}
+\begin{lstlisting}[language=Python]
+import spacy
+nlp = spacy.load("en_core_web_sm")
+doc = nlp("I saw her duck.")
+tokens = [token.text for token in doc]
+print(tokens)
+# Output: ['I', 'saw', 'her', 'duck', '.']
+\end{lstlisting}
+\end{block}
+\end{frame}
+
+\begin{frame}[fragile]{Popular NLP Frameworks: Tokenization Examples}
+\begin{block}{NLTK}
+\begin{lstlisting}[language=Python]
+import nltk
+from nltk.tokenize import word_tokenize
+nltk.download('punkt')
+tokens = word_tokenize("I saw her duck.")
+print(tokens)
+# Output: ['I', 'saw', 'her', 'duck', '.']
+\end{lstlisting}
+\end{block}
+\end{frame}
+
+\begin{frame}[fragile]{Popular NLP Frameworks: Tokenization Examples}
+\begin{block}{StanfordNLP / Stanza}
+\begin{lstlisting}[language=Python]
+import stanza
+stanza.download('en')
+nlp = stanza.Pipeline('en')
+doc = nlp("I saw her duck.")
+tokens = [word.text for sent in doc.sentences for word in sent.words]
+print(tokens)
+# Output: ['I', 'saw', 'her', 'duck', '.']
+\end{lstlisting}
+\end{block}
+\end{frame}
+
+\begin{frame}[fragile]{Popular NLP Frameworks: Tokenization Examples}
+\begin{block}{Gensim}
+\begin{lstlisting}[language=Python]
+from gensim.utils import simple_preprocess
+tokens = simple_preprocess("I saw her duck.")
+print(tokens)
+# Output: ['i', 'saw', 'her', 'duck']
+\end{lstlisting}
+\end{block}
+\end{frame}
+
+
+\begin{frame}{Representing "words"}
+
+\begin{center}
+ {\Huge\bfseries\textcolor{accent2}{But words are not only tokens\,?}}
+ \end{center}
+  \pause
+  \vspace{1.5em}
+  A ``word'' carries:
+  \begin{itemize}%[<+->]
+  \item A graphical representation (token)
+  \item A meaning
+  \item Many different morpological/inflected forms (wordforms), with a "standardized" one (lemma)
+  \item Its "correct" use in grammar
+  \item Cultural context and heritage
+  \end{itemize}
+  \vspace{2em}
+\end{frame}
+
+
+\begin{frame}{Representing "words"}
+  So how to represent all that with math/a computer ?
+  \vspace{2em}
+  \begin{enumerate}
+  \item The symbolic approach
+  \item The statistical approach
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{Disclaimer}
+  % Representation vs language modelling
+Representating language may be done done for different purposes:
+\begin{itemize}
+\item To solve a task (email classification, extraction of emotion, etc.)
+\item To model a language as a system (text generation, grammar "rulebook", understand how the language and its semantics work)
+\end{itemize}
+\vspace{2em}
+This part focuses on the \textbf{task-oriented} representation of language 
+\end{frame}
+
+% ----------------------------------------------------------------------
+\subsection{The symbolic approach}
+
+\begin{frame}{As strings of characters}
+  % Strings of characters
+  Representing the wordform as the corresponding string of characters (token)
+  \begin{itemize}
+  \item easy to implement
+  \item efficient comparison : hash lookup tables %(fixed vocabulary)
+  \item symbolic representations for statistical models %are practical for statistical models and meaning
+  \end{itemize}
+  \vspace{2em}
+\begin{columns}
+\begin{column}{0.8\textwidth}
+  Heavy reliance on formal grammars (Chomsky), ontologies or handwritten rules.
+\end{column}
+\begin{column}{0.2\textwidth}
+\includegraphics[width=\textwidth]{figs/chomsky.jpg}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{As strings of characters}
+  % Limitations of strings
+  But poor semantic information %in the wordform representation
+
+\vspace{1em}
+  \begin{itemize}
+  \item compare semantic relations ? %hard to encode semantic relations with binary comparison
+    \begin{itemize}
+    \item motorbike $\ne$ motorcycle %in the wordform domain
+    \item matrix of semantic relations : costly
+    \end{itemize}
+  \item relate inflected forms ?
+    \begin{itemize}
+    \item run $\ne$ running $\ne$ ran in the wordform domain
+    \item lemma : lose semantics on inflection
+    \end{itemize}
+  \item{polysemy ?}
+  \begin{itemize}
+  \item "I drove fast" vs "He drove me crazy" vs "We drove the enemy off"
+  \item maintain constellations of meanings
+  \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Adding semantics with lexicons and semantic networks}
+  % Lexicons and semantic networks
+  \href{https://wordnet.princeton.edu}{WordNet}
+  \begin{itemize}
+  \item more than 100k+ nouns, 20k+ adjectives, 10k+ verbs
+  \item grouped into sets of cognitive synonyms (synsets), interlinked with semantic and lexical relations
+  \end{itemize}
+  \href{https://github.com/aesuli/sentiwordnet}{ SentiWordNet}
+  \begin{itemize}
+  \item annotation of WordNet synsets with sentiment cues
+  \item positivity, negativity, objectivity
+  \end{itemize}
+  \href{https://framenet.icsi.berkeley.edu/fndrupal}{FrameNet}
+  \begin{itemize}
+  \item about 13k word senses, 1.2k frames
+  \item mostly verbs with semantic roles
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Quick zoom on WordNet}
+  % WordNet structure
+  \begin{columns}
+    \begin{column}[b]{0.6\textwidth}
+      \includegraphics[width=\textwidth]{figs/wordnet-struct.eps}
+      (a) WordNet structure
+    \end{column}
+    \begin{column}[b]{0.5\textwidth}
+      \includegraphics[width=\textwidth]{figs/wordnet1.eps}
+      (a) WordNet browser
+    \end{column}
+  \end{columns}
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsubsection{Counting: documents as bags of words}
+
+
+
+\begin{frame}{Representing documents: what for?}
+  % Document representation
+  Documents can be (almost) everything ... that contains text
+  \begin{itemize}
+    \item book, chapter, paragraph, etc.
+    \item newspaper/web article
+    \item tweet, blog or facebook post
+  \end{itemize}
+
+\vspace{2em}
+
+  %often based on the bag hypothesis = order of words does not matter
+  %might implement selection of relevant terms
+\end{frame}
+
+
+\begin{frame}[fragile]{Bag-of-Words}
+
+
+\begin{center}
+\begin{tabular}{c|c||ccccc} \hline
+Doc & Class & love & eat & Paul & Virginie & I \\ \hline\hline
+1 & love & 5 & 0 & 1 & 1 & 5 \\
+2 & love & 3 & 0 & 0 & 0 & 4 \\
+3 & food & 0 & 2 & 0 & 1 & 5 \\
+4 & food & 2 & 2 & 0 & 0 & 3 \\ \hline
+\end{tabular}
+\end{center}
+ Documents as a \textbf{fixed-dimension feature vector}.\\
+ Used then for:
+  \begin{itemize}
+    \item topic classification
+    \item polarity and sentiment detection
+    \item comparison of documents (information retrieval)
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Explicit bag-of-words: the vector space model}
+  % Bag-of-words
+  \begin{center}
+    \begin{columns}
+      \begin{column}{0.07\textwidth}
+        \includegraphics[height=1.2cm]{figs/idea.eps}
+      \end{column}
+      \begin{column}{0.8\textwidth}
+        Assign a weight to each possible word in a fixed-size vocabulary according to its appearance in the document
+      \end{column}
+    \end{columns}
+  \end{center}
+  \centerline{\includegraphics[width=\textwidth]{figs/bow-principle.eps}}
+\end{frame}
+
+\begin{frame}{BoW: choosing and weighting tokens/words}
+  % BoW weighting
+  Step 1. Selection of terms for the vocabulary
+  \begin{itemize}
+    \item tokenization and normalization
+    \item lemmatization, stemming ... or none
+    \item selection of relevant terms
+      \begin{itemize}
+        \item frequency, POS (NVA), stop lists
+        \item might be crucial (retrieval) ... or not (classification)
+      \end{itemize}
+  \end{itemize}
+\vspace{1em}
+  Step 2. Assignement of weights for each token
+  \begin{itemize}
+    \item binary indicator $\delta(w,d)$
+    \item number of occurrences $n(w,d)$ of word $w$ in document $d$
+    \item frequency of occurrence $n(w,d) / \sum_{v \in V} n(v,d)$
+      \begin{itemize}
+        \item $\Rightarrow$ issue with frequent words, typically non-informative function words
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{The TF-IDF weighting scheme}
+  % TF-IDF
+  TF-IDF combines local and global weighting to give more importance to informative words:
+  \[
+  f(w,d) = 
+    \underbrace{\frac{n(w,d)}{\sum_{v \in V} n(v,d)}}_{\text{term frequency (TF)}} 
+    \cdot 
+    \underbrace{\log\frac{N}{|\{d' \in D : w \in d'\}|}}_{\text{inverse document frequency (IDF)}}
+  \]
+  where \(D\) is a collection of \(N\) documents.  
+
+  \(\Rightarrow\) TF-IDF can be extended in multiple ways, mixing local weight (TF), global weight (IDF), and normalization.
+\end{frame}
+
+\begin{frame}[fragile]{TF-IDF example: Document table}
+\begin{center}
+\begin{tabular}{c|c||ccccc} \hline
+Doc & Class & love & eat & Paul & Virginie & I \\ \hline\hline
+1 & love & 5 & 0 & 1 & 1 & 5 \\
+2 & love & 3 & 0 & 0 & 0 & 4 \\
+3 & food & 0 & 2 & 0 & 1 & 5 \\
+4 & food & 2 & 2 & 0 & 0 & 3 \\ \hline
+\end{tabular}
+\end{center}
+
+Example calculations for word "love" in document 1:
+
+\[
+\begin{aligned}
+\text{TF}(\text{love}, d_1) &= 5/12 \simeq 0.417 \\
+\text{IDF}(\text{love}) &= \log(4/3) \simeq 0.125 \\
+\text{TF-IDF} &= 0.417 \cdot 0.125 \simeq 0.052
+\end{aligned}
+\]
+\end{frame}
+
+\begin{frame}[fragile]{TF-IDF matrix}
+\begin{center}
+\begin{tabular}{|c|c|cccc|} \hline
+ & idf & doc1 & doc2 & doc3 & doc4 \\ \hline
+$n_d$ & & 12 & 7 & 8 & 7 \\ \hline
+love & 0.125 & 0.052 & 0.054 & 0 & 0.036 \\
+eat & 0.301 & 0 & 0 & 0.077 & 0.089 \\
+Paul & 0.602 & 0.050 & 0 & 0 & 0 \\
+Virginie & 0.301 & 0.025 & 0 & 0.038 & 0 \\
+I & 0 & 0 & 0 & 0 & 0 \\ \hline
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}{Vector geometry in NLP}
+
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\includegraphics[width=\textwidth]{figs/cosine_similarity.png}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+\textbf{Typical distance metric in the Euclidian space.}
+\[
+\cos(\theta) = \frac{\mathbf{u}\cdot\mathbf{v}}{\|\mathbf{u}\|\|\mathbf{v}\|}
+\]
+\medskip
+Measures similarity between words or sentence embeddings.
+\end{column}
+\end{columns}
+
+\end{frame}
+
+\begin{frame}{From TF-IDF to a vector space}
+A TF-IDF representation implicitly defines a geometric space:
+
+\begin{itemize}
+  \item each word in the vocabulary = one dimension
+  \item each document = a vector of TF-IDF weights
+  \item document $d$ is represented as:
+  \[
+  \mathbf{x}_d = (f(w_1,d), f(w_2,d), \dots, f(w_{|V|},d)) \in \mathbb{R}^{|V|}
+  \]
+\end{itemize}
+
+\center
+ \includegraphics[width=0.8\textwidth]{figs/vsm-ir.eps} 
+
+%\vspace{0.3em}
+% \tiny{borrowed from Tonny Kwon's blog}
+
+\end{frame}
+
+\begin{frame}{The vector space model}
+  % Vector space model
+  \begin{columns}
+    \begin{column}{0.4\textwidth}
+      Documents are represented in a vector space over which we can define a metric to : 
+    \end{column}
+    \begin{column}{0.6\textwidth}
+
+\begin{itemize}
+  \item measure similarity (dot product, cosine)
+  \item measure distance ($\ell^2$, etc.)
+  \item search, cluster, and classify documents
+\end{itemize}
+    \end{column}
+  \end{columns}
+
+\vspace{2em}
+  \begin{tabular}{ll}
+$\ell^2$ norm & $||x - y|| = \sqrt{\sum_i (x_i - y_i)^2}$ \\
+dot product & $x \cdot y = \sum_i x_i y_i$ \\
+cosine & $\operatorname{cosine}(x,y) = \frac{x \cdot y}{||x|| \; ||y||}$
+  \end{tabular}
+\end{frame}
+
+\begin{frame}{The vector space model in classification}
+  % Classification
+  All flavors of \textbf{feature-based classifiers} can be used with the bag-of-word representation, e.g.,
+  \begin{columns}
+    \begin{column}{0.7\textwidth}
+      \begin{itemize}
+        \item \textbf{k-nearest neighbors} in the vector space
+        \item \textbf{logistic regression}
+          \[
+          p(c|d) = \frac{1}{1 + \exp\left(\alpha_0 + \sum_{w \in d}\alpha_w f(w,d)\right)}
+          \]
+        \item \textbf{support vector machines}
+          \[
+          \widehat{c} = \operatorname{sign}\left(\sum_{w \in V} \alpha_w f(w,d) - \alpha_0\right)
+          \]
+        \item feed-forward \textbf{neural nets}
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.3\textwidth}
+      \includegraphics[width=\textwidth]{figs/nn-classif.eps}
+      \tiny \textcopyright  Antti Ajanki
+      \includegraphics[width=\textwidth]{figs/svm.eps}
+      \tiny \textcopyright  Larhmam
+    \end{column}
+  \end{columns}
+  %Note: Not limited to binary classification obviously!
+\end{frame}
+
+\begin{frame}{Problems of the BoW model}
+  % Latent representations
+  Some of the downsides of the BoW approach
+  \begin{itemize}
+    \item no ordering of words
+    \item very sparse representation, high dimension
+    \item distributional semantics is absent (cat $\ne$ kitty)
+    \item cannot compare documents with no words in common
+    \item ignores all and any structure of discourse ("not good" vs "good" very close)
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Latent variable variants of the BoW model}
+  % Latent representations
+If only we could \textbf{capture the underlying process} for choice of words :
+\begin{itemize}
+\item to reduce the representation space
+\item to find the latent semantic structure, the "topics" with a certain lexical field around them
+\item to model dependencies/relationships between occurences of words
+\end{itemize}
+
+\vspace{2em}
+And we can ! Two famous methods :
+  \begin{enumerate}
+    \item \textbf{Latent semantic indexing} with PCA/SVD = reduce dimensionality, find underlying topic
+    \item \textbf{Latent Dirichlet allocation} = same, but probabilistic and add Bayes
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{LSI : shrink the BoW matrix}
+  % Latent Semantic Indexing / SVD
+BoW vectors are sparse and high-dimensional. \\
+
+Compress them into a \textbf{smaller, dense space} that captures the main “directions” of variation (often interpreted as latent topics).\\
+
+\vspace{2em}
+
+ Starting from the term-document matrix $X \in \mathbb{R}^{|V| \times |D|}$ built from BoW or tf-idf weights, we apply SVD:
+  \[
+  X \approx U_k \Sigma_k V_k^\top
+  \]
+  where $k \ll |V|, |D|$ is the chosen latent dimension.
+\end{frame}
+
+\begin{frame}{LSI : shrink the BoW matrix}
+  \vspace{0.3cm}
+  Interpretation:
+  \begin{itemize}
+    \item SVD finds a low-rank approximation of $X$
+    \item $U_k$ = latent directions for words  = semantic axes
+    \item $V_k$ = coordinates of documents in the latent/semantic space
+  \end{itemize}
+
+  \vspace{0.2cm}
+  Intuition:
+  \begin{itemize}
+    \item similar contexts end up \textbf{close in the latent space}, even if they do not share the same tokens
+    \item uncover hidden “topics” as continuous factors
+    \item only algebra : no assumption is made
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{LDA : BoW as samples from a soft mixture of topics}
+  % Latent Dirichlet Allocation
+A probabilistic, generative Bayesian model of documents. \\
+\vspace{2em}
+Pretend the BoW counts are samples, coming from an \textbf{underlying probabilistic process}:
+ \begin{itemize}
+    \item each document is a mixture of $K$ latent topics
+    \item each topic is a distribution over words = clusters of co-occuring words
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{LDA : BoW as samples from a soft mixture of topics}
+  Generative story for a document $d$:
+  \begin{enumerate}
+    \item draw topic proportions $\theta_d \sim \text{Dirichlet}(\alpha)$
+    \item for each word position $i$:
+      \begin{enumerate}
+        \item choose a topic $z_i \sim \text{Multinomial}(\theta_d)$
+        \item choose the word $w_i \sim \phi_{z_i}$ where $\phi_k \sim \text{Dirichlet}(\beta)$
+      \end{enumerate}
+  \end{enumerate}
+
+  \vspace{0.2cm}
+  Intuition:
+  \begin{itemize}
+    \item topics = clusters of semantically related words
+    \item interpretable latent factors (topics)
+    \item find low-dimensional topic vectors
+
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Utimate limit of BoW}
+  But we still suffer from two major issues:
+  \begin{itemize}
+    \item words are considered independent samples
+    \item word order is ignored
+  \end{itemize}
+
+We lost the sequential nature of language
+\end{frame}
+% ----------------------------------------------------------------------
+\subsection{Counting: n-gram language models}
+
+
+\begin{frame}{Language models: what for?}
+  Define a \textbf{probability distribution over
+  sentences} from a vocabulary $V$.
+
+  \medskip
+\[
+\begin{aligned}
+P(\text{This sentence is very likely}) \;? \\
+P(\text{Sentence this not very likely is}) \;?
+\end{aligned}
+\]
+\end{frame}
+
+\begin{frame}{Language models: uses}
+\begin{columns}[T] % T = top alignment
+
+\begin{column}{0.48\textwidth}
+  \textbf{Understanding \& disambiguation}
+
+  \medskip
+  \begin{itemize}
+    \item language identification
+    \item speech recognition
+    \item machine translation
+  \end{itemize}
+
+  \medskip
+  Examples:
+  \begin{itemize}
+    \item \textit{They're going to their house over there}
+    \item \textit{avocat} $\rightarrow$ lawyer vs. avocado
+  \end{itemize}
+\end{column}
+
+\begin{column}{0.48\textwidth}
+  \textbf{Prediction}
+
+  \medskip
+  \begin{itemize}
+    \item spell checking
+    \item language generation
+  \end{itemize}
+
+  \vspace{3.5em}
+  Examples:
+  \begin{itemize}
+    \item[] $\rightarrow$ une baguette de \textbf{?????}
+    \item[] $\rightarrow$ Jean aime \textbf{????}
+  \end{itemize}
+\end{column}
+
+\end{columns}
+\end{frame}
+
+\begin{frame}{Possible models}
+  \medskip
+Probabilistic grammar
+	\begin{itemize}
+	\item[$\rightarrow$] powerful but too complex and not robust
+	\end{itemize}
+\textbf{N-gram and neural models}
+	\begin{itemize}
+	\item[$\rightarrow$] basic but robust and efficient
+	\end{itemize}
+
+  \medskip
+  $\Longrightarrow$ Assign a (non-zero) probability to any word occurrence \\
+  given the previous and/or following words.
+\end{frame}
+
+\begin{frame}{First step: define the vocabulary {\small (already discussed)}}
+  % Vocabulary
+  \textbf{Define the vocabulary $V$} over which the probability distribution over sentences is
+  defined. Not a trivial task !
+\vspace{2em}
+  \begin{itemize}
+  \item $k$ most frequent words/tokens in a corpus ${\cal C}$
+    \begin{itemize}
+    \item $\longrightarrow$ approx. $k^n$ parameters for a n-gram LM!
+    \item $k$ typically in the range 64k - 200k in practice
+    \end{itemize}
+  \item optimize tokenization to improve coverage
+    \begin{itemize}
+    \item[] $\longrightarrow$ URLs, numbers, units and other weird things
+    \item[] $\longrightarrow$ hyphens (-) and apostrophe (') ---  prud'homme, d', l', s'
+    \item[] $\longrightarrow$ locutions --- ad\_hoc, il\_y\_a, c'\_est\_\`a\_dire, c'\_est
+    \item[] $\longrightarrow$ remove punctuation marks, quotes, etc.
+    \end{itemize}
+  \item open {\it vs}\/. closed vocabulary LM: the <unk> trick
+  \item sub-word tokens (e.g., BPE, WordPiece)
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Why is sentence probability an issue?}
+\[
+\begin{aligned}
+P(&\text{Alex loves Taylor who loves Lindsey}) = \\
+& P(\text{Alex}) 
+\times P(\text{loves} \mid \text{Alex}) \\
+& \times P(\text{Taylor} \mid \text{Alex loves}) \\
+& \times P(\text{who} \mid \text{Alex loves Taylor}) \\
+& \times P(\text{loves} \mid \text{Alex loves Taylor who}) \\
+& \times P(\text{Lindsey} \mid \text{Alex loves Taylor who loves})
+\end{aligned}
+\]
+
+\medskip
+
+Use approximations of the {\em history} to simplify probability computation:
+\[
+P(w_i \mid \underbrace{w_{i-1} \dots w_1}_{\text{history}})
+\simeq 
+P(w_i \mid \underbrace{f(w_{i-1} \dots w_1)}_{h(w_i)})
+\]
+
+\end{frame}
+
+
+
+\begin{frame}{Sequences \& the Markov assumption}
+
+\begin{columns}[T] % top-aligned
+\begin{column}{0.5\textwidth}
+\includegraphics[width=0.8\textwidth]{figs/Markov-Chains-in-NLP.png}
+
+\vspace{0.8em}
+
+\includegraphics[width=0.8\textwidth]{figs/hidden-markov-chain.png}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+\textbf{Markov property: The future depends on the immediate past.}
+\[
+P(x_t \mid x_1,\ldots,x_{t-1}) \approx P(x_t \mid x_{t-1})
+\]
+\end{column}
+\end{columns}
+\end{frame}
+
+
+
+
+\begin{frame}{The n-gram approximation}
+% N-gram formula
+\[
+P[w_i \mid w_1, \dots, w_{i-1}] \doteq 
+P[w_i \mid \underbrace{w_{i-n+1}, \dots, w_{i-1}}_{\text{$n-1$ words}}]
+\]
+\medskip
+\[
+P(\text{Alex loves Taylor who loves Lindsey}) =
+\]
+
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\textbf{Bigram $(n=2)$:}
+\[
+\begin{aligned}
+& P(\text{Alex}) \times \\
+& P(\text{loves} \mid \text{Alex}) \times \\
+& P(\text{Taylor} \mid \text{\textcolor{gray}{Alex} loves}) \times \\
+& P(\text{who} \mid \text{\textcolor{gray}{loves Taylor}}) \times \\
+& P(\text{loves} \mid \text{\textcolor{gray}{Taylor who}}) \times \\
+& P(\text{Lindsey} \mid \text{\textcolor{gray}{who loves}})
+\end{aligned}
+\]
+\end{column}
+
+\begin{column}{0.5\textwidth}
+\textbf{Trigram $(n=3)$:}
+\[
+\begin{aligned}
+& P(\text{Alex}) \times \\
+& P(\text{loves} \mid \text{Alex}) \times \\
+& P(\text{Taylor} \mid \text{Alex loves}) \times \\
+& P(\text{who} \mid \text{\textcolor{gray}{Alex} loves Taylor}) \times \\
+& P(\text{loves} \mid \text{\textcolor{gray}{loves} Taylor who}) \times \\
+& P(\text{Lindsey} \mid \text{\textcolor{gray}{Taylor who} loves})
+\end{aligned}
+\]
+\end{column}
+\end{columns}
+
+\end{frame}
+
+
+
+\begin{frame}{From the computer point of view: a set of tables...}
+  % N-gram tables
+  Nothing but a  \textbf{set of distribution tables over
+    words in $V$} for each possible history.
+  \begin{center}
+    \begin{tabular}{ll}
+      $\epsilon$ &  \includegraphics[width=0.6\textwidth,height=1.3cm]{figs/distrib1.eps} \\
+      Jean & \includegraphics[width=0.6\textwidth,height=1.3cm]{figs/distrib2.eps} \\
+      Jean aime &  \includegraphics[width=0.6\textwidth,height=1.3cm]{figs/distrib3.eps} \\
+    \end{tabular}
+  \end{center}
+\end{frame}
+
+\begin{frame}{... or a stochastic graph}
+  % Stochastic graph
+  \begin{columns}
+    \begin{column}{0.5\textwidth}
+      % Table view (left column)
+      \centering
+      \begin{tabular}{|lll|} \hline
+        h & w & p \\ \hline
+        $\epsilon$ & a & 0.2 \\
+        $\epsilon$ & b & 0.7 \\
+        $\epsilon$ & c & 0.1 \\
+        \hline
+      \end{tabular}
+      \quad
+      \begin{tabular}{|lll|} \hline
+        h & w & p \\ \hline
+        a & a & 0.1 \\
+        a & b & 0.3 \\
+        a & c & 0.6 \\
+        \hline
+      \end{tabular}
+
+      \vspace{1em}
+
+      \begin{tabular}{|lll|} \hline
+        h & w & p \\ \hline
+        b & a & 0.6 \\
+        b & b & 0.1 \\
+        b & c & 0.3 \\
+        \hline
+      \end{tabular}
+      \quad
+      \begin{tabular}{|lll|} \hline
+        h & w & p \\ \hline
+        c & a & 0.2 \\
+        c & b & 0.4 \\
+        c & c & 0.4 \\
+        \hline
+      \end{tabular}
+
+      \vspace{1em}
+      table view
+    \end{column}
+    \begin{column}{0.5\textwidth}
+      % Graph view (right column)
+      \centering
+      \includegraphics[width=0.9\textwidth]{figs/graph3.eps}
+      \vspace{1em}
+      \centerline{graph view}
+    \end{column}
+  \end{columns}
+
+ \[
+\begin{aligned}
+P[abaca] &= P[a] \times P[b \mid a] \times P[a \mid b] \times P[c \mid a] \times P[a \mid c] \\
+         &= 0.2 \times 0.3 \times 0.6 \times 0.6 \times 0.2 = 0.00432
+\end{aligned}
+\]
+
+\end{frame}
+%https://www.tidytextmining.com/ngrams
+
+
+
+
+\begin{frame}{Text generation with ngram models}
+  % Text generation
+  Sampling from the distributions $P[w|h]$, where each new sample changes the history.
+  For example, with a trigram model:
+  \begin{itemize}
+  \item choose initial word $w_1$ according to the distribution $P[u|\epsilon]$
+  \item choose next word $w_2$ according to $P[u|w_1]$
+  \item for $i=3$ to the number of words you want
+  \item[] ~~~~~ choose $w_i$ according to $P[w_i|w_{i-2}w_{i-1}]$
+  \item end for
+  \end{itemize}
+  Similar to a random walk in the LM graph ... but not very useful indeed
+\end{frame}
+
+\begin{frame}{Markov approximation of language}
+  % Markov approximation
+  \begin{itemize}
+  \item {\bf Order 1}: representing and speedily is an \\
+      good apt or come can different natural here he the a in came the \\
+      to of to expert gray come to furnishes the line message had be t
+
+  \item {\bf Order 2}:  the head and in frontal\\
+      attack on an english writer that the character of this point is\\
+      therefore another method for the letters that the time of who\\
+      ever told the problem for an unexpeted
+  \end{itemize}
+  \centerline{\tiny [courtesy of F. Coste]}
+\end{frame}
+
+%\begin{frame}{The principle of discounting}
+%  % Discounting
+%  Borrow probability mass from observed events,
+%  pretending they were observed less than they actually were,
+%  and redistribute the probability mass to unobserved events (as cleverly as possible)
+%  \begin{itemize}
+%  \item Laplace smoothing \textcolor{gray}{(aka add-one)}: $c^*(hw) = c(hw) + 1$
+%    \[
+%    P[w|h] = \frac{c(hw) + 1}{\displaystyle \sum_{v \in V} \left( c(hv) + 1 \right)} = \frac{c(hw) + 1}{c(h) + |V|}
+%    \]
+%  \item absolute discounting $\rightarrow$ same as Laplace but subtractive
+%    \[
+%    P[w|h] \propto \max(c(hw) - \delta, 0) / \sum_u c(uw)
+%    \]
+%  \item Kneser-Ney discounting
+%    \begin{itemize}
+%    \item[$\rightarrow$] refinement of absolute discounting where $\delta$ depends on $h$
+%    \end{itemize}
+%  \item Good-Turing discounting (unseen events get probability $n_1/N$)
+%    \[
+%    c^*(hw) = (c(hw) + 1) \frac{n_{c(hw)+1}}{n_{c(hw)}} \enspace , \text{where } n_r = \# \text{ of ngrams occurring } r \text{ times}
+%    \]
+%  \end{itemize}
+%\end{frame}
+
+
+\begin{frame}{Estimation: the theory}
+  % Estimation theory
+  From a (large) corpus of sentences ${\cal C} =
+  \{S_1,\ldots,S_n\}$, estimate the set of probabilities $P[w|h] \;
+  \forall h,w$ so that they reflect the reality of the data. \\
+
+  Maximum likelihood estimation given by
+  \[
+  P_{\operatorname{\tiny ML}}[w|h] = \frac{C(hw)}{C(h)} = \frac{C(hw)}{\displaystyle \sum_{v \in V} C(hv)} = \frac{\text{ \# times you see hw}}{\text{\# times you see h}}
+  \]
+For a bigram model, the solution comes from the maximization of
+  \[
+  \ln P[{\cal C}] = \sum_{i=1}^n \ln P[S_i] = \sum_{i=1}^n \left( \ln\left(P[w_1^i|\epsilon]\right) + \sum_{k=2}^{n_i} \ln \left(P[w_k^i|w_{k-1}^i]\right) \right)
+  \]
+  with the constraints that  $\forall v \in V$ we have $\displaystyle \sum_{w \in V} P[w|v] = 1$.
+\end{frame}
+
+\begin{frame}{Estimation: a toy example}
+
+\centerline{\textcolor{red}{\tiny [borrowed from F. Yvon]}}
+
+\medskip
+\textbf{Corpus:}
+\[
+\text{Sequence 1: } 0\ 1\ 1\ 0\ 1\ 1\ 1\ 1\ 0\ 1\ 1\ 1\ 1\ 1\ 0
+\]
+\[
+\text{Sequence 2: } 1\ 1\ 0\ 1\ 1\ 1\ 0\ 0\ 1\ 1\ 1\ 0\ 1\ 0\ 1\ 1\ 1
+\]
+
+\medskip
+\textbf{Estimated counts and probabilities:}
+
+\begin{center}
+\begin{tabular}{|l|r|r||l|}
+\hline
+\textbf{n-gram} & \textbf{Count} & \textbf{Count} & \textbf{Estimated Probability} \\
+                 & \textbf{0}     & \textbf{1}     & \\ \hline
+Unigrams         & 9  & 23 & $p(0)=9/32, \ p(1)=23/32$ \\ \hline
+Bigrams          & 0 1: 7 & 1 1: 15 & $p(1|0)=7/8, \ p(0|0)=1/8$ \\
+                 & 0 0: 1 & 1 0: 7  & $p(0|1)=7/22, \ p(1|1)=15/22$ \\ \hline
+Trigrams         & 0 1 1: 6 & 1 1 0: 6 & $p(1|01)=6/7, \ p(0|01)=1/7$ \\
+                 & 0 1 0: 1 & 1 1 1: 8 & $\ldots$ \\
+                 & 0 0 1: 1 & 1 0 1: 5 & \\
+                 &          & 1 0 0: 1 & \\ \hline
+\end{tabular}
+\end{center}
+
+\medskip
+\textbf{Explanation:}  
+- Each bit sequence is treated as a “word” in the corpus.  
+- The table shows counts for unigrams, bigrams, and trigrams.  
+- Probabilities are estimated from counts: \(p(w|h) = c(hw)/c(h)\).  
+
+\end{frame}
+
+
+
+\begin{frame}{Issues with this vision}
+
+\proscons{\item Easy to estimate with MLE \item Nice theoretical framing \item Notion of language model \item Use in downstream tasks}{\item One missing n-gram destroys the sequence's probability => smoothing \item Semantics is still MIA \item No memory past the n-1 word}
+
+\end{frame}
+
+%% ----------------------------------------------------------------------
+%\begin{frame}{Estimation: Zipf still sucks}
+%  % Zipf's law in estimation
+%    \renewcommand{\arraystretch}{0.9}
+%    \begin{center}
+%      \begin{tabular}{|ll|r|r|r|} \hline
+%        \multicolumn{2}{|l|}{Size of corpus} & $10^6$ & $4\times10^6$ & $3.9\times 10^7$ \\ \hline
+%        \multicolumn{2}{|l|}{\# Phrases}       &  37 831 &        187 892 &          1 611 571 \\
+%        \multicolumn{2}{|l|}{\# Mots}          & 892 333 &       4 472 827 &         38 532 518 \\ \hline
+%        Unigrammes & Total                   & 892 333 &       4 472 827 &         38532518 \\
+%        & Distincts               &  17 189 &         19 725 &            19 981 \\
+%        & Singletons              &   2 465 &           235 &                0 \\ \hline
+%        Bigrammes  & Total                   & 892 333 &       4 472 827 &         38 532 518 \\
+%        & Distincts               & 285 692 &        875 497 &          3 500 633 \\
+%        & Singletons              & 199 493 &        565 549 &          2 046 462 \\ \hline
+%        Trigrammes & Total                   & 854502 &       4283935 &         36920518 \\
+%        & Distincts               & 587 985 &       2 370 914 &         1 4039 536 \\
+%        & Singletons              & 510 043 &       1 963 267 &         10 987 166 \\ \hline
+%      \end{tabular}
+%    \end{center}
+%    \renewcommand{\arraystretch}{1}
+%\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Vectorizing words and documents}
+
+\begin{frame}[fragile]{Distributional semantics}
+  % Distributional semantics
+
+  \texttt{[...] the parts of a language do not occur arbitrarily to each other: each element occurs in certain positions relative to certain other elements.}\\
+\vspace{1em}
+  Zellig S. Harris, Distributional structure, in Word, 10(23):146–162, 1954
+
+  \vspace{3em}
+
+
+  \texttt{You should know a word by the company it keeps.}\\
+\vspace{1em}
+  J. R. Firth, A synopsis of linguistic theory 1930-1955 in Studies, in Linguistic Analysis, 1–32, 1957
+\end{frame}
+
+\begin{frame}{Distributional semantics}
+  % Contextual representation
+  Words are represented by the \textbf{context} in which they appear.
+  \vspace{2em}
+  \begin{columns}
+    \begin{column}{0.4\textwidth}
+      The dog barked in the park. \\
+      The owner of the dog put him on the leash since he barked. \\
+    \end{column}
+    \begin{column}{0.6\textwidth}
+      \includegraphics[width=\textwidth]{figs/context.eps}
+    \end{column}
+  \end{columns}
+  \vspace{3em}
+  A large cumbersome matrix, but at least \textbf{we have semantics now}.
+\end{frame}
+
+\begin{frame}{Early stages: the co-occurrence matrix}
+  % Co-occurrence matrix
+  Count co-occurrences of words within a context window \\
+ +\\
+  Reduce dimension \& limit sparsity
+\begin{itemize}
+\item[$ \Rightarrow $] Singular Value Decomposition
+\end{itemize}
+  \vspace{2em}
+  \begin{columns}
+    \begin{column}{0.3\textwidth}
+      Corpus: \\
+I like deep learning. I like NLP. I enjoy flying.
+    \end{column}
+    \begin{column}{0.7\textwidth}
+      \includegraphics[width=\textwidth]{figs/cocc-matrix.eps}
+      \center{Window size: $\pm$ 1 token}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{It's all vectors - again}
+  % Vectors
+  Matrices ? SVD ? Linear algebra ?\\
+
+  Vectors !
+  \vspace{2em}
+  \begin{columns}
+    \begin{column}{0.4\textwidth}
+      Represent wordforms (or tokens) in a Euclidean space with nice (semantic) properties.
+    \end{column}
+    \begin{column}{0.6\textwidth}
+      \includegraphics[width=\textwidth]{figs/wscatter.eps}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Embedded representations}
+  % Embeddings
+  This is also known as embedding : often, the first layer of a neural network.
+  \vspace{2em}
+  \begin{columns}
+    \begin{column}{0.6\textwidth}
+      \includegraphics[width=7cm]{figs/1hot-embed.eps}
+    \end{column}
+    \begin{column}{0.4\textwidth}
+      \begin{itemize}
+        \item What properties for $\ensuremath{w_i}$?
+        \item How to obtain $\ensuremath{w_i}$?
+        \item How to evaluate $\ensuremath{w_i}$?
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{A note on representation : from strings to vectors}
+To go from a discrete representation (string of symbols) to a word vector, tokens often get input in one of two ways :
+\begin{itemize}
+\item As the index of the token in the vocabulary
+\item As a one-hot encoded vector : a vector of size $|V|$ where all values are 0, except at the index of the token in the vocabulary, where it is 1
+\end{itemize}
+
+\includegraphics[width =0.8 \textwidth]{figs/embedding.png}
+\end{frame}
+
+\begin{frame}{The word2vec principle}
+  % word2vec
+  \textbf{Directly learn word vectors from text without looking at co-occurrences}
+
+  \vspace{2em}
+Train a very simple, one-layer neural network to predict tokens of a text, based on the rest of the tokens.
+ \vspace{2em}
+
+\includegraphics[width=8cm]{figs/cprob.eps}
+\end{frame}
+
+\begin{frame}{The word2vec principle}
+  % word2vec models
+  The model comes in two flavors:
+  \begin{enumerate}
+  \item vectors to "predict" center word from surrounding words (cbow)
+  \item vectors to "predict" surrounding words from center word (skip-gram)
+  \end{enumerate}
+
+\vspace{2em}
+  For the skip-gram model, we seek vectors that will maximize
+  \[
+  J(\theta) = \sum_t \sum_{j \in [-m,m], j \ne 0} \ln p(w_{t+j} | w_{t})
+  \]
+\end{frame}
+
+\begin{frame}{Towards the skip-gram maths}
+  % Skip-gram maths
+  If we denote
+  \begin{itemize}
+  \item $u_o$ = vector representing the context/output word $o$
+  \item $v_c$ = vector representing the center word $c$
+  \end{itemize}
+  we define the probability of the context knowing the word as a logistic regression (or softmax function), i.e.
+  \[
+  p(o|c) = \frac{\exp(u_o^\prime v_c)}{\sum_{w \in {\cal V}} \exp(u_w^\prime v_c)}
+  \]
+  and hence
+  \[
+  J(\theta) = \sum_{t,j} \left( u_{w_{t+j}}^\prime v_{w_t} - \ln \left( \sum_v u_v^\prime v_{w_t} \right) \right)
+  \]
+  \begin{columns}
+    \begin{column}{0.07\textwidth}
+      \includegraphics[width=0.8cm]{figs/puzzled.eps}
+    \end{column}
+    \begin{column}{0.9\textwidth}
+      This is a mess to optimize
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Skip-gram and semantic distance}
+  % Semantic distance
+\includegraphics[height=8cm]{figs/w2v-tsne.eps}
+\end{frame}
+
+\begin{frame}{Global edition vectors : global vectors}
+  % GloVe
+  Minimizing the difference between dot products of word vectors and co-occurrences counts across the \textbf{entire corpus}. (Then lots of matrix maths)
+
+  \includegraphics[width=0.8\textwidth]{figs/glove-example.eps}
+  \tiny Pennington et al., 2014. Glove: Global vectors for word representation.
+\end{frame}
+
+\begin{frame}{N-gram edition vectors : fasttext}
+  % FastText
+  Embed "subword" units rather than words:
+  \begin{itemize}
+  \item decompose token as bag of n-gram with $n \in [3,6]$
+    \begin{itemize}
+    \item where = (<wh + whe + her + ere + re> + <whe + ...)
+    \end{itemize}
+  \item word embedding is the sum of subword embeddings
+  \item similarity between $w$ and $c$ is given by
+    \[
+    s(w,c) = \sum_{g \in {\cal G}_w} z_g v_c
+    \]
+  \item optimization of subword embeddings similar to word2vec
+  \end{itemize}
+  \vspace{3em}
+  \tiny Bojanowski et al., 2017. Enriching word vectors with subword information.
+\end{frame}
+
+\begin{frame}{Is it real semantic embedding ? Similarity evaluation}
+  % Similarity evaluation
+  \textbf{Dot product} (cosine similarity) to predict similarity between two words \\
++ see if it correlates with human judgement
+
+  \vspace{2em}
+
+  \begin{tabular}{llr}
+    love & sex & 6.77 \\
+    tiger & cat & 7.35 \\
+    tiger & tiger & 10 \\
+    book & paper & 7.46 \\
+    computer & keyboard & 7.62 \\
+    computer & internet & 7.58 \\
+  \end{tabular}
+  \vspace{2em}
+
+\tiny {  \href{http://www.cs.technion.ac.il/~gabr/resources/data/wordsim353/}{Word similarity source}}
+  \vspace{2em}
+
+  \tiny{François Torregrossa et al. A survey on training and evaluation of word embeddings. International Journal of Data Science and Analytics, 2021.}
+\end{frame}
+
+\begin{frame}{Model resources on the web}
+  % Model resources
+  \begin{itemize}
+  \item The word embedding repository \url{http://vectors.nlpl.eu/repository}
+  \item Fasttext repository \url{https://fasttext.cc/docs/en/english-vectors.html}
+  \item GloVe models \url{https://nlp.stanford.edu/projects/glove}
+  \item Pretrained models in NLP pipelines, e.g., gensim model zoo
+  \item HuggingFace StaticVector library \url{https://huggingface.co/collections/NeuML/word-vectors}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Embedding spaces: vectors with meaning}
+
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\includegraphics[width=\textwidth]{figs/Word_vector_illustration.jpg}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+\textbf{Words with similar meaning are close in vector space.}
+\[
+\vec{\text{king}} - \vec{\text{man}} + \vec{\text{woman}} \approx \vec{\text{queen}}
+\]
+\medskip
+Vector arithmetic captures semantic relationships.
+\end{column}
+\end{columns}
+
+\end{frame}
+
+\begin{frame}{A naive average word embedding approach}
+  % Document embeddings
+  \includegraphics[width=\textwidth]{figs/embed-classif.eps}
+\tiny{ \textcopyright  Guillaume Gravier}
+  \normalsize \centerline{Is it distributional semantics if we train the whole thing?}
+\end{frame}
+
+\begin{frame}{Directly estimating probabilities with neural networks}
+  % Neural n-gram models
+      Directly compute the n-gram probability with a feed-forward neural
+      network trained to yield
+      \[
+      P[w_i|w_{i-1} \ldots w_{i-n+1}] \doteq f(w_i, \ldots, w_{i-n+1})
+      \]
+
+  \begin{columns}
+    \begin{column}{0.5\textwidth}
+      \includegraphics[width=\textwidth]{figs/bengio-lm-03.eps}
+      {\tiny Yoshua Bengio et al. A Neural Probabilistic Language Model, Journal of Machine Learning Research, 2003}
+    \end{column}
+    \begin{column}{0.5\textwidth}
+      \includegraphics[width=\textwidth]{figs/schwenk-lm-07.eps}
+      {\tiny Holger Schwenk. Continuous space language models. Computer, Speech and Language, 21:492-518, 2007}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+
+\begin{frame}{Finally, some context !}
+\proscons{\item The return of semantics \item Convenient vectors for ML algorithms}{\item Focused on word representation, not document representation \item No word order yet \item What about memory of the sequence ?}
+
+When representing documents, isn't all that just a smarter BoW ? 
+\end{frame}
+
+%% ----------------------------------------------------------------------
+%\begin{frame}{Dissecting the seminal model of Bengio et al. 2003}
+%  % Bengio et al. 2003
+%  Decomposition of $f(w_i, \ldots, w_{i-n+1})$ in two parts
+%  \begin{columns}
+%    \begin{column}{0.6\textwidth}
+%      \begin{enumerate}
+%      \item an embedding $c()$ of words mapping token $i$ to $c(i) \in \mathbb{R}^d$, concatenated as $x$
+%      \item a MLP with softmax loss to estimate
+%        \[
+%        P[w_i|w_{i-1} \ldots w_{i-n+1}] = \frac{\exp(y_{w_i})}{\sum_k \exp(y_k)}
+%        \]
+%        with
+%        \[
+%        y = U \tanh(d + H x)
+%        \]
+%        or
+%        \[
+%        y = b + W x + U \tanh(d + H x)
+%        \]
+%      \end{enumerate}
+%    \end{column}
+%    \begin{column}{0.4\textwidth}
+%      \includegraphics[width=\textwidth]{figs/bengio-lm-03.eps}
+%    \end{column}
+%  \end{columns}
+%  Objective function: $\displaystyle J = \frac{1}{T} \sum_t \log f(w_t^i, \ldots, w_{t-n+1}^i; \Theta) + R(\Theta)$
+%\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Vectorizing in context: recurrent models}
+
+\begin{frame}{Recurrent Neural Networks}
+
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\includegraphics[width=\textwidth]{figs/rnn-unfolded.png}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+\textbf{Keep a memory of the past context to predict the next element.}
+\[
+h_t = f(h_{t-1}, x_t)
+\]
+\medskip
+Hidden state $h_t$ summarizes the sequence seen so far.
+\end{column}
+\end{columns}
+
+\end{frame}
+
+\begin{frame}{Embedding documents with recurrent neural networks}
+  % RNN document embeddings
+ $h_i$ = summary of document up to $w_i$ \\
+$\Rightarrow$ $h_n$ = summary of document
+
+\vspace{2em}
+
+  \includegraphics[width=0.8\textwidth]{figs/rnn-doc-embed-2.eps}
+
+%\vspace{1em}
+%  Example of an Elman recurrent network
+%  \begin{tabular}{ll}
+%    Embedding layer  & $x_i = c(w_i)$ \\
+%    Merging layer & $y_i = x_i + h_{i-1}$ \\
+%    State prediction & $h_i = \sigma(Uy_i) \operatorname{~~or~~} \sigma(U_c c_i + U_h h_{i-1}))$
+%  \end{tabular}
+\end{frame}
+
+\begin{frame}{Bidirectionnal sequence embedding}
+  % BiRNN embeddings
+  \includegraphics[width=\textwidth]{figs/rnn-bidir-classif.eps}
+\end{frame}
+
+\begin{frame}{Sentence embedding with RNNs: evaluation}
+  % Evaluation
+  \begin{block}{Intrinsic evaluations, e.g., Semantic Textual Similarity Benchmark}
+
+\vspace{2em}
+
+  \begin{tabular}{|m{0.4\textwidth}|m{0.4\textwidth}|m{0.1\textwidth}|}
+    \hline
+    Other ways are needed & We must find other ways & 4.4 \\
+    \hline
+    I absolutely do believe there was an iceberg in those waters & I don't believe there was any iceberg at all anywhere near the Titanic & 1.2 \\
+    \hline
+  \end{tabular}
+
+\end{block}
+\end{frame}
+
+\begin{frame}{RNNs for sequence embedding: comparing two inputs}
+  % RNN comparison
+  \includegraphics[width=0.9\textwidth]{figs/rnn-2-utterance-classif.eps}
+\end{frame}
+
+\begin{frame}{Sentence embedding with RNNs: evaluation}
+
+\begin{block}{Extrinsic / task-based evaluation}
+
+\begin{itemize}
+  \item \textbf{GLUE (English)}  
+  \\ \footnotesize Alex Wang et al., 2018. \emph{GLUE: A Multi-Task Benchmark for NLU}
+	\begin{itemize}
+	  \item \textbf{Corpus of Linguistic Acceptability}: grammatical or not
+	  \item \textbf{Stanford Sentiment Treebank}: valence prediction
+	  \item \textbf{Microsoft Research Paraphrase}: semantically equivalent or not
+	  \item \textbf{Quora Question Pairs}: semantically equivalent or not
+	  \item \textbf{Multi-Genre NLI}: entailment prediction
+	  \item \textbf{Recognizing Textual Entailment}
+	  \item \textbf{Stanford Question Answering}: answer present or not
+	  \item \textbf{Winograd Schema Challenge}: reference prediction
+	\end{itemize}
+
+\vspace{0.5em}
+	  \item \normalsize \textbf{FLUE (French)}  
+	  \\ \footnotesize Hang Le et al., 2019. \emph{FlauBERT}
+\end{itemize}
+
+\end{block}
+\end{frame}
+
+
+\end{frame}
+
+
+
+\begin{frame}{Take-home and where the line blurs}
+
+\begin{itemize}
+  \item Many different ways to represent documents  
+        \hfill (\textit{not the same as representing language})
+  \begin{itemize}
+    \item Naive counts
+    \item Counts as features
+    \item Capturing semantics with underlying topics
+    \item Capturing semantics with embeddings
+  \end{itemize}
+
+  \vspace{0.5em}
+
+  \item All we do is capture semantics \textbf{with a task in mind}
+
+  \vspace{0.5em}
+
+  \item Some other models were not designed for classification or clustering,
+        but to represent language as a whole
+  \item Their knowledge of word semantics
+        makes them excellent feature extractors for classifiers
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Teaser}
+
+\centering
+\begin{alertblock}{What if we didn’t read text left-to-right?}
+
+\medskip
+\normalsize
+Attention and Transformers
+
+\medskip
+The building blocks of ChatGPT
+\end{alertblock}
+
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Vectorizing in context: sequence-to-sequence and attention}
+
+\begin{frame}{Conditioning LMs on text (aka seq2seq)}
+
+      Sequence-to-sequence encoder/decoder systems combine:
+      \begin{itemize}
+        \item a RNN to encode a message from a prompt/text, $h_T = \mathrm{RNN}_e(x_1,\ldots,x_n)$
+        \item a RNN to generate a message conditioned on $h_T$, $w_1,\ldots,w_n = \mathrm{RNN}_d(\overline{h}_T)$
+
+      \end{itemize}
+
+  \centering
+  \includegraphics[width=0.8\textwidth]{figs/seq2seq2.eps}
+\vspace{0.5em}
+
+  \tiny borrowed from Tian Shi et al., 2018. Neural Abstractive Text Summarization with Sequence-to-Sequence Models.
+  Ilya Sutskever et al., 2014. Sequence to sequence learning with neural networks.
+\end{frame}
+
+\begin{frame}{The seq2seq (rough) maths}
+
+\begin{center}
+\includegraphics[width=0.5\textwidth]{figs/seq2seq2.eps}
+\end{center}
+
+\medskip
+\begin{columns}[T] % top-aligned
+
+% Encoder column
+\begin{column}{0.4\textwidth}
+\textbf{Encoder}
+\begin{itemize}
+  \item $h_0 = \mathrm{zeros}(\text{hidden\_dim})$
+  \item for $t = 1,\dots,T$:
+  \begin{itemize}
+    \item $x_t = \mathrm{embed}(w_t)$
+    \item $h_t = \mathrm{RNNCell1}(h_{t-1}, x_t)$
+  \end{itemize}
+\end{itemize}
+\end{column}
+
+% Decoder column
+\begin{column}{0.6\textwidth}
+\textbf{Decoder}
+\begin{itemize}
+\item $\overline{h}_0 = h_T$
+.  \item $w'_1 = "<s>"$ (start token)
+  \item for $t = 1,\dots,T'$:
+  \begin{itemize}
+    \item $x'_t = \mathrm{embed}(w'_t)$
+\item $\overline{h}_t = \mathrm{RNNCell2}(\overline{h}_{t-1}, x'_t)$
+\item $y_t = \mathrm{softmax}(A \overline{h}_t + b)$
+    \item $w'_{t+1} = \mathrm{choose}(y_t)$
+  \end{itemize}
+\end{itemize}
+\end{column}
+
+\end{columns}
+\end{frame}
+
+\begin{frame}{Applications of seq2seq models}
+
+% ---------- First application ----------
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\begin{itemize}
+  \item sentence embedding, e.g., auto-encoders, denoising auto-encoders
+\end{itemize}
+\end{column}
+\begin{column}{0.5\textwidth}
+\includegraphics[width=\textwidth]{figs/seq2seq-autoencoder.eps} \\
+\includegraphics[width=\textwidth]{figs/skip-thought.eps}
+\end{column}
+\end{columns}
+
+\vspace{3em}
+
+% ---------- Second application ----------
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\begin{itemize}
+  \item machine translation
+\end{itemize}
+\end{column}
+\begin{column}{0.5\textwidth}
+\includegraphics[width=\textwidth]{figs/seq2seq-mt.eps}
+\end{column}
+\end{columns}
+
+\vspace{3em}
+
+% ---------- Third application ----------
+\begin{itemize}
+  \item abstractive summarization, question answering, etc.
+\end{itemize}
+\end{frame}
+
+
+
+\begin{frame}{Seq2seq has a structural bottleneck}
+
+All information about the input must be "compressed" into a single vector.
+
+\vspace{1em}
+
+\[
+P(y_t \mid y_{<t}, x_{1:T})
+= P(y_t \mid y_{<t}, \underbrace{h_T}_{\text{single summary}})
+\]
+
+\vspace{1em}
+
+\begin{center}
+\begin{tikzpicture}[node distance=1cm, thick]
+
+\node (x1) {$x_1$};
+\node (x2) [right=of x1] {$x_2$};
+\node (x3) [right=of x2] {$\dots$};
+\node (xT) [right=of x3] {$x_T$};
+
+\node (enc) [below=0.5cm of x2, draw, rounded corners] {Encoder RNN};
+\node (hT) [below=0.5cm of enc, draw, circle] {$h_T$};
+\node (dec) [below=0.5cm of hT, draw, rounded corners] {Decoder RNN};
+
+\draw[->] (x1) -- (enc);
+\draw[->] (x2) -- (enc);
+\draw[->] (x3) -- (enc);
+\draw[->] (xT) -- (enc);
+\draw[->] (enc) -- (hT);
+\draw[->] (hT) -- (dec);
+
+\end{tikzpicture}
+\end{center}
+
+\end{frame}
+
+\begin{frame}{Why the bottleneck is an issue}
+
+The decoder cannot recover information that was lost in the "compression".
+
+\vspace{1em}
+
+\begin{itemize}
+  \item Long sentences $\Rightarrow$ information loss
+  \item The bottleneck is fixed-size, regardless of input length
+\end{itemize}
+
+\vspace{1em}
+
+\[
+h_T \in \mathbb{R}^d
+\quad \text{must encode } x_1,\ldots,x_T
+\quad \text{for any } T
+\]
+
+
+\end{frame}
+
+\begin{frame}{Attention: the key idea}
+
+Let the decoder see all encoder states instead of a single summary.
+
+\vspace{1em}
+
+\[
+P(y_t \mid y_{<t}, x_{1:T})
+= P(y_t \mid y_{<t}, \underbrace{\overline{h}_t}_{\text{decoder state}},
+\underbrace{h_1,\ldots,h_T}_{\text{encoder memory}})
+\]
+
+\vspace{1em}
+
+\begin{center}
+\begin{tikzpicture}[node distance=1.2cm, thick]
+
+\node (h1) {$h_1$};
+\node (h2) [right of=h1] {$h_2$};
+\node (h3) [right of=h2] {$\dots$};
+\node (hT) [right of=h3] {$h_T$};
+
+\node (dec) [below=1.2cm of h2, draw, rounded corners] {Decoder state $h'_t$};
+
+\draw[->] (dec) -- (h1);
+\draw[->] (dec) -- (h2);
+\draw[->] (dec) -- (h3);
+\draw[->] (dec) -- (hT);
+
+\end{tikzpicture}
+\end{center}
+
+\end{frame}
+
+\begin{frame}{Attention as soft alignment}
+
+Attention computes a weighted average of encoder states, based on relevance.
+
+\vspace{1em}
+
+Relevance (a parametrized dot product !) =  \textbf{attention weights} :
+\[
+a_{ts} = \mathrm{softmax}\big(\overline{h}_t{}^\top W h_s\big)
+\]
+
+Weighted average = \textbf{context}:
+\[
+c_t = \sum_s a_{ts} h_s
+\]
+
+\end{frame}
+
+\begin{frame}{Attention mechanisms in seq2seq}
+  \includegraphics[width=0.8\textwidth]{figs/seq2seq-attn.eps}
+\vspace{2em}
+
+  \tiny borrowed from Tian Shi et al., 2018. Neural Abstractive Text Summarization with Sequence-to-Sequence Models.
+\end{frame}
+
+\begin{frame}{Using attention in seq2seq decoding}
+
+\includegraphics[width=0.5\textwidth]{figs/attention_mechanism.png} 
+\vspace{0.5em}
+
+At decoder time step $t$:
+  \begin{itemize}
+    \item Compute alignment scores: $a_{ts} \propto \overline{h}_t^\top W_a h_s$
+    \item Normalize scores (softmax) to get attention weights
+    \item Compute context vector: $c_t = \sum_s a_{ts} h_s$
+    \item Combine with decoder state: $\tilde{h}_t = \tanh(W_c [c_t; \overline{h}_t])$
+    \item Output probability distribution: $y_t = \mathrm{softmax}(A \tilde{h}_t + b)$
+  \end{itemize}
+
+
+\end{frame}
+
+%\begin{frame}{The seq2seq (sort of) maths ... with attention}
+%
+%\begin{columns}[T]
+%
+%\small
+%% ---------- Left column: Encoder ----------
+%\begin{column}{0.4\textwidth}
+%Encoder : does not change\\
+%
+%\vspace{1em}
+%Decoder
+%\begin{itemize}
+%  \item $h'_0 = h_T$, $w'_1 = "<s>"$
+%  \item for $t = 1,\ldots,T'$:
+%    \begin{itemize}
+%      \item $x'_t = \mathrm{embed}(w'_t)$
+%      \item $h'_t = \mathrm{RNNCell2}(h'_{t-1},x'_t)$
+%      \item $a_{ts} \propto h_t'^T W_a h_s$ 
+%      \item $c_t = \sum_s a_{ts} h_s$  
+%      \item $\tilde{h}_t = \tanh(W_c [c_t; h_t])$
+%      \item $y_t = \mathrm{softmax}(A \tilde{h}_t + b)$
+%      \item $w'_{t+1} = \mathrm{choose}(y_t)$
+%    \end{itemize}
+%\end{itemize}
+%\end{column}
+%
+%% ---------- Right column: Decoder ----------
+%\begin{column}{0.6\textwidth}
+%\includegraphics[width=\textwidth]{figs/attention_mechanism.png}
+%\end{column}
+%
+%\end{columns}
+%
+%\end{frame}
+
+\begin{frame}{Attention maps in seq2seq}
+  The \textbf{attention matrix $A$}, for all output tokens (rows),
+  the attention w.r.t. input tokens (columns) for an English→French translation task.
+  \includegraphics[width=\textwidth]{figs/attention-maps.eps}
+\vspace{1em}
+
+  \tiny Dzmitry Bahdanau et al. 2015. Neural machine translation by jointly learning to align and translate.
+\end{frame}
+
+\begin{frame}{(Slightly) complexifying things with layers}
+\begin{columns}[T]
+
+% ---------- Left column: math explanation ----------
+\begin{column}{0.7\textwidth}
+\small 
+\begin{itemize}
+  \item Compute \textbf{alignment scores} (Luong-style) (still dot product-flavoured):
+  \[
+    a_{ts} \propto \overline{h}_t{}^\top W_a h_s
+  \]
+  \item Normalize scores (softmax):
+  \[
+    \alpha_{ts} = \frac{\exp(a_{ts})}{\sum_k \exp(a_{tk})}
+  \]
+  \item Compute context vector as weighted sum (still the same context):
+  \[
+    c_t = \sum_s \alpha_{ts} h_s
+  \]
+
+\end{itemize}
+\end{column}
+
+% ---------- Right column: image ----------
+\begin{column}{0.3\textwidth}
+  \includegraphics[width=\textwidth]{figs/luong-layer-attention.eps}
+\vspace{2em}
+
+\tiny  Luong et al. 2015. Effective approaches to attention-based neural machine translation.
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{ctnd}
+  Combine with decoder hidden through multiple layers (the novelty):
+  \[
+    \tilde{h}_t = \text{ReLU}(W_2 \, \text{ReLU}(W_1 [c_t; \overline{h}_t] + b_1) + b_2)
+  \]\\
+
+
+ Output probabilities:
+  \[
+    y_t = \mathrm{softmax}(A \tilde{h}_t + b)
+  \]
+\end{frame}
+
+\begin{frame}{Google neural machine translation: a complex seq2seq}
+  \includegraphics[width=\textwidth]{figs/gnmt.eps}
+\vspace{2em}
+
+\tiny   Yonghui Wu et al. 2016. Google’s neural machine translation system: bridging the gap between human and machine translation.
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Vectorizing in context: transformers}
+
+%\begin{frame}{Attention mechanisms are not limited to seq2seq}
+%  \includegraphics[width=\textwidth]{figs/bilstm-crf-attention.eps}
+%
+%\tiny   Bin Ji et al. 2019. A hybrid approach for named entity recognition in Chinese electronic medical records.
+%\end{frame}
+
+\begin{frame}{What problem were RNNs solving?}
+
+Given a sequence $x_1,\ldots,x_T$, an RNN defines representations by recurrence:
+\[
+h_t = f(h_{t-1}, x_t)
+\]
+
+\begin{itemize}
+  \item Sequential dependency: $h_t$ depends on $h_{t-1}$
+  \item Order encoded implicitly through time
+  \item Information flows step by step
+\end{itemize}
+
+\medskip
+
+The RNN’s role is to "mix" information across positions.
+\end{frame}
+
+\begin{frame}{Attention already performs global information mixing}
+
+In attention-based seq2seq, the decoder computes:
+\[
+c_t = \sum_s a_{ts} h_s
+\]
+
+\begin{itemize}
+  \item Each output position looks at all input positions
+  \item No recurrence in the attention computation itself
+  \item All encoder states are available at once
+\end{itemize}
+
+\medskip
+
+Attention already performs global, content-based interaction. $Rightarrow$ no need for a RNN 
+\end{frame}
+
+\begin{frame}{Why attention works (intuition)}
+  \begin{itemize}
+    \item Flexible context-dependent weighting
+    \item Easier gradient flow than RNNs
+    \item Parallelizable (contrary to RNNs)
+    \item Captures long-range dependencies efficiently
+  \end{itemize}
+  \centering
+  \includegraphics[width=\textwidth]{figs/long-range-dep-attention.png}
+\end{frame}
+
+\begin{frame}{Abstracting the attention mechanism}
+  \[
+    a_{ts} = \mathrm{softmax}(h_t^T W_a \overline{h}_s) \quad\text{and}\quad
+    c_t = \sum_{s=1}^n a_{ts}\,\overline{h}_s
+  \]
+  Can be abstracted through three key elements:
+  \begin{itemize}
+    \item \textbf{Query}: representation of the focus point
+      → decoder state $\overline{h}_t$
+    \item \textbf{Keys}: representation of elements attended to
+      → encoder states $h_i$
+    \item \textbf{Values}: representations averaged to compute new output
+      → same as keys in Luong attention
+  \end{itemize}
+  \[
+    a_t = q_t K^T
+    = \mathrm{softmax}\!\left(
+    \begin{pmatrix} q_{t1} & \ldots & q_{td} \end{pmatrix}
+    \begin{pmatrix}
+      k_{11} & \ldots & k_{n1} \\
+      \vdots & \ddots & \vdots \\
+      k_{1d} & \ldots & k_{nd}
+    \end{pmatrix}
+    \right)
+  \]
+\end{frame}
+
+\begin{frame}{The self-attention principle}
+  The key idea is to modify a vector (word embedding) based on its relations to other vectors.
+
+  \textbf{Causal self-attention (generation):}
+  \includegraphics[width=0.6\textwidth]{figs/masked-self-attention-flow.eps}
+
+
+  \textbf{Bidirectional self-attention:}
+  \includegraphics[width=0.6\textwidth]{figs/self-attention-flow.eps}
+
+\vspace{2em}
+  \tiny borrowed from Jurafsky and Martin.
+\end{frame}
+
+\begin{frame}{Self-attention basic layer (the idea)}
+  \centering
+  \includegraphics[width=0.7\textwidth]{figs/self-attention-illustrated.eps}
+\vspace{1em}
+\tiny  borrowed from Jurafsky and Martin.
+\end{frame}
+
+\begin{frame}{Self-attention basic layer (the maths)}
+  Given an input sequence $x_1,\ldots,x_n$ with $x_i \in \mathbb{R}^d$:
+  \begin{enumerate}
+    \item project each $x_i$ to query, key, value
+      \begin{itemize}
+        \item $q_i = W_q x_i$
+        \item $k_i = W_k x_i$
+        \item $v_i = W_v x_i$
+      \end{itemize}
+    \item compute attention distribution
+      \[
+        a_{ij} = \frac{\exp(q_i \cdot k_j / \sqrt{d})}
+        {\sum_{\ell=1}^n \exp(q_i \cdot k_\ell / \sqrt{d})}
+      \]
+    \item compute outputs
+      \[
+        y_i = \sum_{j=1}^n a_{ij} v_j
+      \]
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{Self-attention basic layer (the matrix maths)}
+  With input matrix $\mathbf{X} \in \mathbb{R}^{n \times d}$:
+  \begin{enumerate}
+    \item compute queries/keys/values
+      \[
+      \mathbf{Q} = \mathbf{X} W_q,\quad
+      \mathbf{K} = \mathbf{X} W_k,\quad
+      \mathbf{V} = \mathbf{X} W_v
+      \]
+    \item compute attention
+      \[
+      \mathbf{A} = \mathrm{softmax}\!\left(\frac{\mathbf{Q}\mathbf{K}^T}{\sqrt{d}}\right)
+      \]
+    \item compute new reps
+      \[
+      \mathbf{Y} = \mathbf{A} \mathbf{V}
+      \]
+  \end{enumerate}
+ 
+For causal models, we force the upper triangular part of $\mathbf{A}$ to zero.
+\end{frame}
+
+\begin{frame}{Masked self-attention}
+  \includegraphics[width=0.7\textwidth]{figs/causal-mask.png}
+\vspace{2em}
+  Prevents attending to future positions.
+\end{frame}
+
+\begin{frame}{Building on it : the Transformer block}
+  \begin{columns}
+\begin{column}{0.5\textwidth}
+  \includegraphics[width=\textwidth]{figs/The-standard-transformer-block}
+
+\tiny Vaswani et al., 2017. Attention is all you need.
+\end{column}
+\begin{column}{0.5\textwidth}
+A Transformer block is made of :
+\begin{itemize}
+\item Positional encoding
+\item Multi-head self-attention (causal or bidirectional)
+\item Layer normalization
+\item A pointwise feed-forward network layer
+\end{itemize}
+\end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Multi-head attention}
+  \centering
+\includegraphics[width=\textwidth]{figs/MultiHead.png}
+\end{frame}
+
+\begin{frame}{Multi-head attention (the maths)}
+  Given $h$ heads, dimension $d_k$:
+  \[
+    \text{head}_i = \mathrm{Attention}(Q W_q^{(i)},\, K W_k^{(i)},\, V W_v^{(i)})
+  \]
+  \[
+    \mathrm{MHA}(Q,K,V) =
+    \mathrm{Concat}(\text{head}_1,\ldots,\text{head}_h)\, W_o
+  \]
+  where each head processes the input at a lower dimension.
+\end{frame}
+
+\begin{frame}{Multi-head attention (visual intuition)}
+  \centering
+  \includegraphics[height=0.8\textheight]{figs/multihead-attention-colormap.png}
+  Different heads focus attention on different types of relationships.
+\end{frame}
+
+\begin{frame}{Position-wise Feed-Forward Network}
+Same $W_1, W_2, b_1, b_2$ are applied to all token positions $i$ independently.
+\centering
+\[
+\text{FFN}(x_i) = W_2 \, \text{ReLU}(W_1 x_i + b_1) + b_2
+\]
+\bigskip
+
+\begin{tikzpicture}[node distance=1.2cm, every node/.style={draw, rounded corners, align=center}]
+    % Nodes
+    \node (input) [rectangle, minimum width=2cm, minimum height=0.8cm] {$x_i \in \mathbb{R}^{d_\text{model}}$};
+    \node (linear1) [rectangle, minimum width=2.5cm, minimum height=0.8cm, below of=input] {$W_1 x_i + b_1 \in \mathbb{R}^{d_\text{ff}}$};
+    \node (relu) [rectangle, minimum width=2.5cm, minimum height=0.8cm, below of=linear1] {ReLU};
+    \node (linear2) [rectangle, minimum width=2.5cm, minimum height=0.8cm, below of=relu] {$W_2 (\cdot) + b_2 \in \mathbb{R}^{d_\text{model}}$};
+    \node (output) [rectangle, minimum width=2cm, minimum height=0.8cm, below of=linear2] {$\text{FFN}(x_i)$};
+
+    % Arrows
+    \draw[->] (input) -- (linear1);
+    \draw[->] (linear1) -- (relu);
+    \draw[->] (relu) -- (linear2);
+    \draw[->] (linear2) -- (output);
+\end{tikzpicture}
+\end{frame}
+
+\begin{frame}{Layer normalization}
+  For a vector $x \in \mathbb{R}^d$:
+  \[
+    \mathrm{LN}(x) =
+    \frac{x - \mu}{\sigma} \odot \gamma + \beta
+  \]
+  \centering
+  %\includegraphics[width=0.4\textwidth]{figs/ln.eps}
+\end{frame}
+
+\begin{frame}{Positional encoding}
+Position information injected via deterministic or learned encodings.
+
+  \includegraphics[width=0.75\textwidth]{figs/posenc.eps}
+  \includegraphics[width=0.75\textwidth]{figs/pos-embedding-transformer.png}
+\end{frame}
+
+\begin{frame}{Bidirectional (BERT) vs. autoregressive (GPT)}
+  \centering
+  \includegraphics[width=0.8\textwidth]{figs/bert_vs_gpt_vs_transformer.png}
+\end{frame}
+
+\begin{frame}{Transformer encoder stack}
+  \centering
+  \includegraphics[height=0.7\textheight]{figs/bidir-transformer.eps}
+\end{frame}
+
+\begin{frame}{Transformer decoder stack}
+  \centering
+  \includegraphics[height=0.75\textheight]{figs/causal-transformer.eps}
+\end{frame}
+
+\begin{frame}{Transformer: putting it together}
+  \centering
+  \includegraphics[height=0.75\textheight]{figs/xform-encoder-decoder.eps}
+\end{frame}
+
+\begin{frame}{Transformer: another view}
+  \centering
+  \includegraphics[height=0.75\textheight]{figs/Transformer-Model-Architecture.png}
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Vectorizing in context: pre-training and fine-tuning}
+
+\begin{frame}{Pretraining objectives for language models}
+
+\begin{itemize}
+
+  \item \textbf{Masked language modeling (BERT-style)}
+    \begin{itemize}
+      \item Randomly mask some tokens in the input sequence
+      \item Predict the masked tokens using both left and right context
+      \item Learns strong bidirectional representations for understanding tasks
+    \end{itemize}
+
+  \medskip
+
+  \item \textbf{Next-token prediction (GPT-style)}
+    \begin{itemize}
+      \item Predict the next token given all previous tokens
+      \item Uses causal (left-to-right) self-attention
+      \item Naturally suited for text generation
+    \end{itemize}
+
+  \medskip
+
+  \item \textbf{Denoising objectives (T5-style)}
+    \begin{itemize}
+      \item Corrupt the input sequence (mask spans, shuffle, drop tokens)
+      \item Train the model to reconstruct the original text
+      \item Unifies many NLP tasks as text-to-text generation
+    \end{itemize}
+
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}{Using a pre-trained model : transfer learning}
+  \includegraphics[width=0.85\textwidth]{figs/transfer-learning-families.png}
+  %\includegraphics[width=0.85\textwidth]{figs/gpt-finetuning.eps}
+\end{frame}
+
+\begin{frame}{Fine-tuning}
+  \begin{itemize}
+    \item Add task-specific heads
+    \item Continue gradient descent on downstream data
+    \item Often requires much less data than pretraining
+  \end{itemize}
+\includegraphics[width=0.7\textwidth]{figs/fine-tuning.png}
+\end{frame}
+
+\begin{frame}{Feature extraction}
+\begin{itemize}
+\item Keep all layers of the pre-trained model frozen
+\item Only train a task-specific head 
+\item Cf word embeddings as features
+
+\includegraphics[width=0.7\textwidth]{figs/feature-extraction-transfer-learning.png}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Scaling laws}
+  Large transformers exhibit predictable improvement with scale in:
+  \begin{itemize}
+    \item number of parameters
+    \item compute power
+    \item dataset size (number of tokens)
+  \end{itemize}
+
+\includegraphics[width=\textwidth]{figs/scaling-laws-kaplan.png}
+
+\tiny Kaplan et al, Scaling Laws for Neural Language Models, 2020
+\end{frame}
+
+\begin{frame}{Prompting (instruction tuning)}
+  \begin{itemize}
+    \item Models trained to follow natural-language instructions
+    \item Reduces need for task-specific fine-tuning
+    \item Works well with large decoder-only models
+  \end{itemize}
+  \centering
+  %\includegraphics[width=0.75\textwidth]{figs/prompting.eps}
+\end{frame}
+
+\begin{frame}{Chain-of-thought prompting}
+  \begin{itemize}
+    \item Ask the model to “think step by step”
+    \item Improves reasoning and math consistency
+    \item Can be combined with self-consistency sampling
+  \end{itemize}
+  \centering
+  %\includegraphics[width=\textwidth]{figs/chain-of-thought.eps}
+\end{frame}
+
+\begin{frame}{Take-home on Representation of Words}
+
+\begin{itemize}
+  \item \textbf{Symbolic View:} Meaning is compositional and discrete, derived from logical relationships and human-defined structures.
+  \item \textbf{Statistical View:} Meaning is distributional and continuous, inferred from usage patterns in data.
+  \item \textbf{Modern NLP:} Blends symbolic and statistical approaches:
+  \begin{itemize}
+    \item \textbf{Pretrained Language Models (e.g., BERT, T5):} Statistical at core, but fine-tuned with task-specific rules or knowledge.
+    \item \textbf{Knowledge-Enhanced Models:} Inject symbolic knowledge (graphs, ontologies) into statistical models (ERNIE, K-BERT).
+    \item \textbf{Neuro-Symbolic AI:} Combines neural networks with logical reasoning (question answering or robotics).
+  \end{itemize}
+\end{itemize}
+
+\end{frame}

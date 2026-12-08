@@ -1,0 +1,443 @@
+
+% ======================================================================
+\section{Extras (*)}
+
+\begin{frame}{Maximum Likelihood Estimation}
+
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\includegraphics[width=\textwidth]{figs/MLEexample.png}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+\textbf{Estimate the parameters that makes the data most probable.}
+\[
+\hat{\theta} = \arg\max_\theta \prod_{i=1}^N P_\theta(x^{(i)})
+\]
+\vspace{1em}
+\[
+\quad\text{(i.i.d. assumption)}
+\]
+\medskip
+Adjust parameters to best explain what is actually observed.
+\end{column}
+\end{columns}
+
+\end{frame}
+
+\begin{frame}{A naive Bayes approach to document classification}
+  % Naive Bayes
+%\href{https://nlp.stanford.edu/IR-book/pdf/13bayes.pdf}{Introduction to Information Retrieval, ch 13 : Text Classification and Naive Bayes}
+
+ Core assumptions :
+  \begin{itemize}
+  \item token/symbolic view of the problem (even if lemmatized)
+ \item a text is only a "pile" of tokens, where order does not matter 
+  \item choice of token is conditionnally independent given the class (argue)
+  \end{itemize}
+
+\vspace{2em}
+
+  \begin{columns}
+    \begin{column}{0.7\textwidth}
+      The maximum a posteriori rule is\\
+ $$p(c|d) = p(d|c) p(c)$$ \\
+Considering each $w \in d = \{w_1, \ldots, w_{n_d}\}$ is  independent, 
+      $$ p(d|c) = \prod_{i = 1}^{n_d} p(w_i|c) $$
+    \end{column}
+    \begin{column}{0.2\textwidth}
+      \includegraphics[width=\textwidth]{figs/bayes.eps} \\
+      T. Bayes (c. 1702--1761)
+    \end{column}
+  \end{columns}
+
+
+\end{frame}
+
+\begin{frame}[fragile]{A naive Bayes approach to document classification}
+  % Naive Bayes maths
+
+  Estimating conditional word occurrence probabilities $p(w|c)$ from large corpora $D = \cup D_c$, e.g.,
+  \[
+  p(w|c) = \frac{\sum_{d \in D_c} \delta(w,d)}{\sum_{v \in V}\sum_{d \in D_c} \delta(v,d)} \operatorname{ ~~~~~~ or ~~~~~ }  p(w|c) = \frac{\sum_{d \in D_c} n(w,d)}{\sum_{d \in D_c} n_d}
+  \]
+  or variants of this (e.g., Laplace, Dirichlet)
+\end{frame}
+
+\begin{frame}[fragile]{The Naive Bayes Approach Illustrated}
+
+\begin{center}
+\begin{tabular}{c|c||ccccc} \hline
+Doc & Class & love & eat & Paul & Virginie & I \\ \hline\hline
+1 & love & 5 & 0 & 1 & 1 & 5 \\
+2 & love & 3 & 0 & 0 & 0 & 4 \\
+3 & food & 0 & 2 & 0 & 1 & 5 \\
+4 & food & 2 & 2 & 0 & 0 & 3 \\ \hline
+\end{tabular}
+\end{center}
+
+\begin{align*}
+P[\text{love}] &= \frac{\sum_{d \in D_\text{love}} \delta(\text{word}, d)}{\sum_{v \in V} \sum_{d \in D_\text{love}} \delta(v,d)} 
+\;=\; \frac{2}{6} \\
+&\text{or} \quad
+P[\text{love}] = \frac{\sum_{d \in D_\text{love}} n(\text{word}, d)}{\sum_{d \in D_\text{love}} n_d} = \frac{8}{19} \\
+P[\text{food}] &= \frac{1}{6} \quad \text{or} \quad P[\text{food}] = \frac{2}{15}
+\end{align*}
+
+\end{frame}
+
+\begin{frame}[fragile]{Naive Bayes Probabilities and Classification}
+
+\begin{center}
+\begin{tabular}{c|c||ccccc} \hline
+Doc & Class & love & eat & Paul & Virginie & I \\ \hline\hline
+1 & love & 2/6 & 0/6 & 1/6 & 1/6 & 2/6 \\
+2 & food & 1/6 & 2/6 & 0/6 & 1/6 & 2/6 \\ \hline
+\end{tabular}
+\end{center}
+
+Assuming equal class prior, classify new document:  
+
+$d = \{\text{love: 2, eat: 0, Paul: 0, Virginie: 1, I: 1}\}$
+
+\[
+\begin{aligned}
+P[d \mid \text{class = love}] &= 0.5 \cdot (2/6)^2 \cdot 1/6 \cdot 2/6 \sim 0.0185\\
+P[d \mid \text{class = food}] &= 0.5 \cdot (1/6)^2 \cdot 1/6 \cdot 2/6 \sim 0.0093
+\end{aligned}
+\]
+
+\end{frame}
+
+\begin{frame}[fragile]{Naive Bayes and Regularization (Smoothing)}
+
+\begin{center}
+\begin{tabular}{c|c||ccccc} \hline
+Doc & Class & love & eat & Paul & Virginie & I \\ \hline\hline
+1 & love & 2/6 & 0/6 & 1/6 & 1/6 & 2/6 \\
+2 & food & 1/6 & 2/6 & 0/6 & 1/6 & 2/6 \\ \hline
+\end{tabular}
+\end{center}
+
+Now consider classifying  
+
+$d = \{\text{love: 0, eat: 10, Paul: 1, Virginie: 0, I: 0}\}$:
+
+\[
+\begin{aligned}
+P[d \mid \text{class = love}] &= 0.5 \cdot (0)^{10} \cdot 1/6 = 0 \\
+P[d \mid \text{class = food}] &= 0.5 \cdot (2/6)^{10} \cdot 0 = 0
+\end{aligned}
+\]
+
+Zero probabilities are a problem.  \\
+
+\end{frame}
+
+\begin{frame}{Zero probabilities are a BIG problem (because of Zipf)}
+  % Zipf's law
+  \begin{columns}
+    \begin{column}{0.8\textwidth}
+      Frequent events are rare and rare events are frequent, which roughly translate to \[\text{rank}(w) \text{freq}(w) = \text{cst} \]
+    \end{column}
+    \begin{column}{0.2\textwidth}
+      \begin{center}
+        \includegraphics[width=0.5\textwidth]{figs/zipf.eps} \\
+        George K. Zipf (1902--1950)
+      \end{center}
+    \end{column}
+  \end{columns}
+\vspace{1em}
+
+
+      \begin{tabular}{|r|r|l||r|r|l|} \hline
+        $r$ & $n_r$ & token & $r$ & $n_r$ & token \\ \hline
+        1  &  227306 & académisé   & 274928  &  1 & pour \\
+        2  &   59053 & gutturale   & 286277  &  1 & une  \\
+        3  &   28459 & port-cros   & 287036  &  1 & dans \\
+        4  &   17223 & s'imputer   & 325378  &  1 & a    \\
+        5  &   11483 & remariée    & 339432  &  1 & un   \\
+\hline
+      \end{tabular}
+
+\vspace{1em}
+
+
+  \small{[Statistics on the newspaper Le Monde in 2003, courtesy of François Yvon]}
+\end{frame}
+
+\begin{frame}{Smoothing to the rescue}
+We introduce smoothed probability estimates:
+
+\[
+p(w|c) = \frac{1 + \sum_{d \in D_c} n(w,d)}{|V| + \sum_{d \in D_c} n_d} 
+\quad \text{or} \quad 
+p(w|c) = \frac{\lambda P[w] + \sum_{d \in D_c} n(w,d)}{\lambda + \sum_{d \in D_c} n_d}
+\]
+
+with $P[w] \sim \text{Dir}(\mathbf{\alpha})$ (Dirichlet prior).  
+
+Many variants exist, including subtractive and Good-Turing discounting.
+\end{frame}
+
+\begin{frame}{Take-home}
+"Naive" != irrelevant.
+
+Naive Bayes (with smoothing) performs well :
+\begin{itemize}
+\item for simple classification tasks (spam detection, sentiment analysis)
+\item on high-dimensional, sparse data (text notably)
+\end{itemize}
+
+Plus it is computationnally simple and explanaible : that is enough in many contexts. 
+\end{frame}
+
+
+
+
+\begin{frame}{Why we need smoothing}
+
+Some n-grams never occur in training data, but can appear in real text.  Maximum likelihood estimate (MLE) for n-grams:
+\[
+P[w|h] = \frac{c(hw)}{c(h)}
+\]
+If \(c(hw)=0\), then \(P[w|h]=0\)
+
+\medskip
+To avoid this, treat probability as a \emph{distribution} over all possible events:  
+\begin{itemize}
+\item  total probability = 1  
+\item Assign some probability mass to \textbf{unobserved events}  
+\item Observed events get slightly less (discounted) probability mass  
+\end{itemize}
+
+\medskip
+\textbf{Note:} Unlike naive Bayes, we cannot just add a constant; we must ensure it forms a valid \emph{probability distribution}.
+\end{frame}
+
+\begin{frame}{Discounting / Smoothing approaches}
+
+\begin{itemize}
+  \item \textbf{Laplace smoothing (add-one):}  
+    \[
+    P[w|h] = \frac{c(hw)+1}{c(h) + |V|}
+    \]
+
+\begin{itemize}
+    \item Simple: pretend every n-gram occurred at least once.  
+    \item Overestimates unseen events.
+\end{itemize}
+
+  \item \textbf{Absolute discounting:}  
+    \[
+    P[w|h] \propto \max(c(hw) - \delta, 0) / \sum_u c(uw)
+    \]
+
+\begin{itemize}
+    \item Subtractive version of Laplace.  
+    \item Frees probability mass for unseen events.
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Discounting / Smoothing approaches}
+\begin{itemize}
+  \item \textbf{Kneser-Ney discounting:}  
+\begin{itemize}
+    \item Refinement of absolute discounting: \(\delta\) depends on history \(h\).  
+    \item Unseen words that appear in many contexts get more probability.  
+    \item Considered one of the most effective n-gram smoothing methods.
+\end{itemize}
+  \item \textbf{Good-Turing discounting:}  
+    \[
+\begin{aligned}
+    c^*(hw) & = (c(hw)+1) \frac{n_{c(hw)+1}}{n_{c(hw)}}, \\
+  &  n_r = \#\text{ of n-grams occurring } r \text{ times}
+\end{aligned}
+    \]  
+ Unseen events get probability \(n_1/N\).  
+    %- Uses statistics of “counts of counts” to redistribute probability mass.
+\end{itemize}
+
+\medskip
+\textbf{Summary:} All methods borrow probability from observed events and assign it to unseen events, ensuring a valid probability distribution.
+
+\end{frame}
+
+
+\begin{frame}{Modeling sentences with recurrent networks}
+  % RNN language models
+  \begin{columns}
+    \begin{column}{0.07\textwidth}
+      \includegraphics[height=1.3cm]{figs/idea.eps}
+    \end{column}
+    \begin{column}{0.8\textwidth}
+      Use the hidden state vector $h_{i-1}$ as (a summary of) the history of
+      word $w_i$ to predict
+      \[
+      P[w_i|\underbrace{w_{i-1} \ldots w_{1}}_{\operatorname{\tiny full history}}] \doteq f(w_i, h_{i-1})
+      \]
+    \end{column}
+  \end{columns}
+
+Much less parameters than in the feed-forward approach!
+
+\end{frame}
+
+\begin{frame}{Modeling sentences with recurrent networks}
+  % RNN language models continued
+  \begin{columns}
+    \begin{column}{0.5\textwidth}
+      Predict a probability distribution over the vocabulary 
+\begin{itemize}
+\item at each  time step 
+\item based on a feed-forward and softmax projection, 
+\item where
+      $y_t$ is trained to hold probabilities $P[W_{t+1}|h_t]$ for all
+      possible values of $W_{t+1}$
+\end{itemize}
+    \end{column}
+    \begin{column}{0.5\textwidth}
+      \includegraphics[width=\textwidth]{figs/h-to-dist-lm.eps}
+    \end{column}
+  \end{columns}
+
+\vspace{1em}
+  Self-supervised supervision with large
+  amounts of texts, to maximize the log-likelihood
+  \[
+  J(\Theta) = \sum_t \log \left( y_t(\operatorname{index}(w_{t+1})) \right)
+  \]
+\end{frame}
+
+\begin{frame}{A bidirectional variant of RNN-based language models}
+  % BiRNN language models
+
+\begin{columns}
+\begin{column}{0.5\textwidth}
+  Model language as
+  \[
+  P[w_1 \ldots w_n] = P[w_n] P[w_{n-1}|w_n] \ldots P[w_1|w_2 \ldots w_n]
+  \]
+  and combine forward and backward RNN states to predict the
+  probability distribution over words, thus optimizing
+  \[
+  \prod_k P[w_k|w_1, \ldots, w_{k-1}, w_{k+1}, w_n]
+  \]
+\end{column}
+\begin{column}{0.5\textwidth}
+    \includegraphics[width=\textwidth]{figs/bidirlm.eps}
+\end{column}
+\end{columns}
+
+  $h_t = f(h_{t-1}, w_t)$: encode $w_1, \ldots, w_t \;\;\; \longrightarrow$ predict $w_{t+1}$
+  $h'_t = f'(h'_{t+1}, w_t)$: encode $w_t, \ldots, w_n \;\;\; \longrightarrow$ predict $w_{t-1}$
+  $\Longrightarrow$ predict $w_t$ from distribution $y_t = \operatorname{softmax}(A [h_{t-1} h'_{t+1}] + b)$
+\end{frame}
+
+\begin{frame}{Sampling from RNNs is trivial}
+  % Sampling from RNNs
+  \begin{center}
+    \includegraphics[width=\textwidth]{figs/rnn-generator.eps}
+  \end{center}
+  \begin{columns}
+    \begin{column}{0.1\textwidth}
+      \includegraphics[height=1cm]{figs/hazard.eps}
+    \end{column}
+    \begin{column}{0.9\textwidth}
+      {\bf Yet no control on semantics, cannot draw from $P[W_1, \ldots, W_n|X]$}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Beam search decoding}
+
+\begin{columns}[T]
+
+% ---------- Left column: summary ----------
+\begin{column}{0.4\textwidth}
+\medskip
+\begin{itemize}
+  \item Keep the top $k$ partial sequences
+  \item Expand all candidates at each step
+  \item Prune to the $k$ best (by log-probability)
+\end{itemize}
+
+\medskip
+\begin{itemize}
+  \item More fluent and coherent text
+  \item Still no semantic control
+\end{itemize}
+
+\end{column}
+
+% ---------- Right column: image ----------
+\begin{column}{0.6\textwidth}
+  \includegraphics[width=\textwidth]{figs/beamsearch.eps}
+
+  \medskip
+ {\tiny borrowed from Ziang Xie's 2018 practical guide on neural text generation}
+\end{column}
+
+\end{columns}
+
+\medskip
+{\tiny See Zarrieß et al. (2021), \emph{Decoding Methods in Neural Language Generation: A Survey}}
+
+\end{frame}
+
+\begin{frame}{Encoder/decoders in practice}
+  \begin{itemize}
+    \item Consider input sequence backward
+      \begin{itemize}
+        \item process from $x_n$ to $x_1$
+        \item use a bidirectional encoder
+      \end{itemize}
+    \item can layer RNNs, both in encoder and decoder
+    \item better use ground truth in decoder at training time (teacher forcing)
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Not always a good option}
+  \begin{enumerate}
+    \item input message must be fully summarized in a single embedding $h_0$ => large enough ?
+    \item independent choice of words may lead to poor language
+      \begin{itemize}
+        \item syntax violations
+        \item short or truncated outputs
+        \item repeats
+      \end{itemize}
+  \end{enumerate}
+
+\vspace{3em}
+ See Ziang Xie's 2018 practical guide on neural text generation.
+\end{frame}
+
+\begin{frame}{Question Answering: NLP in action *}
+\begin{itemize}
+  \item Extract answers from a text (extractive) or generate answers (generative)
+  \item Types:
+  \begin{itemize}
+    \item Open-domain QA: Wikipedia, web knowledge
+    \item Closed-domain QA: company manuals, biomedical texts
+  \end{itemize}
+  \item Transformer-based models (BERT, T5, GPT) excel at:
+  \begin{itemize}
+    \item Context understanding
+    \item Multi-hop reasoning
+    \item Conversational QA
+  \end{itemize}
+  \item Applications:
+  \begin{itemize}
+    \item Virtual assistants
+    \item Customer support automation
+    \item Educational tutoring systems
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Question Answering: NLP in action *}
+\includegraphics[width=0.7\textwidth]{figs/qa-gen.png}\\ % Example: QA model figure
+
+\tiny borrowed from ruder.io/multi-qa-tutorial/
+\end{frame}

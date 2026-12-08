@@ -1,0 +1,11 @@
+\beamer@sectionintoc {1}{NLP = Natural Language + Processing}{6}{0}{1}
+\beamer@sectionintoc {2}{Language data}{13}{0}{2}
+\beamer@subsectionintoc {2}{1}{Language data in the wild}{14}{0}{2}
+\beamer@subsectionintoc {2}{2}{The symbolic approach}{30}{0}{2}
+\beamer@subsubsectionintoc {2}{2}{1}{Counting: documents as bags of words}{35}{0}{2}
+\beamer@subsectionintoc {2}{3}{Counting: n-gram language models}{53}{0}{2}
+\beamer@subsectionintoc {2}{4}{Vectorizing words and documents}{68}{0}{2}
+\beamer@subsectionintoc {2}{5}{Vectorizing in context: recurrent models}{87}{0}{2}
+\beamer@subsectionintoc {2}{6}{Vectorizing in context: sequence-to-sequence and attention}{96}{0}{2}
+\beamer@subsectionintoc {2}{7}{Vectorizing in context: transformers}{110}{0}{2}
+\beamer@subsectionintoc {2}{8}{Vectorizing in context: pre-training and fine-tuning}{132}{0}{2}

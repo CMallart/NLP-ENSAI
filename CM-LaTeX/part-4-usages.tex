@@ -1,0 +1,346 @@
+
+% ======================================================================
+\section{And now? Usages}
+
+
+% ----------------------------------------------------------------------
+\subsection{Sentiment mining}
+
+\begin{frame}{Opinion Mining / Sentiment Analysis Today}
+\begin{itemize}
+  \item Classify text as positive, negative, or neutral
+  \item Detect nuanced opinions and emotions (anger, joy, sarcasm)
+  \item Applications:
+  \begin{itemize}
+    \item Social media monitoring
+    \item Product review analytics
+    \item Customer support prioritization
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Opinion Mining / Sentiment Analysis Today}
+\includegraphics[width=\textwidth]{figs/sentiment-analysis.png} % Example: BERT sentiment analysis figure
+
+\tiny Pooja Mehta, Sharnil Pandya, A Review On Sentiment Analysis Methodologies,
+Practices And Applications, 2020
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Information extraction}
+
+\begin{frame}{Entity Linking: connecting text to knowledge}
+\begin{itemize}
+  \item Maps mentions in text to entities in a knowledge base (e.g., Wikidata, DBpedia)
+  \item Example: “Apple” → distinguish between the fruit and the company
+  \item Combines:
+  \begin{itemize}
+    \item Named entity recognition (NER)
+    \item Candidate generation and ranking using contextual embeddings
+  \end{itemize}
+  \item Used in:
+  \begin{itemize}
+    \item Knowledge graph population
+    \item Semantic search and question answering
+    \item Digital assistants
+  \end{itemize}
+\end{itemize}
+\centering
+\includegraphics[width=0.7\textwidth]{figs/entity-linking.png} % Example: BLINK paper figure
+\end{frame}
+
+\begin{frame}{Information Extraction: structured data from text}
+\begin{itemize}
+  \item Extract entities, relations, and events from unstructured text
+  \item Example:
+  \begin{itemize}
+    \item Input: “Tesla announced a new Model S on March 1st.”
+    \item Output: (Company=Tesla, Product=Model S, Date=March 1st)
+  \end{itemize}
+  \item Applications:
+  \begin{itemize}
+    \item Knowledge graph building
+    \item Biomedical text mining
+    \item Legal document analysis
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Information Extraction: structured data from text}
+\includegraphics[width=\textwidth]{figs/transformer-relation-extraction.png} % Example: IE pipeline figure
+
+\tiny Raza \& Schwartz (2023). Entity and relation extraction from clinical case reports of COVID-19: a natural language processing approach.
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Chatbots}
+
+\begin{frame}{The Turing Test is easy to cheat...}
+  % ELIZA example
+  \begin{columns}[T,onlytextwidth]
+    \column[c]{0.35\textwidth}
+      \includegraphics[width=\textwidth]{figs/turingtest.png}
+    \column[c]{0.65\textwidth}
+      \begin{block}{ELIZA : Joseph Weizenbaum, MIT, 1966}
+        \begin{itemize}
+        \item[] I am depressed all the time
+        \item[] \texttt{I am sorry to hear you are depressed}
+        \item[] It’s true that I am unhappy
+        \item[] \texttt{Do you think coming here will help you not be unhappy}
+        \item[] I need help, that seems certain
+        \item[] \texttt{What would it mean if you got some help}
+        \item[] Perhaps I could learn to get along with my mother
+        \item[] \texttt{Tell me more about your family}
+        \end{itemize}
+      \end{block}
+  \end{columns}
+\end{frame}
+
+\begin{frame}[fragile]{...with basic rules}
+  % ELIZA rules
+  To try it out : \url{https://www.masswerk.at/elizabot/}
+  \begin{block}{Sample rules for ELIZA}
+  \begin{lstlisting}[breaklines=true]
+  s/.* all .*/IN WHAT WAY?/1 \\
+  s/.*I am (depressed).*/I AM SORRY TO HEAR YOU ARE \1/1
+  s/.* always .*/CAN YOU THINK OF A SPECIFIC EXAMPLE/1
+  \end{lstlisting}
+  \end{block}
+\end{frame}
+
+\begin{frame}{...and now with complex architectures}
+  % GPT-3 example
+  GPT-3 : Tom Brown et al., 2020
+  \vskip 1em
+  \centerline{\includegraphics[width=\textwidth]{figs/gpt-playground.png}}
+  Here, with brute force machine learning behind the scenes
+\end{frame}
+
+\begin{frame}{NLU and Slot Filling: powering virtual assistants}
+\begin{itemize}
+  \item Goal: extract meaning from user queries
+  \item Slot filling: identify specific entities or values
+    \begin{itemize}
+      \item Example: “Book a flight from Paris to London on Monday”
+      \item Slots: \texttt{origin=Paris}, \texttt{destination=London}, \texttt{date=Monday}
+    \end{itemize}
+  \item Intent classification + slot filling = core NLU
+  \item Transformers + pretraining (BERT, RoBERTa) improved accuracy
+\end{itemize}
+\centering
+\includegraphics[width=0.7\textwidth]{figs/slot-filling.eps} % Example: Slot-gated modeling figure
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Models behind the usages}
+
+\begin{frame}{TBD: Learning models}
+  \centering
+  \vfill
+  {\Huge TBD}
+  \vfill
+\end{frame}
+
+\begin{frame}{Text Analytics: turning text into insight}
+\begin{itemize}
+  \item Aggregate, summarize, and visualize text data
+  \item Common tasks:
+  \begin{itemize}
+    \item Topic modeling (e.g., LDA, BERTopic)
+    \item Trend detection in social media
+    \item Clustering documents by semantic similarity
+  \end{itemize}
+  \item Useful in business intelligence, news analytics, and market research
+  \item Transformer embeddings + clustering methods are state-of-the-art
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Text Analytics}
+\includegraphics[width=0.7\textwidth]{figs/bertopic.png} % Example: BERTopic figure
+\end{frame}
+
+% Notes: heuristiques !!
+\begin{frame}{TBD: Heuristics}
+  \centering
+  \vfill
+  {\Huge TBD}
+  \vfill
+\end{frame}
+
+\begin{frame}{TBD: Graphs}
+  \centering
+  \vfill
+  {\Huge TBD}
+  \vfill
+\end{frame}
+
+
+%% ======================================================================
+%% Supplementary material
+%% ======================================================================
+%\section{Supplementary material}
+%\begin{frame}{Conditioning language model on images}
+%  \includegraphics[width=\textwidth]{figs/captions.eps}
+%\end{frame}
+%
+%\begin{frame}{Conditioning language model on images}
+%  \centering
+%  \includegraphics[width=0.7\textwidth]{figs/lstm2.eps}
+%  Training parameters of the RNN on images with human-generated
+%  captions so as to maximize the likelihood of the training caption
+%  texts.
+%\end{frame}
+%
+%
+%
+%7.1 Entity Linking
+%
+%Papers / Resources (with diagrams you can extract):
+%
+%Scalable Zero‑shot Entity Linking with Dense Entity Retrieval (BLINK) — original EMNLP paper
+%📄 https://arxiv.org/pdf/1911.03814.pdf
+%
+%arXiv
+%
+%BLINK overview + code (Facebook research)
+%🧠 https://github.com/facebookresearch/BLINK
+%
+%GitHub
+%
+%GENRE (seq2seq entity linking)
+%🧪 https://huggingface.co/facebook/genre-linking-blink
+%
+%Hugging Face
+%
+%Tip: Figures showing the BLINK bi‑encoder + cross‑encoder retrieval architecture make excellent slides.
+%
+%7.2 NLU and Slot Filling
+%
+%Papers / Resources:
+%
+%BERT for Joint Intent Classification and Slot Filling — includes a model diagram
+%📄 https://arxiv.org/pdf/1902.10909.pdf
+%
+%arXiv
+%
+%JointBERT code repo (contains architecture image you can use)
+%📦 https://github.com/monologg/JointBERT
+%
+%GitHub
+%
+%Look for the diagram that shows one BERT feeding both intent classification and slot tagging.
+%
+%7.3 Opinion Mining / Sentiment Analysis
+%
+%Here are some good general NLP sentiment analysis resources (though not all have figures in PDFs you can link):
+%
+%BERT for Sentiment Analysis papers (arc example)
+%🔍 Search “BERT sentiment analysis arXiv” for figures of model architecture.
+%
+%Papers With Code sentiment task page
+%📌 https://paperswithcode.com/task/sentiment-analysis
+%
+%You can grab result tables / transformer model input diagrams from these.
+%
+%7.4 Information Extraction
+%
+%Good sources with diagrams:
+%
+%Foundation Models for Information Extraction (Springer)
+%🔗 https://link.springer.com/chapter/10.1007/978-3-031-23190-2_5
+%
+%SpringerLink
+%
+%Relation & Entity Extraction overview (informative pipeline images)
+%📰 https://nikhilsrihari-nik.medium.com/identifying-entities-and-their-relations-in-text‑76efa8c18194
+%
+%Medium
+%
+%7.5 Text Analytics
+%
+%Useful references with figurable visualizations:
+%
+%BERTopic (topic modeling) resource/paper
+%🔎 https://arxiv.org/abs/2004.14900
+%
+%Papers With Code — Text Analytics / NLP embeddings
+%📌 https://paperswithcode.com/
+%
+%Visuals you can extract: topic clusters in embedding space, UMAP plots, etc.
+%
+%7.6 Question Answering
+%
+%Key QA papers with diagrams:
+%
+%SQuAD / BERT QA example architecture
+%🔎 https://arxiv.org/abs/1810.04805
+%
+%(searchable general QA BERT paper)
+%
+%Evaluations of transformer QA models (often include architecture figures)
+%🔎 Search “T5 for question answering arXiv” or “SpanBERT QA figures”
+%
+%Papers With Code — Question Answering leaderboard + model illustrations
+%📌 https://paperswithcode.com/task/question-answering
+%
+%Direct URLs You Can Use for Images
+%
+%Here are clickable links to the actual sources where you can extract diagrams:
+%
+%Entity Linking
+%
+%https://arxiv.org/pdf/1911.03814.pdf
+%
+%— BLINK entity‑linking architecture diagram 
+%arXiv
+%
+%https://github.com/facebookresearch/BLINK
+%
+%— project with linked figures 
+%GitHub
+%
+%https://huggingface.co/facebook/genre-linking-blink
+%
+%— GENRE entity linking model 
+%Hugging Face
+%
+%NLU / Slot Filling
+%
+%https://arxiv.org/pdf/1902.10909.pdf
+%
+%— joint intent + slot BERT architecture 
+%arXiv
+%
+%https://github.com/monologg/JointBERT
+%
+%— code with model diagram 
+%GitHub
+%
+%Information Extraction
+%
+%https://link.springer.com/chapter/10.1007/978-3-031-23190-2_5
+%
+%— foundation IE models 
+%SpringerLink
+%
+%https://nikhilsrihari-nik.medium.com/identifying-entities-and-their-relations-in-text‑76efa8c18194
+%
+%— relation/IE pipeline 
+%Medium
+%
+%Text Analytics
+%
+%https://arxiv.org/abs/2004.14900
+%
+%— BERTopic paper with plots you can extract
+%
+%Question Answering
+%
+%https://paperswithcode.com/task/question-answering
+%
+%— collection of QA models and often figures
+
+

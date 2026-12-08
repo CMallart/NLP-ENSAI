@@ -1,0 +1,107 @@
+\documentclass{beamer}
+
+\usetheme{Cy} % Load your custom theme
+\input{cy-config} % Load your configuration
+\usepackage{listings}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{cancel} % for strikethrough in math environments, \cancel
+\usepackage{fontspec}
+%\newfontfamily\ipafont{Charis SIL}
+%\newcommand{\ipa}[1]{{\ipafont [#1]}}
+
+
+
+\title[NLP]{An Introduction to Natural language Processing}
+%\subtitle{Your Subtitle}
+\author[Cyriel Mallart]{Cyriel Mallart}
+\institute{based on the course of Guillaume Gravier}
+\date{January 2027}
+
+\begin{document}
+
+%------------------------------------------------------------------------------------
+\begin{frame}[plain,noframenumbering]
+    \titlepage
+\end{frame}
+
+\begin{frame}{ Who's who}
+  \begin{itemize}
+    \item \textbf{Cyriel Mallart}, NLP engineer, Extia
+    \item[]
+    \item \textbf{Chargé de TD}, affiliation
+  \end{itemize}
+\end{frame}
+
+%------------------------------------------------------------------------------------
+\begin{frame}{Curriculum}
+
+  \textbf{Lectures} (3 x 3h)
+  \begin{enumerate}
+  \item Webmining : how to acquire data ?
+  \item Representing language : from counting to context
+  \item Under-the-hood : basics of linguistics
+  \item Usages  
+  \end{enumerate}
+
+  \textbf{Labs : } (4 x 3h)
+  \begin{enumerate}
+  \item Playing with webmining and spaCy
+  \item Classifying documents : a baseline and your improvement
+  \end{enumerate}
+
+  \textbf{Advanced lab works} (4 x 3h) : Training neural networks
+
+  \textbf{Evaluation}: project report from Lab \#3 \& \#4 for all, plus 20 min oral exam for advanced lab
+
+\end{frame}
+
+\begin{frame}{What we'll see in class}
+
+\begin{enumerate}
+    \item Web mining
+    \item Definitions and framing
+    \item Representing language data
+    \item Essential linguistic basics
+    \item Use-cases
+\end{enumerate}
+\end{frame}
+
+%------------------------------------------------------------------------------------
+\begin{frame}{Resources}
+
+  \begin{itemize}
+    \item  Daniel Jurafsky and James H. Martin, \textit{Speech and Language Processing: An introduction to natural language processing, computational linguistics, and speech recognition}, 2nd edition, Prentice-Hall, 2009. 
+    
+     \item Yoav Goldberg, \textit{Neural Network Methods for Natural Language Processing}, 2017. 
+    
+     \item Kevin Gimpel's \textit{lectures on Natural Language Processing and Advanced Natural Language Processing} 
+    
+     \item Chris Manning, \textit{CS224n Lecture Notes and Videos}
+    
+     \item Jay Alammar's 2018 blog post about transformers
+  \end{itemize}
+    
+\end{frame}
+
+%------------------------------------------------------------------------------------
+%\input{part-1-webmining}
+\input{part-1.5-definitions}
+
+\input{part-2-language-data}
+%\input{part-3-linguistics}
+%\input{part-4-usages}
+
+\begin{frame}{Thank you!}
+  \centering
+  Questions?
+  \vspace{1em}
+
+  %\includegraphics[width=0.4\textwidth]{figs/thanks.eps}
+\end{frame}
+
+% Extra slides that do not fit the new outline (marked with *)
+
+
+\end{document}

@@ -1,0 +1,172 @@
+
+% ======================================================================
+\section{How to get some data ?}
+
+% Notes: 1 lecture
+\begin{frame}{Webmining}
+ \textbf{Data mining} : process of extracting and finding patterns in massive data sets involving methods at the intersection of machine learning, statistics, and database systems href{https://en.wikipedia.org/wiki/Data\_mining}
+
+\vfill
+So \textbf{Web mining} : process of data mining the contents available on the Web
+
+\begin{itemize}
+\item Collect web data
+\item Analyze web data : trends, clustering, classification
+\item Use insights from web data : marketing, business, political, scientific, etc. purposes
+\end{itemize}
+
+Note : training AI is not "mining", just "collecting and using"
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{Collecting web data: APIs, RSS feeds, scraping}
+
+
+% Notes: casse-gueule
+\begin{frame}{Scraping}
+  \centering
+  \vfill
+  \begin{itemize}
+\item Automated web browsing 
+\item Pulls images, text and other information from the internet
+\item Often, pulls the page's html 
+\end{itemize}
+\proscons{\item Large amounts of data quickly \item Easy to automate}{\item Fragile, site-dependent \item Legal grey area \item Many sites block traffic \item Post-processing parsing \item JS scripts}
+  \vfill
+\end{frame}
+
+\begin{frame}{Scraping}
+\begin{lstlisting}[language=Python]
+import requests
+site = "https://en.wikipedia.org/wiki/Cheese"
+headers = {'User-Agent': 'CMallart'}
+res = requests.get(site, headers= headers)
+print(res.content)
+\end{lstlisting}
+\begin{lstlisting}
+<!DOCTYPE html><html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custo
+\end{lstlisting}
+\end{frame}
+
+\begin{frame}{Scraping}
+\begin{lstlisting}[language=Python]
+from bs4 import BeautifulSoup
+soup = BeautifulSoup(res.content, 'html.parser')
+print(soup.prettify())
+\end{lstlisting}
+
+\begin{verbatim}
+<!DOCTYPE html>
+<html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard skin-underline-clientpref-browser" dir="ltr" lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <title>
+   Cheese - Wikipedia
+  </title>
+  <script>
+   (function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard skin-underline-clientpref-browser";var 
+\end{verbatim}
+\end{frame}
+
+
+\begin{frame}{Scraping}
+\begin{lstlisting}[language=Python]
+content = soup.find('div', class_='mw-page-container')
+if content:
+    for para in content.find_all('p'):
+        print(para.text.strip())
+else:
+    print("No article content found.")
+\end{lstlisting}
+
+\begin{lstlisting}
+Cheese is a type of dairy product produced in a range of flavors, textures, and forms by curdling of milk, usually from cows, goats or sheep, and sometimes of water buffalo. During production, milk is usually acidified and either the enzymes of rennet or bacterial enzymes with similar activity are added to cause the protein casein to coagulate. The solid curds, consisting of proteins and milkfat, are then separated from the liquid whey and pressed into finished cheese.[1] Some cheeses have aromatic molds on the outer layer or rind, while others have them throughout.
+Over a thousand types of cheese exist, produced in various countries. Their styles, textures and flavors depend on the origin of the milk (including the animal's diet), whether they have been pasteurised, the butterfat content, the bacteria and mold, the processing, and how long they have been aged. Herbs, spices, or wood smoke may be used as flavoring agents. Other added ingredients may include black pepper, garlic, chives or cranberries. A cheesemonger, or specialist seller of cheeses, may have expertise with selecting, purchasing, receiving, storing and ripening cheeses.[2]
+Most cheeses are acidified by bacteria, which turn milk sugars into lactic acid; the addition of rennet completes the curdling. Vegetarian varieties of rennet are available; most are produced through fermentation by the fungus Mucor miehei, but others have been extracted from Cynara thistles. For a few cheeses, the milk is curdled by adding acids such as vinegar or lemon juice.
+Cheese is valued for its portability, long shelf life, and high content of fat, protein, calcium, and phosphorus. Cheese is more compact and has a longer shelf life than milk.[3] Hard cheeses, such as Cheddar and Parmesan, last longer than soft cheeses, such as Brie or goat's milk cheese. The long storage life of some cheeses, especially when encased in a protective rind, allows producers to sell when markets are favourable. Vacuum packaging of block-shaped cheeses and gas-flushing of plastic bags with mixtures of carbon dioxide and nitrogen are used for storage and mass distribution of cheeses in the 21st century,[3] compared with the paper and twine that was used in the 20th and 19th century.
+A cheesemonger is a tradesperson who specializes in cheese by selling, curating, and caring for it.
+The word cheese comes from Latin caseus,[4] from which the modern word casein is derived. The earliest source is the conjectured proto-Indo-European root *kwat-, which means "to ferment, become sour". That gave rise to cīese or cēse (in Old English) and chese (in Middle English).[5]
+
+\end{lstlisting}
+\end{frame}
+
+
+\begin{frame}{Web APIs}
+  \centering
+  \vfill
+  \begin{itemize}
+\item Set of agreed-upon rules, formats and protocols to exchange information (REST, SOAP, Websockets...)
+\item Contract between application and third-party for accessing data
+\item Client asks, server answers
+\end{itemize}
+\proscons{\item Convenient and fast data gathering \item Consistent format \item Reliable information}{\item Restricted to provider's authorized data \item Limit or connexion rates \item Open Data not the norm}
+  \vfill
+\end{frame}
+
+\begin{frame}{REST API}
+\begin{lstlisting}[language=Python]
+r = requests.get("https://en.wikipedia.org/w/rest.php/v1/page/Cheese", headers=headers)
+\end{lstlisting}
+
+\begin{lstlisting}
+{"id":11749910,"key":"Cheese","title":"Cheese","latest":{"id":1389148414,"timestamp":"2026-12-02T02:00:03Z"},"content_model":"wikitext","license":{"url":"https://creativecommons.org/licenses/by-sa/4.0/deed.en","title":"Creative Commons Attribution-Share Alike 4.0"},"source":"{{Short description|Curdled milk food product}}\\n{{Other uses}}\\n{{pp|small=yes}}\\n{{pp-move}}\\n{{Use American English|date=August 2026}}\\n{{Use mdy dates|date=August 2026}}\\n{{Infobox food\\n| name               = Cheese\\n| image              = File:International cheese platters.jpg\\n| image_size         = 300px\\n| caption            = A platter with cheese and [[Garnish (cooking)|garnish]]\\n| alt                = photograph\\n| country            = [[The Middle East]] and [[Fertile Crescent]]\\n| creator            = \\n| type               = [[Dairy]]\\n| served             = \\n| main_ingredient    = [[Milk]]\\n| variations         = [[Blue cheese]], Cheese with holes, and more\\n| calories           = 60 to 135\\n| other              = \\n}}\\n[[File:Clara Peeters - Still Life with Cheeses, Almonds and Pretzels.jpg|thumb|alt=|link=| upright=1.2 |Cheeses in art: \'\'[[Still Life with Cheeses, Almonds and Pretzels]]\'\', [[Clara Peeters]], {{circa |1615}}]]\\n\'\'\'Cheese\'\'\' is a type of [[dairy product]] produced in a range of flavors, [[Mouthfeel|textures]], and forms by [[curdling]] of [[milk]], usually from [[cow]]s, [[goat]]s or [[sheep milk|sheep]], and sometimes of [[water buffalo]]. During production, milk is usually [[acid]]ified and either the enzymes of [[rennet]] or bacterial enzymes with similar activity are added to cause the protein [[casein]] to coagulate. The solid [[curd]]s, consisting of proteins and [[milkfat]], are then separated from the liquid [[whey]] and pressed into finished cheese
+\end{lstlisting}
+\end{frame}
+
+\begin{frame}{RSS feeds}
+  \centering
+  \vfill
+  \begin{itemize}
+\item Standardised format to publish content, with a subscription model
+\item Blog entries, news headlines, podcasts
+\item Feed pushes to client when available
+\end{itemize}
+\proscons{\item Standardized \item Anonymity \item Chronological information}{\item Need to subscribe to relevant feeds \item Unfiltered content \item Organization chronological in order of publication}
+  \vfill
+\end{frame}
+
+
+% Notes: Kahoot (margin note next to the APIs / RSS / scraping bracket)
+%\begin{frame}{TBD: Kahoot on APIs, RSS feeds and scraping}
+  %\centering
+  %\vfill
+  %{\Huge TBD}
+  %\vfill
+%\end{frame}
+
+
+% ----------------------------------------------------------------------
+\subsection{What we do with it now ?}
+
+\begin{frame}{ Processing images and texts}
+  \centering
+Data mining includes analysis of data, to gain insight. 
+ \begin{itemize}
+\item Large amounts to store and treat: data warehouses, data lakes, Big Data
+\item But also smaller datasets, and usual statistical models
+\end{itemize}
+\end{frame}
+
+\begin{frame}{To what end ?}
+
+Common tasks of web mining revolve around business needs : 
+ \begin{itemize}
+\item Anomaly detection : insurance fraud detection
+\item Association rule learning : market basket analysis for marketing products
+\item Clustering : tailored advertising
+\item Classification : spam detection
+\item Regression : risk of dropping out for university students
+\item Summarization : data visualization
+\end{itemize}
+\end{frame}
+
+\begin{frame}{A recent derivative : "Lean Dead Internet Theory"}
+\begin{itemize}
+\item Dead Internet Theory : conspiracy theory dating back before AI
+\item We must admit that some of the core principles of the DIT are convergent with our technical and historical experience. Unfortunately, conspiracy theorists augment these very plausible observations with their own mix of biases and agendas, leading to implausibility and absurdity, which in turn leads to rejection. But it is a mistake of the first order to dismiss the core criticisms unequivocally. Hal Berghel
+\item 60\% of all traffic on the internet is bots %\href{https://radar.cloudflare.com/bots}
+\item 10 \% of the internet is AI content https://www.pewresearch.org/data-labs/2026/08/20/how-much-of-the-internet-is-written-with-ai/ : what about AI trained on web content in the future ?
+\end{itemize}
+
+\end{frame}

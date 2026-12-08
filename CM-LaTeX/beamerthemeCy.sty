@@ -1,0 +1,166 @@
+% =====================================================================
+%  Cy Beamer Theme
+% =====================================================================
+
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{beamerthemeCy}[2025/01/01 Clean Cy Theme]
+
+% Dependencies ---------------------------------------------------------
+\RequirePackage{fontspec}
+\RequirePackage{xcolor}
+
+% ---------------------------------------------------------------------
+% Color definitions
+% ---------------------------------------------------------------------
+\definecolor{background}{HTML}{FFF8EE}
+\definecolor{accent1}{HTML}{6EDFD2}
+\definecolor{accent2}{HTML}{F4A472}
+\definecolor{accent3}{HTML}{FFE578}
+\definecolor{accent3muted}{HTML}{E2D48C}
+\definecolor{notquiteblack}{HTML}{2A2A2A}
+
+% Master text colors
+\setbeamercolor{normal text}{bg=background, fg=notquiteblack}
+\setbeamercolor{structure}{fg=accent3} % applies to itemize symbols etc.
+
+% Title/Frametitle -----------------------------------------------------
+\setbeamercolor{title}{fg=notquiteblack, bg=accent1}
+\setbeamercolor{subtitle}{fg=notquiteblack}
+\setbeamercolor{frametitle}{fg=notquiteblack, bg=accent1}
+
+% Blocks ---------------------------------------------------------------
+\setbeamercolor{block title}{fg=notquiteblack, bg=accent2}
+\setbeamercolor{block body}{fg=notquiteblack, bg=background}
+\setbeamercolor{block border}{fg=notquiteblack}
+
+% Lists ---------------------------------------------------------------
+\setbeamertemplate{itemize items}[circle]
+\setbeamercolor{itemize item}{fg=accent3}
+\setbeamercolor{itemize subitem}{fg=accent3}
+\setbeamertemplate{enumerate items}[default]
+\setbeamercolor{enumerate item}{fg=accent2}
+
+% Alert blocks --------------------------------------------------------
+\setbeamercolor{block title alerted}{fg=notquiteblack, bg=accent3}
+\setbeamercolor{block body alerted}{fg=notquiteblack, bg=background}
+
+% Remove navigation symbols -------------------------------------------
+\setbeamertemplate{navigation symbols}{}
+
+% ---------------------------------------------------------------------
+% Custom Title Page
+% ---------------------------------------------------------------------
+\setbeamertemplate{title page}{
+  \vfill
+  \centering
+  \begin{beamercolorbox}[sep=8pt, center]{title}
+    \usebeamerfont{title}\inserttitle
+    \ifx\insertsubtitle\empty\else
+      \vskip0.5em
+      {\usebeamerfont{subtitle}\usebeamercolor[fg]{subtitle}\insertsubtitle}
+    \fi
+  \end{beamercolorbox}
+
+  \vskip1em
+  \begin{beamercolorbox}[sep=8pt, left]{author}
+    \usebeamerfont{author}\insertauthor
+  \end{beamercolorbox}
+
+  \vskip0.5em
+  \begin{beamercolorbox}[sep=8pt, left]{institute}
+    \usebeamerfont{institute}\insertinstitute
+  \end{beamercolorbox}
+    %\begin{beamercolorbox}[sep=8pt, left, shadow=false, rounded=false]{date}
+    %    \usebeamerfont{date}\insertdate
+    %\end{beamercolorbox}
+    %\vfill
+  \vskip1em
+  \includegraphics[width=0.45\textwidth]{figs/ensai.png}
+  \vfill
+}
+
+% ---------------------------------------------------------------------
+% Frametitle
+% ---------------------------------------------------------------------
+\setbeamertemplate{frametitle}{
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth, ht=1.7em, dp=0.5em,
+      leftskip=0.3cm, rightskip=0.3cm]{frametitle}
+    \usebeamerfont{frametitle}\insertframetitle
+  \end{beamercolorbox}
+}
+
+% ---------------------------------------------------------------------
+% Footline (Author | Title | Date/Slide#)
+% ---------------------------------------------------------------------
+
+% Fix explicit colour definitions to avoid Beamer's fallback palette
+\setbeamercolor{author in head/foot}{fg=accent3muted, bg=background}
+\setbeamercolor{title in head/foot}{fg=accent3muted, bg=background}
+\setbeamercolor{page in head/foot}{fg=accent3muted, bg=background}
+
+\setbeamertemplate{footline}{
+  \leavevmode
+  \hbox{
+    \begin{beamercolorbox}[wd=.33\paperwidth, ht=2.25ex, dp=1ex, left]{author in head/foot}
+      \usebeamerfont{author in head/foot}\insertshortauthor
+    \end{beamercolorbox}
+    \begin{beamercolorbox}[wd=.3\paperwidth, ht=2.25ex, dp=1ex, left]{title in head/foot}
+      \usebeamerfont{title in head/foot}\insertshorttitle
+      \hspace*{1em}
+      \insertshortdate
+    \end{beamercolorbox}
+    \begin{beamercolorbox}[wd=.33\paperwidth, ht=2.25ex, dp=1ex, right]{page in head/foot}
+      \usebeamerfont{page in head/foot}
+      \insertframenumber{} %/ \inserttotalframenumber\hspace*{1ex}
+    \end{beamercolorbox}
+  }
+  \vskip0pt
+}
+
+% ------------------------------------------------------------
+% Section page (clean, minimal)
+% ------------------------------------------------------------
+\setbeamercolor{section title}{fg=notquiteblack,bg=accent1}
+\setbeamerfont{section title}{size=\Large,series=\bfseries}
+
+\setbeamertemplate{section page}{
+  \begin{centering}
+    \vfill
+    \begin{beamercolorbox}[sep=12pt, center]{section title}
+      \usebeamerfont{section title}\insertsection
+    \end{beamercolorbox}
+    \vfill
+  \end{centering}
+}
+
+% ------------------------------------------------------------
+% Subsection page (clean, minimal)
+% ------------------------------------------------------------
+\setbeamerfont{subsection title}{series=\itshape}
+\setbeamercolor{subsection title}{fg=notquiteblack,bg=accent2}
+
+\setbeamertemplate{subsection page}{
+  \begin{centering}
+    \vfill
+    \begin{beamercolorbox}[sep=12pt, center]{subsection title}
+      \usebeamerfont{subsection title}\insertsubsection
+    \end{beamercolorbox}
+    \vfill
+  \end{centering}
+}
+
+
+% ---------------------------------------------------------------------
+% Cemetery of bad ideas
+% ---------------------------------------------------------------------
+
+% remove footer and page count for the title page
+%\AtBeginDocument{
+ % \addtobeamertemplate{title page}{
+  %  \begingroup
+   % \setbeamertemplate{footline}{}
+  %}{
+   % \endgroup
+ % }
+%}

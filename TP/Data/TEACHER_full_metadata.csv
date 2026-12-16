@@ -1,0 +1,474 @@
+track_id,title,duration,artist_id,artist,album_id,explicit,genres_all,genre,n_words,is_blind,sample_id
+2177859,My Destiny,289,3445,Lionel Richie,217868,False,['Pop'],Pop,451,False,0
+4236617722,Snakes for Dinner,297,9267,Mastodon,1059270722,False,['Metal'],Metal,199,False,1
+1063667362,The Dance,415,8815,Garth Brooks,169815512,False,"['Country', 'Singer & Songwriter']",Country,187,False,2
+467064822,Lightning Strike,209,533,Judas Priest,57935042,False,"['Rock', 'Hard Rock', 'Metal']",Rock,218,False,3
+78527813,If I Lose Myself,213,74398,OneRepublic,7811259,False,['Pop'],Pop,242,False,4
+2133419777,True Love,257,158868,SOJA,403069927,False,['Reggae'],Reggae,290,True,5
+111488060,How Many More Years,162,8987,Howlin' Wolf,11580960,False,['Pop'],Pop,109,False,6
+662568432,Fields of Verdun,197,12022,Sabaton,93065062,False,['Rock'],Rock,307,False,7
+1378342642,happier,176,11152580,Olivia Rodrigo,231552772,True,['Pop'],Pop,272,False,8
+400418982,Everything Is Everything,293,1117,Ms. Lauryn Hill,47131362,False,['Pop'],Pop,339,False,9
+438835632,Love Has Found Its Way,270,7056,Dennis Brown,53120382,False,['Reggae'],Reggae,238,False,10
+8011850,Just the Way You Are,220,429675,Bruno Mars,739505,False,['Pop'],Pop,290,False,11
+383831771,Looks Are Deceiving,278,254,Damian Marley,44674601,False,['Reggae'],Reggae,368,False,12
+116348464,Here Comes The Sun,184,1,The Beatles,12047952,False,['Rock'],Rock,154,False,13
+859494212,BEST INTEREST,127,1194083,"Tyler, The Creator",128314212,True,['Rap/Hip Hop'],Rap/Hip Hop,269,False,14
+548348732,Venom,270,13,Eminem,72000342,True,['Rap/Hip Hop'],Rap/Hip Hop,883,False,15
+3785899272,Changes,284,647,Black Sabbath,901400982,False,['Rock'],Rock,118,True,16
+1573566,I Wanna Fuck You,179,3,Snoop Dogg,161329,True,['Rap/Hip Hop'],Rap/Hip Hop,527,False,17
+4349978092,I Don't Trust Tomorrow,219,327,Bullet for My Valentine,1122311622,False,['Metal'],Metal,310,False,18
+623616,Bark at the Moon,256,823,Ozzy Osbourne,78194,False,"['Rock', 'Hard Rock', 'Metal']",Rock,169,False,19
+534627,In Time,347,229,Sly & The Family Stone,71160,False,['Soul & Funk'],Soul & Funk,363,False,20
+967154,Miss You,360,620,Etta James,108207,False,"['Rock', 'Blues']",Rock,315,False,21
+940332,Chasing Pavements,210,75798,Adele,105781,False,['Pop'],Pop,290,False,22
+1816865947,Quittin' Time,220,71855892,Zach Bryan,333819217,False,['Country'],Country,241,False,23
+15178364,Rooster,374,691,Alice in Chains,1398607,False,['Rock'],Rock,173,False,24
+7667065,Runaway,548,230,Kanye West,707965,True,['Rap/Hip Hop'],Rap/Hip Hop,593,False,25
+2590770,Okie From Muskogee,160,8510,Merle Haggard,252790,False,"['Country', 'Rock']",Country,175,False,26
+1146464802,I Saw Mommy Kissing Santa Claus,132,9052,Amy Winehouse,187261092,False,['Pop'],Pop,114,True,27
+70896488,Get Down,244,73,Nas,6960122,True,['Rap/Hip Hop'],Rap/Hip Hop,646,False,28
+78670918,Babe I'm Gonna Leave You,402,848,Led Zeppelin,7824584,False,['Rock'],Rock,259,False,29
+1477631032,What Have I Done Wrong (Featuring Joe Bonamassa),235,10375,John Mayall,254809962,False,"['Rock', 'Blues']",Rock,157,False,30
+1097090202,Glock In My Lap,193,4968870,Metro Boomin,177029662,True,['Rap/Hip Hop'],Rap/Hip Hop,539,False,31
+2133419787,Jah Atmosphere,282,158868,SOJA,403069927,False,['Reggae'],Reggae,251,True,32
+102173140,Here I Come,260,2327,Barrington Levy,10610880,False,['Reggae'],Reggae,570,False,33
+75765356,My Best Friend,279,333,Tim McGraw,7505671,False,['Country'],Country,305,False,34
+916426,Sing For The Moment,339,13,Eminem,103248,True,['Rap/Hip Hop'],Rap/Hip Hop,829,False,35
+3553155341,Screwface Capital,253,11256100,Dave,820326491,True,['Rap/Hip Hop'],Rap/Hip Hop,660,False,36
+14458095,Beast Of Burden,265,11,The Rolling Stones,1327607,False,['Rock'],Rock,303,False,37
+722093262,Forty Six & 2,362,689,TOOL,105614492,False,"['Rock', 'Hard Rock', 'Metal']",Rock,295,True,38
+82198064,American Kids,183,347,Kenny Chesney,8244116,False,['Country'],Country,341,False,39
+2057223007,Heart on Fire,238,4578590,Little Simz,384131297,True,['Rap/Hip Hop'],Rap/Hip Hop,578,True,40
+1099253,The Hunter,165,4192,Albert King,118589,False,"['Rock', 'Blues']",Rock,152,False,41
+1587030582,Without Words In The Way,276,16052,Beth Hart,279613422,False,"['Rock', 'Blues']",Rock,152,True,42
+136341550,My Generation,197,817,The Who,14582072,False,['Rock'],Rock,277,False,43
+3129579,(I Can't Help) Falling In Love With You,204,165,UB40,301763,False,['Reggae'],Reggae,142,False,44
+3200551,Check Yo Self,222,2353,Ice Cube,306774,True,['Rap/Hip Hop'],Rap/Hip Hop,645,False,45
+533609402,Don’t Matter To Me,246,246791,Drake,69319552,False,['Rap/Hip Hop'],Rap/Hip Hop,309,False,46
+5425213,All The Right Moves,241,74398,OneRepublic,496751,False,['Pop'],Pop,439,False,47
+36356521,Born in Winter,231,2993,Gojira,3535971,False,['Metal'],Metal,116,False,48
+3614128,Alabama Song (Whisky Bar),197,847,The Doors,340878,False,['Rock'],Rock,206,False,49
+98536828,Ghetto Bird,231,2353,Ice Cube,10070146,True,['Rap/Hip Hop'],Rap/Hip Hop,627,False,50
+549826,Downpressor Man,386,2326,Peter Tosh,72314,False,['Pop'],Pop,253,False,51
+63480991,Songbird,200,169,Fleetwood Mac,6237061,False,['Rock'],Rock,125,False,52
+587756192,Sundress,158,1518490,A$AP Rocky,79004672,True,"['Rap/Hip Hop', 'Pop']",Rap/Hip Hop,273,False,53
+2694182482,Tie Up,188,210016,Zac Brown Band,557445502,False,['Country'],Country,359,False,54
+3132028,Help Me Through The Day,267,8569,Freddie King,301880,False,"['Rock', 'Blues']",Rock,118,False,55
+1246285062,Drunk (And I Don't Wanna Go Home),246,5057,Miranda Lambert,208136392,False,"['Alternative', 'Pop']",Pop,427,False,56
+15640851,Bonkers,176,2388,Dizzee Rascal,1444367,False,['Rap/Hip Hop'],Rap/Hip Hop,354,True,57
+3063158,Redemption Song,207,405,Johnny Cash,294538,False,['Country'],Country,213,False,58
+61622820,Would I Lie to You,185,76785,Ali Campbell,6038785,False,['Pop'],Pop,277,True,59
+4952964,All Along The Watchtower,241,849,Jimi Hendrix,454056,False,['Rock'],Rock,141,False,60
+548854112,Cool Down The Pace,316,7065,Gregory Isaacs,72089352,False,['Reggae'],Reggae,284,False,61
+471590722,Do You Read Me,318,10543,Rory Gallagher,58738082,False,"['Rock', 'Blues']",Rock,177,False,62
+2485118,Single Ladies (Put a Ring on It),193,145,Beyoncé,244223,False,['Pop'],Pop,577,False,63
+548875702,I Got You Babe,145,620,Etta James,72092242,False,"['Rock', 'Blues']",Rock,237,False,64
+78227623,Smokin' Love,217,393920,Stick Figure,7778449,False,['Reggae'],Reggae,351,False,65
+1587111842,Bang Bang Boom Boom,217,16052,Beth Hart,279629062,False,"['Rock', 'Blues']",Rock,211,True,66
+4292571182,Last Thing You Need (from GTAVI: The Album),196,7188840,Morgan Wallen,1081082672,False,['Country'],Country,402,False,67
+93029240,Heartbeat Song,198,68,Kelly Clarkson,9445668,False,"['Alternative', 'Dance', 'Pop', 'Rock']",Pop,438,False,68
+847997,Girl from the North Country,222,405,Johnny Cash,97550,False,['Country'],Country,198,False,69
+116348340,Twist And Shout,153,1,The Beatles,12047942,False,['Rock'],Rock,190,False,70
+679630032,Night Witches,181,12022,Sabaton,96854542,False,['Metal'],Metal,295,False,71
+82697676,Let It Be,218,6464,John Denver,8305100,False,"['Country', 'Folk']",Country,243,False,72
+50362031,Me and the Devil Blues,157,3120,Robert Johnson,4854231,False,"['Rock', 'Blues']",Rock,156,True,73
+1496603772,Soldier of Heaven,218,12022,Sabaton,259463772,False,['Rock'],Rock,274,False,74
+2671184602,Alone Together (feat. Keyon Harrold),270,265084,Gary Clark Jr.,550558532,False,['Rock'],Rock,372,False,75
+10701646,Tight Ship,255,13025,Stephen Marley,978377,False,['Reggae'],Reggae,468,True,76
+678044,Basket Case,181,52,Green Day,81912,False,"['Alternative', 'Rock', 'Rock Indé/Pop Rock']",Rock,173,False,77
+4420945661,Paradise Of Sinners,191,1245,Trivium,1149268061,False,"['Rock', 'Metal']",Rock,294,False,78
+116348656,Let It Be,243,1,The Beatles,12047958,False,['Rock'],Rock,245,False,79
+1023995,Reggae Street,209,2425,Jimmy Cliff,112531,False,['Pop'],Pop,382,False,80
+107471924,Moonage Daydream,279,997,David Bowie,11205422,False,['Pop'],Pop,205,False,81
+7512054,Family Portrait,296,69925,P!nk,692684,True,['Pop'],Pop,668,True,82
+1559878,Handsworth Revolution,322,6542,Steel Pulse,160207,False,['Pop'],Pop,322,False,83
+3750970272,I'm Alright,218,183674,Maxi Priest,889067052,False,['Reggae'],Reggae,381,False,84
+4045817471,hate that i made you love me,198,1562681,Ariana Grande,991609961,False,['Pop'],Pop,336,False,85
+1791779377,Better Man,321,69959,Keb' Mo',327577877,False,['Pop'],Pop,354,False,86
+116348462,I Want You (She's So Heavy),465,1,The Beatles,12047952,False,['Rock'],Rock,167,False,87
+533801982,Come Back to Earth,161,632926,MAC MILLER,69352202,False,['Rap/Hip Hop'],Rap/Hip Hop,167,False,88
+531950,Highwayman,183,8955,Waylon Jennings,70961,False,['Country'],Country,232,False,89
+116348454,Something,181,1,The Beatles,12047952,False,['Rock'],Rock,127,False,90
+820603042,Human Market Place,272,7058,Third World,120789672,False,['Pop'],Pop,40,False,91
+1190506,Love Me Like a Man,192,199,Bonnie Raitt,127009,False,['Rock'],Rock,196,False,92
+4236617732,Out Like a Lamb,338,9267,Mastodon,1059270722,False,['Metal'],Metal,208,False,93
+788807,Stricken,245,2127,Disturbed,92280,False,"['Rock', 'Hard Rock']",Rock,325,False,94
+737967302,Lover,221,12246,Taylor Swift,108447472,False,['Pop'],Pop,261,False,95
+585594662,Rime of the Ancient Mariner,818,931,Iron Maiden,78629152,False,['Rock'],Rock,641,False,96
+3003810431,Truck Still Works,212,2554,Brad Paisley,645684401,False,['Country'],Country,396,False,97
+3873391951,Honey Hush,269,5020,Albert Collins,929572531,False,"['Rock', 'Blues']",Rock,179,False,98
+1036185,Perpetual Blues Machine,195,69959,Keb' Mo',113410,False,['Pop'],Pop,272,False,99
+831216,Wanna Be Startin' Somethin',363,259,Michael Jackson,96126,False,['Pop'],Pop,946,False,100
+538694752,Spoonful,165,8987,Howlin' Wolf,70205622,False,"['Rock', 'Blues']",Rock,155,False,101
+530300541,Street 66,224,6275,Linton Kwesi Johnson,68685701,False,['Pop'],Pop,218,False,102
+2756727481,No. 1 Headband,263,5047,Lupe Fiasco,575083101,True,['Rap/Hip Hop'],Rap/Hip Hop,571,False,103
+82199332,Womanizer,223,483,Britney Spears,8244316,False,['Pop'],Pop,560,False,104
+3930376831,Awake Tonight,190,3469,Sia,950818011,False,"['Dance', 'Pop']",Pop,241,True,105
+4091936761,Who Wants to Live Forever,316,412,Queen,1007321401,False,['Rock'],Rock,125,False,106
+542389502,God is a woman,197,1562681,Ariana Grande,70912182,True,['Pop'],Pop,437,False,107
+12292154,She,253,1194083,"Tyler, The Creator",1129652,True,['Rap/Hip Hop'],Rap/Hip Hop,669,False,108
+962204,She Thinks My Tractor's Sexy,248,347,Kenny Chesney,107865,False,['Country'],Country,325,False,109
+531967,Chattahoochee,236,517,Alan Jackson,70963,False,['Country'],Country,353,False,110
+4216408552,Sleeping Sun,286,1026,Nightwish,1051375482,False,['Metal'],Metal,190,False,111
+95322306,Unwound,144,5235,George Strait,9698346,False,['Country'],Country,193,False,112
+1345161962,Somehow You Do,237,7503,Reba McEntire,223234952,False,['Country'],Country,276,False,113
+935787622,Sweet Little Angel,330,8989,Big Mama Thornton,143057702,False,"['Rock', 'Blues']",Rock,270,False,114
+6927602,Papa Was A Rolling Stone,202,2730,The Temptations,639596,False,"['R&B', 'Soul & Funk']",Soul & Funk,409,False,115
+555636502,The Gambler,210,2735,Kenny Rogers,73301172,False,['Country'],Country,413,False,116
+65163036,California Love,348,167095,2Pac,6385685,True,['Rap/Hip Hop'],Rap/Hip Hop,566,False,117
+2047662407,Too Many Nights,199,4968870,Metro Boomin,382760377,True,['Rap/Hip Hop'],Rap/Hip Hop,476,False,118
+4420945691,Devour Your Dreams,216,1245,Trivium,1149268061,False,"['Rock', 'Metal']",Rock,350,False,119
+557641,Living After Midnight,210,533,Judas Priest,72977,False,"['Rock', 'Hard Rock', 'Metal']",Rock,200,False,120
+14404294,Whiskey Lullaby (feat. Alison Krauss),259,2554,Brad Paisley,1321143,False,['Country'],Country,327,False,121
+14884615,This Christmas,241,116,Christina Aguilera,1280346,False,['Pop'],Pop,293,False,122
+2811058552,Think I'm In Love With You,277,343290,Chris Stapleton,589662832,False,['Country'],Country,359,False,123
+1126334,Dragula,277,856,Rob Zombie,121061,False,['Pop'],Pop,287,False,124
+1960360427,Hide & Seek,208,4841158,Stormzy,365443667,True,['Rap/Hip Hop'],Rap/Hip Hop,483,False,125
+530300581,Loraine,246,6275,Linton Kwesi Johnson,68685701,False,['Pop'],Pop,301,False,126
+2590775,The Fightin' Side Of Me,169,8510,Merle Haggard,252790,False,"['Country', 'Rock']",Country,278,False,127
+5636520,Have You Ever Loved A Woman,765,8569,Freddie King,514632,False,"['Rock', 'Blues']",Rock,130,False,128
+66404487,Come & Get It,231,292185,Selena Gomez,6495493,False,['Pop'],Pop,336,False,129
+567771,I Will Always Love You,174,8741,Dolly Parton,73769,False,['Country'],Country,118,False,130
+1195560,Psychosocial,284,117,Slipknot,127402,False,['Metal'],Metal,316,False,131
+5398271,Ain't No Grave,173,405,Johnny Cash,494392,False,['Country'],Country,218,False,132
+1410738042,Woman,172,5578942,Doja Cat,238876612,True,['Pop'],Pop,430,True,133
+417381532,The Older I Get,229,517,Alan Jackson,49846732,False,['Country'],Country,224,False,134
+541320,Wu-Tang Clan Ain't Nuthing ta F' Wit,216,273,Wu-Tang Clan,71652,True,['Rap/Hip Hop'],Rap/Hip Hop,547,False,135
+8086128,Turning Tables,250,75798,Adele,746059,False,['Pop'],Pop,250,False,136
+65690435,Bloodline,216,3048,Slayer,6439869,False,['Metal'],Metal,244,False,137
+5093609,How Soon Is Now?,407,1297,The Smiths,467267,False,"['Alternative', 'Rock']",Rock,204,False,138
+136336118,Versace on the Floor,261,429675,Bruno Mars,14581500,False,['Pop'],Pop,334,False,139
+2134778517,Take Me Back To Eden,500,11025166,Sleep Token,403397427,False,['Metal'],Metal,408,False,140
+66285463,Rock And Roll (In A Black Hole),254,856,Rob Zombie,6485059,True,['Rock'],Rock,442,False,141
+1682755287,Louise McGhee,404,9524,Son House,302154937,False,"['Rock', 'Blues']",Rock,464,False,142
+662896,Hollow,345,2969,Pantera,80396,True,['Rock'],Rock,213,False,143
+2005327497,Nightshift,295,4762,Bruce Springsteen,373397747,False,['Rock'],Rock,279,False,144
+585875372,Seventh Son of a Seventh Son,594,931,Iron Maiden,78677632,False,['Rock'],Rock,229,False,145
+2656822772,Dark Matter,211,1319,Pearl Jam,546047952,False,['Rock'],Rock,193,False,146
+610026,Am I Wrong,138,69959,Keb' Mo',77243,False,"['Rock', 'Blues']",Rock,210,False,147
+3579685441,Elizabeth Taylor,208,12246,Taylor Swift,829966251,False,['Pop'],Pop,435,False,148
+646290872,Jungle Boogie,186,305,Kool & The Gang,89920242,False,['Pop'],Pop,273,False,149
+8074991,Concrete Castle King,219,7056,Dennis Brown,744980,False,['Reggae'],Reggae,185,False,150
+69122686,Slow Down,210,292185,Selena Gomez,6774102,False,['Pop'],Pop,377,False,151
+713829,"Kick, Push",253,5047,Lupe Fiasco,85303,False,['Rap/Hip Hop'],Rap/Hip Hop,628,False,152
+3656602362,Tomorrow on My Shoulders,208,76785,Ali Campbell,856637932,False,['Reggae'],Reggae,265,True,153
+113418522,I Know What You Did Last Summer,223,5962948,Shawn Mendes,11748100,False,['Pop'],Pop,684,False,154
+487029692,Don't Make Me Wait,213,461,Shaggy,61416452,False,['Reggae'],Reggae,427,False,155
+88951447,Black Magic,243,3048,Slayer,8991837,False,['Metal'],Metal,111,False,156
+78671033,Ramble On,274,848,Led Zeppelin,7824595,False,['Rock'],Rock,390,False,157
+3089049,Hangar 18,311,3487,Megadeth,299180,False,['Rock'],Rock,88,False,158
+116914036,Shine On You Crazy Diamond (Pts. 1-5),812,860,Pink Floyd,12114242,False,['Rock'],Rock,132,False,159
+70697364,"Hold On, We're Going Home",227,246791,Drake,6941024,False,['Rap/Hip Hop'],Rap/Hip Hop,318,False,160
+98087618,Bitch Better Have My Money,219,564,Rihanna,10017266,True,['Pop'],Pop,371,False,161
+7571155,Let Me Down Easy,173,7056,Dennis Brown,698639,False,['Reggae'],Reggae,205,False,162
+4061641831,Bring the Party,237,3536,Chaka Khan,997414261,False,['Pop'],Pop,423,False,163
+515509302,Energy (Stay Far Away),199,432022,Skepta,66154942,True,['Rap/Hip Hop'],Rap/Hip Hop,506,False,164
+3362641,Groovin' In The Midnight,297,183674,Maxi Priest,319907,False,['Reggae'],Reggae,504,False,165
+1190514,Thank You,170,199,Bonnie Raitt,127010,False,['Rock'],Rock,147,False,166
+3580188661,Gone Gone Gone,198,542,David Guetta,830150841,False,['Pop'],Pop,369,False,167
+798034852,I'll Be Your Santa Tonight,264,3249,Keith Urban,117849122,False,['Country'],Country,322,True,168
+4307896,The Climb,236,12436,Miley Cyrus,400733,False,['Pop'],Pop,255,False,169
+8112357,"Fastlove, Pt. 1",327,3098,George Michael,748374,False,['Pop'],Pop,400,False,170
+2112352,Speed Law,256,4063,Mos Def,212184,True,['Pop'],Pop,830,True,171
+1951199907,Woman,269,4578590,Little Simz,363782127,True,['Rap/Hip Hop'],Rap/Hip Hop,635,True,172
+846978292,Good News,342,632926,MAC MILLER,125500082,False,['Rap/Hip Hop'],Rap/Hip Hop,448,False,173
+61731764,Entombed,299,535,Deftones,6051312,False,['Rock'],Rock,101,False,174
+847699482,Life Is Good (feat. Drake),237,165930,Future,125628232,True,"['Alternative', 'Rap/Hip Hop', 'Pop', 'Rock', 'Rock Indé/Pop Rock', 'Latino']",Rap/Hip Hop,784,False,175
+78671026,Whole Lotta Love,334,848,Led Zeppelin,7824595,False,['Rock'],Rock,223,False,176
+4270867292,Social Apocalypse,239,327,Bullet for My Valentine,1072865332,False,['Metal'],Metal,322,False,177
+3091917,Mystic Man,356,2326,Peter Tosh,299374,False,['Reggae'],Reggae,399,False,178
+2465911,Jazz (We've Got),249,1862,A Tribe Called Quest,242316,True,['Rap/Hip Hop'],Rap/Hip Hop,848,False,179
+530300531,Bass Culture,362,6275,Linton Kwesi Johnson,68685701,False,['Pop'],Pop,244,False,180
+2231620,Mannish Boy,174,5414,Muddy Waters,223298,False,['Pop'],Pop,175,False,181
+670804,Roadhouse Blues,244,847,The Doors,81314,False,['Rock'],Rock,216,False,182
+82492160,Sky's the Limit (feat. 112),329,2519,The Notorious B.I.G.,8281550,True,['Rap/Hip Hop'],Rap/Hip Hop,859,False,183
+985721122,D'You Know What I Mean?,462,927,Oasis,153399282,False,"['Alternative', 'Rock indé', 'Rock']",Rock,232,False,184
+4348885332,Lodi When,236,71855892,Zach Bryan,1121863212,False,['Country'],Country,305,False,185
+1555231712,Shivers,198,384236,Ed Sheeran,273048582,False,['Pop'],Pop,520,False,186
+66315754,Sun Is Shining,298,719,Bob Marley & The Wailers,6487920,False,['Reggae'],Reggae,100,False,187
+714420,Cemetery Gates,422,2969,Pantera,85363,True,"['Rock', 'Hard Rock', 'Metal']",Rock,291,False,188
+2526331021,Crosswind,204,343290,Chris Stapleton,508228921,False,['Country'],Country,289,False,189
+4603398,They Don't Care About Us,284,259,Michael Jackson,423368,False,"['Pop', 'Pop internationale', 'Rock']",Pop,557,False,190
+5079079,As The Years Go Passing By,228,4192,Albert King,118589,False,"['Rock', 'Blues']",Rock,116,False,191
+83124206,Animals,231,1188,Maroon 5,8348500,False,['Pop'],Pop,499,True,192
+3121330641,The Pony Blues,255,9524,Son House,678076701,False,"['Rock', 'Blues']",Rock,263,False,193
+881463,The Harder They Come,219,2425,Jimmy Cliff,100099,False,['Reggae'],Reggae,252,False,194
+138545995,Hello,295,75798,Adele,14880539,False,['Pop'],Pop,368,False,195
+3091919,Pick Myself Up,242,2326,Peter Tosh,299374,False,['Reggae'],Reggae,169,False,196
+62118994,My Life Would Suck Without You,211,68,Kelly Clarkson,6091578,False,"['Pop', 'Pop internationale', 'Rock']",Pop,211,False,197
+61542462,Girl on Fire,225,228,Alicia Keys,6030697,False,"['Pop', 'Pop internationale', 'Rock', 'R&B']",Pop,273,False,198
+1682755257,Empire State Express,270,9524,Son House,302154937,False,"['Rock', 'Blues']",Rock,327,False,199
+4347795,Little Red Rooster,339,8987,Howlin' Wolf,403841,False,"['Pop', 'Rock', 'Blues', 'Chicago blues', 'Blues électrique']",Pop,103,False,200
+4125582,Brown Sugar,229,11,The Rolling Stones,384314,False,['Rock'],Rock,205,False,201
+2307302,Superbeast,220,856,Rob Zombie,229916,False,['Pop'],Pop,240,False,202
+848284,Last Fair Deal Gone Down,159,3120,Robert Johnson,97644,False,"['Rock', 'Blues']",Rock,211,True,203
+137726975,White Iverson,254,7543848,Post Malone,14781033,True,['Rap/Hip Hop'],Rap/Hip Hop,426,False,204
+1015463,Hey Stoopid,274,687,Alice Cooper,111864,False,['Pop'],Pop,275,False,205
+1124103,Crocodile Rock,236,413,Elton John,120856,False,['Pop'],Pop,340,False,206
+548928,The Itch,296,69959,Keb' Mo',72248,False,"['Jazz', 'Rock', 'Blues']",Rock,263,False,207
+3562509991,Hello,155,9064930,Cardi B,823774851,True,['Rap/Hip Hop'],Rap/Hip Hop,455,False,208
+2122526,Boombastic,247,461,Shaggy,213082,False,['Pop'],Pop,640,False,209
+2135064867,Rest of My Life,319,158868,SOJA,403469887,False,['Reggae'],Reggae,485,True,210
+3596335412,Knock Knock,197,632926,MAC MILLER,835800402,True,['Rap/Hip Hop'],Rap/Hip Hop,537,False,211
+14299589,Paradise,278,892,Coldplay,1312875,False,['Rock'],Rock,184,False,212
+540163122,Moanin' For My Baby,166,8987,Howlin' Wolf,70485622,False,"['Rock', 'Blues']",Rock,110,False,213
+3783164742,Heaven and Hell,417,647,Black Sabbath,900596582,False,['Rock'],Rock,241,True,214
+79587598,Fire Meet Gasoline,242,3469,Sia,7927592,False,"['Pop', 'Rock']",Pop,397,True,215
+85423922,Coward Of The County,260,2735,Kenny Rogers,8613388,False,['Country'],Country,416,False,216
+857798882,Dance Of The Clairvoyants,265,1319,Pearl Jam,127901992,False,['Rock'],Rock,363,False,217
+435491442,...Ready For It?,208,12246,Taylor Swift,52612062,False,['Pop'],Pop,443,False,218
+2699350882,Deeper Well,232,399990,Kacey Musgraves,559003122,False,['Country'],Country,249,False,219
+353053581,Setting the World On Fire (with P!NK),217,347,Kenny Chesney,40437761,False,['Country'],Country,309,False,220
+820603072,Rhythm Of Life,255,7058,Third World,120789672,False,['Pop'],Pop,238,False,221
+2301241,(Call Me) Super Bad,254,1622,James Brown,229367,False,['Pop'],Pop,350,False,222
+74691410,Like A Wrecking Ball,197,243606,Eric Church,7380629,False,['Country'],Country,197,True,223
+117708444,Unstoppable,218,3469,Sia,12222290,False,"['Alternative', 'Pop Indé', 'Electro', 'Dance', 'Pop', 'Pop indé/Folk']",Pop,304,True,224
+13978270,It Will Rain,257,429675,Bruno Mars,1280615,False,"['Pop', 'Films/Jeux vidéo', 'Musiques de films']",Pop,307,False,225
+2125320,Baba O'Riley,309,817,The Who,213380,False,['Pop'],Pop,98,False,226
+628265,Prototype,326,9,Outkast,78617,False,['Rap/Hip Hop'],Rap/Hip Hop,232,False,227
+2237439,Buffalo Soldier,256,719,Bob Marley & The Wailers,223761,False,['Reggae'],Reggae,297,False,228
+9914834,Gimme Shelter,271,11,The Rolling Stones,908516,False,['Rock'],Rock,204,False,229
+127354209,Adam's Song,249,409,blink-182,13433823,False,['Rock'],Rock,272,False,230
+29197231,Bush Doctor,247,2326,Peter Tosh,2766531,False,['Reggae'],Reggae,160,False,231
+671036,Floods,419,2969,Pantera,81330,True,['Pop'],Pop,120,False,232
+2171231,If I Can't Have You,175,620,Etta James,217268,False,"['Rock', 'Blues']",Rock,98,False,233
+60779832,Battle Scars (with Guy Sebastian),250,5047,Lupe Fiasco,5947463,False,['Rap/Hip Hop'],Rap/Hip Hop,624,False,234
+856630,Ring of Fire,155,405,Johnny Cash,97550,False,['Country'],Country,191,False,235
+1396038,Walkin’ After Midnight,158,4602,Patsy Cline,142942,False,"['Rock', 'Rock & Roll/Rockabilly']",Rock,159,False,236
+4022917831,B’s On The Table,137,6853403,21 Savage,983236081,True,['Rap/Hip Hop'],Rap/Hip Hop,493,False,237
+1591188152,No Role Modelz,292,339209,J. Cole,280445562,True,['Rap/Hip Hop'],Rap/Hip Hop,771,False,238
+2134778467,Ascensionism,428,11025166,Sleep Token,403397427,False,['Metal'],Metal,367,False,239
+2112354,Got,207,4063,Mos Def,212184,True,['Pop'],Pop,596,True,240
+65990752,You Can't Always Get What You Want,281,55349,Luther Allison,6460549,False,"['Rock', 'Blues']",Rock,433,False,241
+597523,I Ain't Living Long Like This,288,8955,Waylon Jennings,76257,False,['Country'],Country,266,False,242
+3167608,Here I Am (Come And Take Me),243,165,UB40,304182,False,['Rock'],Rock,244,False,243
+555636542,Don't Fall In Love With A Dreamer,221,2735,Kenny Rogers,73301172,False,['Country'],Country,213,False,244
+2177864,Endless Love,268,3445,Lionel Richie,217868,False,['Pop'],Pop,196,False,245
+15177998,The River,299,4762,Bruce Springsteen,1398520,False,['Rock'],Rock,301,False,246
+74628109,In These Arms,319,637,Bon Jovi,7373436,False,['Rock'],Rock,381,False,247
+98975170,Tennessee Whiskey,293,343290,Chris Stapleton,10127538,False,['Country'],Country,186,False,248
+841629712,Dream On,281,1005,Aerosmith,124295952,False,['Rock'],Rock,268,False,249
+1030053,"I Can't Quit You, Baby",400,8995,Willie Dixon,112966,False,"['Rock', 'Blues']",Rock,154,False,250
+609039502,ball w/o you,195,6853403,21 Savage,82679822,True,['Rap/Hip Hop'],Rap/Hip Hop,551,False,251
+1355412,"Stop, Look And Listen",148,4602,Patsy Cline,139714,False,"['Rock', 'Rock & Roll/Rockabilly']",Rock,260,False,252
+7390367,Santa Claus Is Comin' To Town,133,8510,Merle Haggard,681860,False,['Country'],Country,161,False,253
+128846781,The Man Comes Around,266,405,Johnny Cash,13619731,False,['Country'],Country,355,False,254
+2267766057,All My Life (feat. J. Cole),223,339209,J. Cole,437278267,True,['Rap/Hip Hop'],Rap/Hip Hop,742,False,255
+717068,Daydreamin' (feat. Jill Scott),235,5047,Lupe Fiasco,85718,True,['Rap/Hip Hop'],Rap/Hip Hop,447,False,256
+13138699,Naughty Girl,208,145,Beyoncé,1205761,False,['Pop'],Pop,439,False,257
+123022618,Pressure Drop,221,5871,Toots & The Maytals,12880526,False,['Reggae'],Reggae,167,False,258
+4405706101,Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score],190,6404,Justice,1143497741,False,['Rock'],Rock,162,False,259
+134533214,Bird Set Free,252,3469,Sia,14345648,False,['Pop'],Pop,394,True,260
+2585772662,Not My Fault,170,12816021,Megan Thee Stallion,523998312,True,['Pop'],Pop,620,False,261
+2114570,Whiskey In The Jar,304,119,Metallica,212391,False,['Pop'],Pop,255,False,262
+71413919,Down in the Dumps,189,56051,Bessie Smith,7012886,False,"['Rock', 'Blues']",Rock,227,False,263
+3089034,Symphony Of Destruction,246,3487,Megadeth,299179,False,['Rock'],Rock,171,False,264
+662883,This Love,393,2969,Pantera,80396,True,['Rock'],Rock,225,False,265
+109703218,Cool for the Summer,214,193875,Demi Lovato,11428814,True,['Pop'],Pop,338,False,266
+116348614,Day Tripper,167,1,The Beatles,12047956,False,['Rock'],Rock,145,False,267
+2305761,Keep It To Yourself,168,891894,Sonny Boy Williamson II,229750,False,['Pop'],Pop,114,False,268
+8164649,You Are Not Alone,361,259,Michael Jackson,753320,False,['Pop'],Pop,384,False,269
+530300551,Reggae Fi Peach,160,6275,Linton Kwesi Johnson,68685701,False,['Pop'],Pop,212,False,270
+2122556287,Can't Knock The Hustle,317,1309,JAY Z,400146397,True,['Rap/Hip Hop'],Rap/Hip Hop,609,True,271
+1256900902,Mo Money Mo Problems (feat. Puff Daddy & Mase),257,2519,The Notorious B.I.G.,210594252,True,['Rap/Hip Hop'],Rap/Hip Hop,716,False,272
+3659103,This Fire,189,2124,Killswitch Engage,344554,False,['Metal'],Metal,141,True,273
+75768076,Over & Over,256,333,Tim McGraw,7505889,False,['Country'],Country,515,False,274
+1097366382,Wonder,174,5962948,Shawn Mendes,177111972,False,['Pop'],Pop,270,False,275
+3102197,You Can Do It,259,2353,Ice Cube,300066,True,['Rap/Hip Hop'],Rap/Hip Hop,844,False,276
+7599938,Show Me How You Burlesque,179,116,Christina Aguilera,700961,False,"['Pop', 'Films/Jeux vidéo', 'Musiques de films']",Pop,475,False,277
+678372,La Isla Bonita,242,290,Madonna,81934,False,['Pop'],Pop,317,False,278
+1030651902,Your Love Is King,219,202,Sade,162472242,False,['Pop'],Pop,229,False,279
+531241971,Evil,246,8987,Howlin' Wolf,68850801,False,"['Rock', 'Blues']",Rock,165,False,280
+7371069,Rock Me Baby,342,55349,Luther Allison,680070,False,"['Rock', 'Blues']",Rock,94,False,281
+143242486,Blue Ain't Your Color,230,3249,Keith Urban,15509164,False,['Country'],Country,295,True,282
+60742275,Clique,294,1309,JAY Z,5943677,True,['Rap/Hip Hop'],Rap/Hip Hop,801,True,283
+355698441,Shake Me In Your Arms,358,4418,Taj Mahal,40798121,False,"['Rock', 'Blues']",Rock,406,True,284
+4216408512,Noise,326,1026,Nightwish,1051375482,False,['Metal'],Metal,288,False,285
+12269971,Legalize It,280,2326,Peter Tosh,1127500,False,['Reggae'],Reggae,175,False,286
+3308891,Johnny B. Goode,244,2326,Peter Tosh,315514,False,['Reggae'],Reggae,261,False,287
+872871,Nobody's Darling But Mine,216,8510,Merle Haggard,99350,False,['Country'],Country,102,False,288
+2176517,They Say,237,238,Common,217750,True,['Rap/Hip Hop'],Rap/Hip Hop,408,False,289
+1579265,Sunday Bloody Sunday,279,163,U2,161962,False,['Rock'],Rock,250,False,290
+1103953,Indians,340,3580,Anthrax,119067,False,['Rock'],Rock,325,False,291
+962886,Rosa Parks,324,9,Outkast,107860,True,['Rap/Hip Hop'],Rap/Hip Hop,865,False,292
+78213551,Love Never Felt So Good,246,1147,Justin Timberlake,7776833,False,['Pop'],Pop,337,True,293
+2440763155,vampire,220,11152580,Olivia Rodrigo,484372295,True,['Pop'],Pop,389,False,294
+534503,Stand!,187,229,Sly & The Family Stone,71151,False,['Soul & Funk'],Soul & Funk,210,False,295
+3330723931,Look To Windward,466,11025166,Sleep Token,744506781,False,"['Alternative', 'Rock', 'Metal']",Rock,430,False,296
+2112363,Mathematics,246,4063,Mos Def,212184,True,['Pop'],Pop,700,True,297
+664507,Like a Prayer,340,290,Madonna,80554,False,['Pop'],Pop,566,False,298
+138546009,Love In The Dark,285,75798,Adele,14880539,False,['Pop'],Pop,261,False,299
+780601722,Why Can't He Be You,207,4602,Patsy Cline,115639352,False,['Country'],Country,173,False,300
+3477872,Hush Darling,189,7065,Gregory Isaacs,329673,False,['Reggae'],Reggae,182,False,301
+1023987,Reggae Night,322,2425,Jimmy Cliff,112531,False,['Pop'],Pop,348,False,302
+6475323,My Black Mama,187,9524,Son House,596734,False,"['Rock', 'Blues']",Rock,578,False,303
+3867905161,Dance With Me,219,429675,Bruno Mars,927507111,False,"['Pop', 'R&B']",Pop,290,False,304
+4199186692,What U Need,152,2388,Dizzee Rascal,1045206482,True,['Rap/Hip Hop'],Rap/Hip Hop,535,True,305
+13202000,I Know What You Want (feat. Flipmode Squad),324,65,Mariah Carey,1210715,False,['Rap/Hip Hop'],Rap/Hip Hop,950,False,306
+550784,Shake Your Money Maker,151,9522,Elmore James,72397,False,"['Rock', 'Blues']",Rock,150,False,307
+65245766,Shadow Moses,243,12874,Bring Me the Horizon,6394998,True,['Rock'],Rock,305,False,308
+3553155311,Location,241,11256100,Dave,820326491,True,['Rap/Hip Hop'],Rap/Hip Hop,659,False,309
+1549660202,Coming Undone,199,1327,KoЯn,271951012,False,['Rock'],Rock,227,True,310
+1791441107,Out In The Middle,166,210016,Zac Brown Band,327485007,False,['Country'],Country,256,False,311
+3852161211,Attention Span,324,362545,Rebelution,921992291,False,['Reggae'],Reggae,256,False,312
+533802022,Self Care,345,632926,MAC MILLER,69352202,True,['Rap/Hip Hop'],Rap/Hip Hop,678,False,313
+1048706132,She Knows,296,339209,J. Cole,166562662,False,['Rap/Hip Hop'],Rap/Hip Hop,601,False,314
+2291740,Mess Around,171,10375,John Mayall,228546,False,['Rock'],Rock,131,False,315
+130301904,I Think I'll Just Stay Here And Drink,270,8510,Merle Haggard,13818276,False,['Country'],Country,124,False,316
+2254909167,Riding With the King,263,3614,B.B. King,434095547,False,"['Rock', 'Blues']",Rock,285,True,317
+1015253,Feed My Frankenstein,284,687,Alice Cooper,111864,False,['Pop'],Pop,238,False,318
+381076541,4:44,284,1309,JAY Z,44267881,True,['Rap/Hip Hop'],Rap/Hip Hop,491,True,319
+606887332,Cognac Queen,222,12816021,Megan Thee Stallion,82248042,True,['Rap/Hip Hop'],Rap/Hip Hop,728,False,320
+2075245877,No More Tears To Cry,221,327,Bullet for My Valentine,387820397,True,['Metal'],Metal,285,False,321
+10287270,Criminal,225,483,Britney Spears,940646,False,['Pop'],Pop,306,False,322
+427259522,Ball And Chain,282,8989,Big Mama Thornton,51433472,False,"['Rock', 'Blues']",Rock,499,False,323
+1940201287,Layla,260,192,Eric Clapton,361895437,False,"['Rock', 'Rock & Roll/Rockabilly']",Rock,203,True,324
+137726987,Congratulations,221,7543848,Post Malone,14781033,True,['Rap/Hip Hop'],Rap/Hip Hop,530,False,325
+2557399732,Bad Boys,229,5344,Inner Circle,516350632,False,['Reggae'],Reggae,429,False,326
+585594602,2 Minutes to Midnight,363,931,Iron Maiden,78629152,False,['Rock'],Rock,314,False,327
+1378342622,good 4 u,178,11152580,Olivia Rodrigo,231552772,True,['Pop'],Pop,416,False,328
+870936,Electric Eye,218,533,Judas Priest,99223,False,"['Rock', 'Hard Rock', 'Metal']",Rock,183,False,329
+4236617772,Moth and Bone,286,9267,Mastodon,1059270722,False,['Metal'],Metal,137,False,330
+12269972,Burial,234,2326,Peter Tosh,1127500,False,['Reggae'],Reggae,270,False,331
+77096695,Represent,252,73,Nas,7654077,True,['Rap/Hip Hop'],Rap/Hip Hop,526,False,332
+1382946252,Same Boat,190,210016,Zac Brown Band,232639232,False,['Country'],Country,275,False,333
+1099250,Kansas City,153,4192,Albert King,118589,False,"['Rock', 'Blues']",Rock,188,False,334
+1976903157,Anti-Hero,200,12246,Taylor Swift,368474187,False,['Pop'],Pop,334,False,335
+724098482,Trust Issues,282,246791,Drake,105965832,True,['Rap/Hip Hop'],Rap/Hip Hop,535,False,336
+73996302,Lady,227,2735,Kenny Rogers,7299688,False,['Country'],Country,183,False,337
+1107653522,Black,331,1319,Pearl Jam,179304232,False,['Rock'],Rock,217,False,338
+1332060482,Bunch Of Nothing,209,243606,Eric Church,221498602,False,['Country'],Country,387,True,339
+4062878031,Steal Away,251,3249,Keith Urban,997902581,False,['Country'],Country,181,True,340
+1085495,Fight For Your Right,207,194746,Beastie Boys,117211,False,['Rap/Hip Hop'],Rap/Hip Hop,154,False,341
+1063667132,Beaches Of Cheyenne,308,8815,Garth Brooks,169815512,False,"['Country', 'Singer & Songwriter']",Country,242,False,342
+969494,Cry Me a River,288,1147,Justin Timberlake,108359,False,['Pop'],Pop,622,True,343
+65245764,Sleepwalking,230,12874,Bring Me the Horizon,6394998,False,['Rock'],Rock,257,False,344
+10287071,These Days,298,566,Foo Fighters,940640,False,['Rock'],Rock,302,False,345
+17326254,Ghost Song,170,847,The Doors,1620620,False,['Rock'],Rock,123,False,346
+540175,...Baby One More Time,210,483,Britney Spears,71569,False,"['Pop', 'Pop internationale', 'Rock']",Pop,296,False,347
+13162924,The Hop,207,1862,A Tribe Called Quest,1207475,True,['Rap/Hip Hop'],Rap/Hip Hop,660,False,348
+3788300102,Tipping Point,268,3487,Megadeth,902129562,False,['Metal'],Metal,179,False,349
+2075002797,Letting You Go,223,327,Bullet for My Valentine,387743557,False,['Rock'],Rock,402,False,350
+1105729,Eat The Rich,250,1005,Aerosmith,119281,False,['Pop'],Pop,423,False,351
+1101733,Inner City Blues (Make Me Wanna Holler),328,1154,Marvin Gaye,118834,False,"['Pop', 'Soul contemporaine', 'Soul & Funk', 'Films/Jeux vidéo', 'Musiques de films', 'Soul']",Pop,199,True,352
+2536757351,You're Still The One,194,3134,Shania Twain,510963031,False,['Country'],Country,282,False,353
+14499892,Footloose,218,8638,Blake Shelton,1332748,False,['Country'],Country,252,False,354
+75766544,Live Like You Were Dying,300,333,Tim McGraw,7505767,False,['Country'],Country,374,False,355
+1425844092,STAY,140,288166,Justin Bieber,242430582,True,"['Alternative', 'Pop Indé', 'Pop', 'Pop indé/Folk']",Pop,394,False,356
+419903692,A Million Miles Away,558,10543,Rory Gallagher,50246592,False,['Rock'],Rock,293,False,357
+78527800,I Lived,234,74398,OneRepublic,7811259,False,['Pop'],Pop,282,False,358
+693407282,I Remember You,297,69959,Keb' Mo',99689762,False,"['Rock', 'Blues']",Rock,227,False,359
+598062002,Black Wa-Da-Da (Invasion),233,2325,Burning Spear,80674192,False,['Reggae'],Reggae,91,False,360
+116348434,And I Love Her,149,1,The Beatles,12047950,False,['Rock'],Rock,103,False,361
+2162742,Beautiful Day,246,163,U2,216487,False,['Pop'],Pop,277,False,362
+2104714087,Ring Ring Ring (Ha Ha Hey),305,1312,De La Soul,395554267,False,['Rap/Hip Hop'],Rap/Hip Hop,902,True,363
+618943,Sweet Home Chicago,177,3120,Robert Johnson,77889,False,['Pop'],Pop,220,True,364
+3783038562,Killed by Death,278,2996,Motörhead,900566162,False,['Rock'],Rock,200,False,365
+4078104921,maggots for brains,240,11152580,Olivia Rodrigo,1002561451,False,['Pop'],Pop,320,False,366
+3465163,Going Down,200,8569,Freddie King,328711,False,"['Rock', 'Blues']",Rock,102,False,367
+15177592,Take the Power Back,336,113,Rage Against the Machine,1398967,True,['Pop'],Pop,481,False,368
+1881054397,Mary On A Cross,274,8506054,Ghost,349710367,False,['Metal'],Metal,286,False,369
+3786050212,You Can Get It If You Really Want,160,4511,Desmond Dekker,901417172,False,['Reggae'],Reggae,170,False,370
+3838327301,Be By You,197,9626504,Luke Combs,917051721,False,"['Country', 'Pop']",Country,244,False,371
+2299923,Nine Below Zero,206,891894,Sonny Boy Williamson II,229236,False,"['Rock', 'Blues']",Rock,110,False,372
+471592302,I Fall Apart,310,10543,Rory Gallagher,58738212,False,"['Rock', 'Blues']",Rock,166,False,373
+4467006252,"yes, and?",216,1562681,Ariana Grande,1165943522,True,['Pop'],Pop,311,False,374
+3554401651,Both Sides Of A Smile,479,11256100,Dave,820762481,True,['Rap/Hip Hop'],Rap/Hip Hop,1024,False,375
+630827302,Flashing Lights,237,230,Kanye West,86994002,True,['Rap/Hip Hop'],Rap/Hip Hop,363,False,376
+142986200,Castle on the Hill,261,384236,Ed Sheeran,15478674,False,"['Pop', 'Singer & Songwriter']",Pop,353,False,377
+7338825,Slavery Days,211,2325,Burning Spear,677500,False,['Pop'],Pop,313,False,378
+1733911397,Blues Jam,657,58312,T-bone Walker,314361167,False,"['Rock', 'Blues']",Rock,597,False,379
+2310050,Give Up The Funk (Tear The Roof Off The Sucker),343,909,Parliament,230168,False,['Pop'],Pop,783,False,380
+548275812,Paying The Cost To Be The Boss,153,3614,B.B. King,71986392,False,"['Rock', 'Blues']",Rock,207,True,381
+1074811752,One Too Many,204,3249,Keith Urban,172110552,False,['Pop'],Pop,385,True,382
+3157972,Viva La Vida,242,892,Coldplay,303627,False,['Rock'],Rock,281,False,383
+136922596,Groovallegiance,420,2720,Funkadelic,14656400,False,['Soul & Funk'],Soul & Funk,279,True,384
+910682,2 Of Amerikaz Most Wanted,245,167095,2Pac,102653,True,['Rap/Hip Hop'],Rap/Hip Hop,798,False,385
+3658560,Babylon Too Rough,173,7065,Gregory Isaacs,344506,False,['Reggae'],Reggae,179,False,386
+510905922,Sober,198,193875,Demi Lovato,65468032,False,['Pop'],Pop,298,False,387
+2299376,It's The Same Old Song,168,2938,Four Tops,229193,False,['Pop'],Pop,324,True,388
+89077549,Style,231,12246,Taylor Swift,9007781,False,['Pop'],Pop,368,False,389
+62082828,Bombtrack,243,113,Rage Against the Machine,6088193,True,"['Rock', 'Hard Rock', 'Metal']",Rock,421,False,390
+3418942591,Wonderwall (Unplugged),251,927,Oasis,773995921,False,"['Alternative', 'Rock']",Rock,283,False,391
+518458142,Paradise City,406,663,Guns N' Roses,66644272,False,['Rock'],Rock,569,False,392
+6345557,Hold My Hand (feat. Zaho),206,88,Sean Paul,582805,False,['Pop'],Pop,593,False,393
+4440689281,Supernaut,304,9267,Mastodon,1156010631,False,['Metal'],Metal,110,False,394
+12901240,Keep Ya Head Up,262,167095,2Pac,1183035,True,['Rap/Hip Hop'],Rap/Hip Hop,822,False,395
+99625818,Elastic Heart,250,3469,Sia,10204410,False,"['Pop', 'Rock']",Pop,337,True,396
+883642,Proud Mary,185,2468,Creedence Clearwater Revival,100293,False,['Rock'],Rock,170,False,397
+998657192,See Dem Fake Leaders,238,5995,Ziggy Marley,155973342,False,['Reggae'],Reggae,223,False,398
+1786183077,The Kind of Love We Make,224,9626504,Luke Combs,326212507,False,"['Country', 'Rock']",Country,301,False,399
+834282,"Get Up, Stand Up",208,2326,Peter Tosh,96326,False,['Reggae'],Reggae,335,False,400
+96163638,I'll Play the Blues for You,437,4192,Albert King,9783760,False,"['Rap/Hip Hop', 'R&B']",Rap/Hip Hop,243,False,401
+401526032,Lonesome Highway,319,10543,Rory Gallagher,47310432,False,['Rock'],Rock,105,False,402
+143357854,Our Love,470,265084,Gary Clark Jr.,15524998,False,['Rock'],Rock,170,False,403
+572461,She's Everything,266,2554,Brad Paisley,74165,False,['Country'],Country,319,False,404
+2738504951,Let It Roll,163,3249,Keith Urban,569518321,False,['Pop'],Pop,475,True,405
+84928191,Catfish Blues,480,265084,Gary Clark Jr.,8562501,False,['Rock'],Rock,186,False,406
+1169677,Don't Cry (Original),282,663,Guns N' Roses,125209,False,['Rock'],Rock,222,False,407
+630827332,Homecoming,203,230,Kanye West,86994002,True,['Rap/Hip Hop'],Rap/Hip Hop,493,False,408
+13791941,Something In The Way,231,415,Nirvana,1262014,False,['Rock'],Rock,159,False,409
+7379456,Honky Tonk Crazy,147,5235,George Strait,680737,False,['Country'],Country,185,False,410
+846697,Digital Bath,255,535,Deftones,97368,False,"['Rock', 'Hard Rock']",Rock,98,False,411
+3366676351,Number 3 and Number 7,195,243606,Eric Church,756668921,False,['Country'],Country,336,True,412
+883644,Have You Ever Seen The Rain,158,2468,Creedence Clearwater Revival,100293,False,['Rock'],Rock,147,False,413
+1133983802,It's a Wonderful Life (feat. Poppa Pete),172,212,Robbie Williams,184585972,False,['Pop'],Pop,254,False,414
+1575381,Beautiful,287,254,Damian Marley,161513,False,['Reggae'],Reggae,699,False,415
+3788262532,Country's Cool Again,218,6303698,Lainey Wilson,902117552,False,['Country'],Country,342,True,416
+83844556,Love Me Harder,236,1562681,Ariana Grande,8436154,False,['Pop'],Pop,365,False,417
+662904,Becoming,185,2969,Pantera,80398,True,['Rock'],Rock,128,False,418
+1097509,Shake It Baby,258,1159,John Lee Hooker,118415,False,['Pop'],Pop,230,False,419
+2114517,The Unforgiven II,396,119,Metallica,212388,False,['Pop'],Pop,393,False,420
+3119532,Intergalactic,210,194746,Beastie Boys,301110,False,['Rap/Hip Hop'],Rap/Hip Hop,473,False,421
+904732,Respect,147,2059,Aretha Franklin,102206,False,['Pop'],Pop,344,False,422
+128846783,Hurt,216,405,Johnny Cash,13619731,False,['Country'],Country,161,False,423
+3348927081,Trailblazer,226,5057,Miranda Lambert,750649191,False,['Country'],Country,301,False,424
+15176785,Freedom,366,113,Rage Against the Machine,1398967,False,['Pop'],Pop,227,False,425
+364292561,Get Busy,211,88,Sean Paul,41925041,False,['Pop'],Pop,700,False,426
+1705145717,My Baby Done Changed the Lock on the Door,255,4418,Taj Mahal,307489977,False,"['Rock', 'Blues']",Rock,302,True,427
+3947651011,Big Pimpin',284,1309,JAY Z,956592251,True,['Rap/Hip Hop'],Rap/Hip Hop,803,True,428
+1483825212,Enter Sandman,331,119,Metallica,256250622,False,['Rock'],Rock,238,False,429
+15178643,Guerrilla Radio,206,113,Rage Against the Machine,1398819,True,['Rock'],Rock,298,False,430
+625945,"Mama, I'm Coming Home",251,823,Ozzy Osbourne,78417,False,"['Rock', 'Hard Rock', 'Metal']",Rock,220,False,431
+13146194,Tightrope,278,12297,Stevie Ray Vaughan,1206247,False,"['Pop', 'Rock']",Pop,219,False,432
+606887352,Big Ole Freak,214,12816021,Megan Thee Stallion,82248042,True,['Rap/Hip Hop'],Rap/Hip Hop,731,False,433
+89825149,Live to Rise,280,1865,Soundgarden,9097123,False,['Rock'],Rock,222,True,434
+3881984661,Are You Listening Yet?,192,5313805,Harry Styles,932772571,False,['Pop'],Pop,333,False,435
+67234553,Really Don't Care,202,193875,Demi Lovato,6575508,False,['Pop'],Pop,434,False,436
+5093604,This Charming Man,163,1297,The Smiths,467267,False,"['Alternative', 'Rock']",Rock,155,False,437
+662877,A New Level,237,2969,Pantera,80396,True,['Rock'],Rock,138,False,438
+635321252,This Land,341,265084,Gary Clark Jr.,87876822,True,['Rock'],Rock,335,False,439
+15627649,Talullah,362,7,Jamiroquai,1442724,False,['Pop'],Pop,422,False,440
+3148259,Gratitude,165,194746,Beastie Boys,302933,False,['Rap/Hip Hop'],Rap/Hip Hop,106,False,441
+8164645,Earth Song,406,259,Michael Jackson,753320,False,['Pop'],Pop,367,False,442
+1099249,Crosscut Saw,155,4192,Albert King,118589,False,"['Rock', 'Blues']",Rock,138,False,443
+3553677351,Trojan Horse,248,12096038,Central Cee,820499401,True,['Rap/Hip Hop'],Rap/Hip Hop,909,False,444
+3764134702,It's A Sin,280,8506054,Ghost,893917752,False,['Metal'],Metal,263,False,445
+116914112,Hey You,279,860,Pink Floyd,12114248,False,['Rock'],Rock,181,False,446
+4304962762,Snakeskin Boots,255,5057,Miranda Lambert,1104020392,False,['Country'],Country,338,False,447
+74663419,White Christmas,182,2945,Otis Redding,7377121,False,"['Pop', 'R&B']",Pop,193,False,448
+883645,Green River,152,2468,Creedence Clearwater Revival,100293,False,['Rock'],Rock,127,False,449
+577487242,You Give Love A Bad Name,222,637,Bon Jovi,77211342,False,['Rock'],Rock,305,False,450
+110044972,All My Friends (feat. Tinashe & Chance the Rapper),229,4400138,Chance the Rapper,11460524,True,"['Dance', 'Pop', 'Pop internationale', 'Rock']",Pop,394,False,451
+1172938,Broken Wings,256,10375,John Mayall,125507,False,"['Rock', 'Blues']",Rock,119,False,452
+3584537931,Ain't A Bad Life,187,2021921,Thomas Rhett,831616881,False,['Country'],Country,360,False,453
+3537990861,The Dead Dance,228,75491,Lady Gaga,815082671,False,['Pop'],Pop,319,False,454
+3785985292,Israelites,155,4511,Desmond Dekker,901410512,False,['Reggae'],Reggae,203,False,455
+722078552,Parabola,363,689,TOOL,105611632,False,"['Rock', 'Hard Rock', 'Metal']",Rock,165,True,456
+61752338,Just A Fool,253,8638,Blake Shelton,6053830,False,"['Pop', 'Pop internationale', 'Rock']",Pop,328,False,457
+76391265,World Painted Blood,353,3048,Slayer,7574564,False,['Metal'],Metal,394,False,458
+4304169622,Cleveland!,206,12246,Taylor Swift,1103662682,False,['Pop'],Pop,335,False,459
+5683029,Why Am I A Rastaman?,253,7079,Culture,519044,False,['Reggae'],Reggae,535,False,460
+3229607011,Godspeed,120,4841158,Stormzy,711652871,False,['Rap/Hip Hop'],Rap/Hip Hop,103,False,461
+17347979,Doing It Wrong,265,246791,Drake,1622724,True,['Rap/Hip Hop'],Rap/Hip Hop,348,False,462
+99199094,Kissing My Love,229,1118,Bill Withers,10154728,False,['Pop'],Pop,124,False,463
+657801652,Storm In A Shot Glass,183,7503,Reba McEntire,92095272,False,['Country'],Country,292,False,464
+3814205242,Yamato,201,12022,Sabaton,908674522,False,"['Rock', 'Metal']",Rock,288,False,465
+62710448,Santa Claus Is Comin' to Town,204,65,Mariah Carey,6155526,False,['Pop'],Pop,236,False,466
+2047662437,Trance,194,4968870,Metro Boomin,382760377,True,['Rap/Hip Hop'],Rap/Hip Hop,617,False,467
+123022612,Pomps & Pride,270,5871,Toots & The Maytals,12880526,False,['Reggae'],Reggae,458,False,468
+107471936,Ziggy Stardust,193,997,David Bowie,11205422,False,['Pop'],Pop,173,False,469
+59509561,Liberian Girl,233,259,Michael Jackson,5814011,False,['Pop'],Pop,257,False,470
+2590769,I'm A Lonesome Fugitive,186,8510,Merle Haggard,252790,False,"['Country', 'Rock']",Country,165,False,471
+1842063487,CUFF IT,225,145,Beyoncé,340077257,True,['Pop'],Pop,580,False,472

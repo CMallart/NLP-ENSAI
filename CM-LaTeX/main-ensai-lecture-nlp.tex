@@ -1,15 +1,7 @@
 \documentclass{beamer}
 
-\usetheme{Cy} % Load your custom theme
-\input{cy-config} % Load your configuration
-\usepackage{listings}
-\usepackage{hyperref}
-\usepackage{amsmath}
-\usepackage{array}
-\usepackage{cancel} % for strikethrough in math environments, \cancel
-\usepackage{fontspec}
-%\newfontfamily\ipafont{Charis SIL}
-%\newcommand{\ipa}[1]{{\ipafont [#1]}}
+\usetheme{Cy} % Load custom theme
+\input{cy-config} % Load custom configuration + all imports
 
 
 
@@ -21,6 +13,7 @@
 
 \begin{document}
 
+
 %------------------------------------------------------------------------------------
 \begin{frame}[plain,noframenumbering]
     \titlepage
@@ -30,7 +23,8 @@
   \begin{itemize}
     \item \textbf{Cyriel Mallart}, NLP engineer, Extia
     \item[]
-    \item \textbf{Chargé de TD}, affiliation
+    \item \textbf{Christian Raymond}, INSA Rennes
+    \item \textbf{Pascal Garcia}, INSA Rennes
   \end{itemize}
 \end{frame}
 
@@ -38,34 +32,51 @@
 \begin{frame}{Curriculum}
 
   \textbf{Lectures} (3 x 3h)
-  \begin{enumerate}
-  \item Webmining : how to acquire data ?
-  \item Representing language : from counting to context
-  \item Under-the-hood : basics of linguistics
-  \item Usages  
+
+  \textbf{Labs } (4 x 3h) : song genre classification
+  \begin{itemize}
+  \item Discovering spaCy
+  \item Using TF-IDF and Naive Bayes for a baseline model
+  \item Finding a better model
+  \end{itemize}
+
+  \textbf{Advanced lab works} (4 x 3h) : translation
+   \begin{itemize}
+  \item Discovering sequence-to-sequence modelling
+  \item LSTMs, then adding attention
+  \item Using state-of-the-art LLM 
+  \end{itemize}
+
+  \textbf{Evaluation}:
+    \begin{enumerate}
+  \item Lab \#3 \& \#4 ``hackathon'' for everyone
+  \item 20 min oral exam for advanced labs
   \end{enumerate}
 
-  \textbf{Labs : } (4 x 3h)
-  \begin{enumerate}
-  \item Playing with webmining and spaCy
-  \item Classifying documents : a baseline and your improvement
-  \end{enumerate}
-
-  \textbf{Advanced lab works} (4 x 3h) : Training neural networks
-
-  \textbf{Evaluation}: project report from Lab \#3 \& \#4 for all, plus 20 min oral exam for advanced lab
 
 \end{frame}
 
-\begin{frame}{What we'll see in class}
 
-\begin{enumerate}
-    \item Web mining
-    \item Definitions and framing
-    \item Representing language data
-    \item Essential linguistic basics
-    \item Use-cases
-\end{enumerate}
+\begin{frame}{Structure of the course}
+  \scriptsize
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.48\textwidth}
+      \tableofcontents[
+        sections={1-3},
+        sectionstyle=show/show,
+        subsectionstyle=show/show/show,
+        subsubsectionstyle=show/show/show/show
+      ]
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \tableofcontents[
+        sections={4-5},
+        sectionstyle=show/show,
+        subsectionstyle=show/show/show,
+        subsubsectionstyle=show/show/show/show
+      ]
+    \end{column}
+  \end{columns}
 \end{frame}
 
 %------------------------------------------------------------------------------------
@@ -86,12 +97,11 @@
 \end{frame}
 
 %------------------------------------------------------------------------------------
-%\input{part-1-webmining}
+\input{part-1-webmining}
 \input{part-1.5-definitions}
-
+\input{part-3-linguistics}
 \input{part-2-language-data}
-%\input{part-3-linguistics}
-%\input{part-4-usages}
+\input{part-4-usages}
 
 \begin{frame}{Thank you!}
   \centering

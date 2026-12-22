@@ -10,299 +10,504 @@
 \headcommand {\beamer@framepages {5}{5}}
 \headcommand {\beamer@sectionpages {1}{5}}
 \headcommand {\beamer@subsectionpages {1}{5}}
-\headcommand {\sectionentry {1}{NLP = Natural Language + Processing}{6}{NLP = Natural Language + Processing}{0}}
+\headcommand {\sectionentry {1}{Webmining}{6}{Webmining}{0}}
 \headcommand {\slideentry {1}{0}{1}{6/6}{}{0}}
 \headcommand {\beamer@framepages {6}{6}}
 \headcommand {\slideentry {1}{0}{2}{7/7}{}{0}}
 \headcommand {\beamer@framepages {7}{7}}
-\headcommand {\slideentry {1}{0}{3}{8/8}{}{0}}
+\headcommand {\beamer@subsectionpages {6}{7}}
+\headcommand {\beamer@subsectionentry {0}{1}{1}{8}{Collecting web data: APIs, RSS feeds, scraping}}
+\headcommand {\slideentry {1}{1}{1}{8/8}{Collecting web data: APIs, RSS feeds, scraping}{0}}
 \headcommand {\beamer@framepages {8}{8}}
-\headcommand {\slideentry {1}{0}{4}{9/9}{}{0}}
+\headcommand {\slideentry {1}{1}{2}{9/9}{Collecting web data: APIs, RSS feeds, scraping}{0}}
 \headcommand {\beamer@framepages {9}{9}}
-\headcommand {\slideentry {1}{0}{5}{10/10}{}{0}}
+\headcommand {\slideentry {1}{1}{3}{10/10}{Collecting web data: APIs, RSS feeds, scraping}{0}}
 \headcommand {\beamer@framepages {10}{10}}
-\headcommand {\slideentry {1}{0}{6}{11/11}{}{0}}
+\headcommand {\slideentry {1}{1}{4}{11/11}{Collecting web data: APIs, RSS feeds, scraping}{0}}
 \headcommand {\beamer@framepages {11}{11}}
-\headcommand {\slideentry {1}{0}{7}{12/12}{}{0}}
+\headcommand {\slideentry {1}{1}{5}{12/12}{Collecting web data: APIs, RSS feeds, scraping}{0}}
 \headcommand {\beamer@framepages {12}{12}}
-\headcommand {\beamer@sectionpages {6}{12}}
-\headcommand {\beamer@subsectionpages {6}{12}}
-\headcommand {\sectionentry {2}{Language data}{13}{Language data}{0}}
-\headcommand {\slideentry {2}{0}{1}{13/13}{}{0}}
+\headcommand {\slideentry {1}{1}{6}{13/13}{Collecting web data: APIs, RSS feeds, scraping}{0}}
 \headcommand {\beamer@framepages {13}{13}}
-\headcommand {\beamer@subsectionpages {13}{13}}
-\headcommand {\beamer@subsectionentry {0}{2}{1}{14}{Language data in the wild}}
-\headcommand {\slideentry {2}{1}{1}{14/14}{Language data in the wild}{0}}
+\headcommand {\slideentry {1}{1}{7}{14/14}{Collecting web data: APIs, RSS feeds, scraping}{0}}
 \headcommand {\beamer@framepages {14}{14}}
-\headcommand {\slideentry {2}{1}{2}{15/15}{Language data in the wild}{0}}
+\headcommand {\slideentry {1}{1}{8}{15/15}{Collecting web data: APIs, RSS feeds, scraping}{0}}
 \headcommand {\beamer@framepages {15}{15}}
-\headcommand {\slideentry {2}{1}{3}{16/16}{Language data in the wild}{0}}
+\headcommand {\slideentry {1}{1}{9}{16/16}{Collecting web data: APIs, RSS feeds, scraping}{0}}
 \headcommand {\beamer@framepages {16}{16}}
-\headcommand {\slideentry {2}{1}{4}{17/17}{Language data in the wild}{0}}
+\headcommand {\beamer@subsectionpages {8}{16}}
+\headcommand {\beamer@subsectionentry {0}{1}{2}{17}{What we do with it now ?}}
+\headcommand {\slideentry {1}{2}{1}{17/17}{What we do with it now ?}{0}}
 \headcommand {\beamer@framepages {17}{17}}
-\headcommand {\slideentry {2}{1}{5}{18/18}{Language data in the wild}{0}}
+\headcommand {\slideentry {1}{2}{2}{18/18}{What we do with it now ?}{0}}
 \headcommand {\beamer@framepages {18}{18}}
-\headcommand {\slideentry {2}{1}{6}{19/19}{Language data in the wild}{0}}
+\headcommand {\slideentry {1}{2}{3}{19/19}{What we do with it now ?}{0}}
 \headcommand {\beamer@framepages {19}{19}}
-\headcommand {\slideentry {2}{1}{7}{20/20}{Language data in the wild}{0}}
+\headcommand {\slideentry {1}{2}{4}{20/20}{What we do with it now ?}{0}}
 \headcommand {\beamer@framepages {20}{20}}
-\headcommand {\slideentry {2}{1}{8}{21/21}{Language data in the wild}{0}}
+\headcommand {\slideentry {1}{2}{5}{21/21}{What we do with it now ?}{0}}
 \headcommand {\beamer@framepages {21}{21}}
-\headcommand {\slideentry {2}{1}{9}{22/22}{Language data in the wild}{0}}
+\headcommand {\beamer@sectionpages {6}{21}}
+\headcommand {\beamer@subsectionpages {17}{21}}
+\headcommand {\sectionentry {2}{Definitions of NLP}{22}{Definitions of NLP}{0}}
+\headcommand {\slideentry {2}{0}{1}{22/22}{}{0}}
 \headcommand {\beamer@framepages {22}{22}}
-\headcommand {\slideentry {2}{1}{10}{23/23}{Language data in the wild}{0}}
+\headcommand {\slideentry {2}{0}{2}{23/23}{}{0}}
 \headcommand {\beamer@framepages {23}{23}}
-\headcommand {\slideentry {2}{1}{11}{24/24}{Language data in the wild}{0}}
+\headcommand {\slideentry {2}{0}{3}{24/24}{}{0}}
 \headcommand {\beamer@framepages {24}{24}}
-\headcommand {\slideentry {2}{1}{12}{25/25}{Language data in the wild}{0}}
+\headcommand {\slideentry {2}{0}{4}{25/25}{}{0}}
 \headcommand {\beamer@framepages {25}{25}}
-\headcommand {\slideentry {2}{1}{13}{26/27}{Language data in the wild}{0}}
-\headcommand {\beamer@framepages {26}{27}}
-\headcommand {\slideentry {2}{1}{14}{28/28}{Language data in the wild}{0}}
+\headcommand {\slideentry {2}{0}{5}{26/26}{}{0}}
+\headcommand {\beamer@framepages {26}{26}}
+\headcommand {\slideentry {2}{0}{6}{27/27}{}{0}}
+\headcommand {\beamer@framepages {27}{27}}
+\headcommand {\slideentry {2}{0}{7}{28/28}{}{0}}
 \headcommand {\beamer@framepages {28}{28}}
-\headcommand {\slideentry {2}{1}{15}{29/29}{Language data in the wild}{0}}
+\headcommand {\beamer@sectionpages {22}{28}}
+\headcommand {\beamer@subsectionpages {22}{28}}
+\headcommand {\sectionentry {3}{Linguistics: basic aspects}{29}{Linguistics: basic aspects}{0}}
+\headcommand {\slideentry {3}{0}{1}{29/29}{}{0}}
 \headcommand {\beamer@framepages {29}{29}}
-\headcommand {\beamer@subsectionpages {14}{29}}
-\headcommand {\beamer@subsectionentry {0}{2}{2}{30}{The symbolic approach}}
-\headcommand {\slideentry {2}{2}{1}{30/30}{The symbolic approach}{0}}
+\headcommand {\beamer@subsectionpages {29}{29}}
+\headcommand {\beamer@subsectionentry {0}{3}{1}{30}{Morphemes, lexemes and the levels of language}}
+\headcommand {\slideentry {3}{1}{1}{30/30}{Morphemes, lexemes and the levels of language}{0}}
 \headcommand {\beamer@framepages {30}{30}}
-\headcommand {\slideentry {2}{2}{2}{31/31}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{1}{2}{31/31}{Morphemes, lexemes and the levels of language}{0}}
 \headcommand {\beamer@framepages {31}{31}}
-\headcommand {\slideentry {2}{2}{3}{32/32}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{1}{3}{32/32}{Morphemes, lexemes and the levels of language}{0}}
 \headcommand {\beamer@framepages {32}{32}}
-\headcommand {\slideentry {2}{2}{4}{33/33}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{1}{4}{33/33}{Morphemes, lexemes and the levels of language}{0}}
 \headcommand {\beamer@framepages {33}{33}}
-\headcommand {\slideentry {2}{2}{5}{34/34}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{1}{5}{34/34}{Morphemes, lexemes and the levels of language}{0}}
 \headcommand {\beamer@framepages {34}{34}}
-\headcommand {\beamer@subsubsectionentry {0}{2}{2}{1}{35}{Counting: documents as bags of words}}
-\headcommand {\slideentry {2}{2}{6}{35/35}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{1}{6}{35/35}{Morphemes, lexemes and the levels of language}{0}}
 \headcommand {\beamer@framepages {35}{35}}
-\headcommand {\slideentry {2}{2}{7}{36/36}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{1}{7}{36/36}{Morphemes, lexemes and the levels of language}{0}}
 \headcommand {\beamer@framepages {36}{36}}
-\headcommand {\slideentry {2}{2}{8}{37/37}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{1}{8}{37/37}{Morphemes, lexemes and the levels of language}{0}}
 \headcommand {\beamer@framepages {37}{37}}
-\headcommand {\slideentry {2}{2}{9}{38/38}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{1}{9}{38/38}{Morphemes, lexemes and the levels of language}{0}}
 \headcommand {\beamer@framepages {38}{38}}
-\headcommand {\slideentry {2}{2}{10}{39/39}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{1}{10}{39/39}{Morphemes, lexemes and the levels of language}{0}}
 \headcommand {\beamer@framepages {39}{39}}
-\headcommand {\slideentry {2}{2}{11}{40/40}{The symbolic approach}{0}}
+\headcommand {\beamer@subsectionpages {30}{39}}
+\headcommand {\beamer@subsectionentry {0}{3}{2}{40}{Semantics vs. the rest: the story of context}}
+\headcommand {\slideentry {3}{2}{1}{40/40}{Semantics vs. the rest: the story of context}{0}}
 \headcommand {\beamer@framepages {40}{40}}
-\headcommand {\slideentry {2}{2}{12}{41/41}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{2}{2}{41/41}{Semantics vs. the rest: the story of context}{0}}
 \headcommand {\beamer@framepages {41}{41}}
-\headcommand {\slideentry {2}{2}{13}{42/42}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{2}{3}{42/42}{Semantics vs. the rest: the story of context}{0}}
 \headcommand {\beamer@framepages {42}{42}}
-\headcommand {\slideentry {2}{2}{14}{43/43}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{2}{4}{43/43}{Semantics vs. the rest: the story of context}{0}}
 \headcommand {\beamer@framepages {43}{43}}
-\headcommand {\slideentry {2}{2}{15}{44/44}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{2}{5}{44/44}{Semantics vs. the rest: the story of context}{0}}
 \headcommand {\beamer@framepages {44}{44}}
-\headcommand {\slideentry {2}{2}{16}{45/45}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{2}{6}{45/45}{Semantics vs. the rest: the story of context}{0}}
 \headcommand {\beamer@framepages {45}{45}}
-\headcommand {\slideentry {2}{2}{17}{46/46}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{2}{7}{46/46}{Semantics vs. the rest: the story of context}{0}}
 \headcommand {\beamer@framepages {46}{46}}
-\headcommand {\slideentry {2}{2}{18}{47/47}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{2}{8}{47/47}{Semantics vs. the rest: the story of context}{0}}
 \headcommand {\beamer@framepages {47}{47}}
-\headcommand {\slideentry {2}{2}{19}{48/48}{The symbolic approach}{0}}
+\headcommand {\beamer@subsectionpages {40}{47}}
+\headcommand {\beamer@subsectionentry {0}{3}{3}{48}{Grammar: parsing, tagging and applications}}
+\headcommand {\slideentry {3}{3}{1}{48/48}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {48}{48}}
-\headcommand {\slideentry {2}{2}{20}{49/49}{The symbolic approach}{0}}
+\headcommand {\beamer@subsubsectionentry {0}{3}{3}{1}{49}{Syntactic parsing}}
+\headcommand {\slideentry {3}{3}{2}{49/49}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {49}{49}}
-\headcommand {\slideentry {2}{2}{21}{50/50}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{3}{3}{50/50}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {50}{50}}
-\headcommand {\slideentry {2}{2}{22}{51/51}{The symbolic approach}{0}}
+\headcommand {\slideentry {3}{3}{4}{51/51}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {51}{51}}
-\headcommand {\slideentry {2}{2}{23}{52/52}{The symbolic approach}{0}}
+\headcommand {\beamer@subsubsectionentry {0}{3}{3}{2}{52}{Why tag ?}}
+\headcommand {\slideentry {3}{3}{5}{52/52}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {52}{52}}
-\headcommand {\beamer@subsectionpages {30}{52}}
-\headcommand {\beamer@subsectionentry {0}{2}{3}{53}{Counting: n-gram language models}}
-\headcommand {\slideentry {2}{3}{1}{53/53}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{6}{53/53}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {53}{53}}
-\headcommand {\slideentry {2}{3}{2}{54/54}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{7}{54/54}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {54}{54}}
-\headcommand {\slideentry {2}{3}{3}{55/55}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{8}{55/55}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {55}{55}}
-\headcommand {\slideentry {2}{3}{4}{56/56}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{9}{56/56}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {56}{56}}
-\headcommand {\slideentry {2}{3}{5}{57/57}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{10}{57/57}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {57}{57}}
-\headcommand {\slideentry {2}{3}{6}{58/58}{Counting: n-gram language models}{0}}
+\headcommand {\beamer@subsubsectionentry {0}{3}{3}{3}{58}{Where tags come from}}
+\headcommand {\slideentry {3}{3}{11}{58/58}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {58}{58}}
-\headcommand {\slideentry {2}{3}{7}{59/59}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{12}{59/59}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {59}{59}}
-\headcommand {\slideentry {2}{3}{8}{60/60}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{13}{60/60}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {60}{60}}
-\headcommand {\slideentry {2}{3}{9}{61/61}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{14}{61/61}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {61}{61}}
-\headcommand {\slideentry {2}{3}{10}{62/62}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{15}{62/62}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {62}{62}}
-\headcommand {\slideentry {2}{3}{11}{63/63}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{16}{63/63}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {63}{63}}
-\headcommand {\slideentry {2}{3}{12}{64/64}{Counting: n-gram language models}{0}}
+\headcommand {\beamer@subsubsectionentry {0}{3}{3}{4}{64}{Modeling approaches to tagging}}
+\headcommand {\slideentry {3}{3}{17}{64/64}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {64}{64}}
-\headcommand {\slideentry {2}{3}{13}{65/65}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{18}{65/65}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {65}{65}}
-\headcommand {\slideentry {2}{3}{14}{66/66}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{19}{66/66}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {66}{66}}
-\headcommand {\slideentry {2}{3}{15}{67/67}{Counting: n-gram language models}{0}}
+\headcommand {\slideentry {3}{3}{20}{67/67}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {67}{67}}
-\headcommand {\beamer@subsectionpages {53}{67}}
-\headcommand {\beamer@subsectionentry {0}{2}{4}{68}{Vectorizing words and documents}}
-\headcommand {\slideentry {2}{4}{1}{68/68}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {3}{3}{21}{68/68}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {68}{68}}
-\headcommand {\slideentry {2}{4}{2}{69/69}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {3}{3}{22}{69/69}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {69}{69}}
-\headcommand {\slideentry {2}{4}{3}{70/70}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {3}{3}{23}{70/70}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {70}{70}}
-\headcommand {\slideentry {2}{4}{4}{71/71}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {3}{3}{24}{71/71}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {71}{71}}
-\headcommand {\slideentry {2}{4}{5}{72/72}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {3}{3}{25}{72/72}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {72}{72}}
-\headcommand {\slideentry {2}{4}{6}{73/73}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {3}{3}{26}{73/73}{Grammar: parsing, tagging and applications}{0}}
 \headcommand {\beamer@framepages {73}{73}}
-\headcommand {\slideentry {2}{4}{7}{74/74}{Vectorizing words and documents}{0}}
+\headcommand {\beamer@sectionpages {29}{73}}
+\headcommand {\beamer@subsectionpages {48}{73}}
+\headcommand {\sectionentry {4}{Representing language data}{74}{Representing language data}{0}}
+\headcommand {\slideentry {4}{0}{1}{74/74}{}{0}}
 \headcommand {\beamer@framepages {74}{74}}
-\headcommand {\slideentry {2}{4}{8}{75/75}{Vectorizing words and documents}{0}}
+\headcommand {\beamer@subsectionpages {74}{74}}
+\headcommand {\beamer@subsectionentry {0}{4}{1}{75}{Language data in the wild}}
+\headcommand {\slideentry {4}{1}{1}{75/75}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {75}{75}}
-\headcommand {\slideentry {2}{4}{9}{76/76}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {4}{1}{2}{76/76}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {76}{76}}
-\headcommand {\slideentry {2}{4}{10}{77/77}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {4}{1}{3}{77/77}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {77}{77}}
-\headcommand {\slideentry {2}{4}{11}{78/78}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {4}{1}{4}{78/78}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {78}{78}}
-\headcommand {\slideentry {2}{4}{12}{79/79}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {4}{1}{5}{79/79}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {79}{79}}
-\headcommand {\slideentry {2}{4}{13}{80/80}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {4}{1}{6}{80/80}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {80}{80}}
-\headcommand {\slideentry {2}{4}{14}{81/81}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {4}{1}{7}{81/81}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {81}{81}}
-\headcommand {\slideentry {2}{4}{15}{82/82}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {4}{1}{8}{82/82}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {82}{82}}
-\headcommand {\slideentry {2}{4}{16}{83/83}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {4}{1}{9}{83/83}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {83}{83}}
-\headcommand {\slideentry {2}{4}{17}{84/84}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {4}{1}{10}{84/84}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {84}{84}}
-\headcommand {\slideentry {2}{4}{18}{85/85}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {4}{1}{11}{85/85}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {85}{85}}
-\headcommand {\slideentry {2}{4}{19}{86/86}{Vectorizing words and documents}{0}}
+\headcommand {\slideentry {4}{1}{12}{86/86}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {86}{86}}
-\headcommand {\beamer@subsectionpages {68}{86}}
-\headcommand {\beamer@subsectionentry {0}{2}{5}{87}{Vectorizing in context: recurrent models}}
-\headcommand {\slideentry {2}{5}{1}{87/87}{Vectorizing in context: recurrent models}{0}}
+\headcommand {\slideentry {4}{1}{13}{87/87}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {87}{87}}
-\headcommand {\slideentry {2}{5}{2}{88/88}{Vectorizing in context: recurrent models}{0}}
-\headcommand {\beamer@framepages {88}{88}}
-\headcommand {\slideentry {2}{5}{3}{89/89}{Vectorizing in context: recurrent models}{0}}
-\headcommand {\beamer@framepages {89}{89}}
-\headcommand {\slideentry {2}{5}{4}{90/90}{Vectorizing in context: recurrent models}{0}}
+\headcommand {\slideentry {4}{1}{14}{88/89}{Language data in the wild}{0}}
+\headcommand {\beamer@framepages {88}{89}}
+\headcommand {\slideentry {4}{1}{15}{90/90}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {90}{90}}
-\headcommand {\slideentry {2}{5}{5}{91/91}{Vectorizing in context: recurrent models}{0}}
+\headcommand {\slideentry {4}{1}{16}{91/91}{Language data in the wild}{0}}
 \headcommand {\beamer@framepages {91}{91}}
-\headcommand {\slideentry {2}{5}{6}{92/92}{Vectorizing in context: recurrent models}{0}}
+\headcommand {\beamer@subsectionpages {75}{91}}
+\headcommand {\beamer@subsectionentry {0}{4}{2}{92}{The symbolic approach}}
+\headcommand {\slideentry {4}{2}{1}{92/92}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {92}{92}}
-\headcommand {\slideentry {2}{5}{7}{93/93}{Vectorizing in context: recurrent models}{0}}
+\headcommand {\slideentry {4}{2}{2}{93/93}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {93}{93}}
-\headcommand {\slideentry {2}{5}{8}{94/94}{Vectorizing in context: recurrent models}{0}}
+\headcommand {\slideentry {4}{2}{3}{94/94}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {94}{94}}
-\headcommand {\slideentry {2}{5}{9}{95/95}{Vectorizing in context: recurrent models}{0}}
+\headcommand {\slideentry {4}{2}{4}{95/95}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {95}{95}}
-\headcommand {\beamer@subsectionpages {87}{95}}
-\headcommand {\beamer@subsectionentry {0}{2}{6}{96}{Vectorizing in context: sequence-to-sequence and attention}}
-\headcommand {\slideentry {2}{6}{1}{96/96}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{5}{96/96}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {96}{96}}
-\headcommand {\slideentry {2}{6}{2}{97/97}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\beamer@subsubsectionentry {0}{4}{2}{1}{97}{Counting: documents as bags of words}}
+\headcommand {\slideentry {4}{2}{6}{97/97}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {97}{97}}
-\headcommand {\slideentry {2}{6}{3}{98/98}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{7}{98/98}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {98}{98}}
-\headcommand {\slideentry {2}{6}{4}{99/99}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{8}{99/99}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {99}{99}}
-\headcommand {\slideentry {2}{6}{5}{100/100}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{9}{100/100}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {100}{100}}
-\headcommand {\slideentry {2}{6}{6}{101/101}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{10}{101/101}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {101}{101}}
-\headcommand {\slideentry {2}{6}{7}{102/102}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{11}{102/102}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {102}{102}}
-\headcommand {\slideentry {2}{6}{8}{103/103}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{12}{103/103}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {103}{103}}
-\headcommand {\slideentry {2}{6}{9}{104/104}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{13}{104/104}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {104}{104}}
-\headcommand {\slideentry {2}{6}{10}{105/105}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{14}{105/105}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {105}{105}}
-\headcommand {\slideentry {2}{6}{11}{106/106}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{15}{106/106}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {106}{106}}
-\headcommand {\slideentry {2}{6}{12}{107/107}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{16}{107/107}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {107}{107}}
-\headcommand {\slideentry {2}{6}{13}{108/108}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{17}{108/108}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {108}{108}}
-\headcommand {\slideentry {2}{6}{14}{109/109}{Vectorizing in context: sequence-to-sequence and attention}{0}}
+\headcommand {\slideentry {4}{2}{18}{109/109}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {109}{109}}
-\headcommand {\beamer@subsectionpages {96}{109}}
-\headcommand {\beamer@subsectionentry {0}{2}{7}{110}{Vectorizing in context: transformers}}
-\headcommand {\slideentry {2}{7}{1}{110/110}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{19}{110/110}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {110}{110}}
-\headcommand {\slideentry {2}{7}{2}{111/111}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{20}{111/111}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {111}{111}}
-\headcommand {\slideentry {2}{7}{3}{112/112}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{21}{112/112}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {112}{112}}
-\headcommand {\slideentry {2}{7}{4}{113/113}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{22}{113/113}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {113}{113}}
-\headcommand {\slideentry {2}{7}{5}{114/114}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{23}{114/114}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {114}{114}}
-\headcommand {\slideentry {2}{7}{6}{115/115}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{24}{115/115}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {115}{115}}
-\headcommand {\slideentry {2}{7}{7}{116/116}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{25}{116/116}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {116}{116}}
-\headcommand {\slideentry {2}{7}{8}{117/117}{Vectorizing in context: transformers}{0}}
+\headcommand {\beamer@subsubsectionentry {0}{4}{2}{2}{117}{Counting: n-gram language models}}
+\headcommand {\slideentry {4}{2}{26}{117/117}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {117}{117}}
-\headcommand {\slideentry {2}{7}{9}{118/118}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{27}{118/118}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {118}{118}}
-\headcommand {\slideentry {2}{7}{10}{119/119}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{28}{119/119}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {119}{119}}
-\headcommand {\slideentry {2}{7}{11}{120/120}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{29}{120/120}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {120}{120}}
-\headcommand {\slideentry {2}{7}{12}{121/121}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{30}{121/121}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {121}{121}}
-\headcommand {\slideentry {2}{7}{13}{122/122}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{31}{122/122}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {122}{122}}
-\headcommand {\slideentry {2}{7}{14}{123/123}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{32}{123/123}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {123}{123}}
-\headcommand {\slideentry {2}{7}{15}{124/124}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{33}{124/124}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {124}{124}}
-\headcommand {\slideentry {2}{7}{16}{125/125}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{34}{125/125}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {125}{125}}
-\headcommand {\slideentry {2}{7}{17}{126/126}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{35}{126/126}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {126}{126}}
-\headcommand {\slideentry {2}{7}{18}{127/127}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{36}{127/127}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {127}{127}}
-\headcommand {\slideentry {2}{7}{19}{128/128}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{37}{128/128}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {128}{128}}
-\headcommand {\slideentry {2}{7}{20}{129/129}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{38}{129/129}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {129}{129}}
-\headcommand {\slideentry {2}{7}{21}{130/130}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{39}{130/130}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {130}{130}}
-\headcommand {\slideentry {2}{7}{22}{131/131}{Vectorizing in context: transformers}{0}}
+\headcommand {\slideentry {4}{2}{40}{131/131}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {131}{131}}
-\headcommand {\beamer@subsectionpages {110}{131}}
-\headcommand {\beamer@subsectionentry {0}{2}{8}{132}{Vectorizing in context: pre-training and fine-tuning}}
-\headcommand {\slideentry {2}{8}{1}{132/132}{Vectorizing in context: pre-training and fine-tuning}{0}}
+\headcommand {\slideentry {4}{2}{41}{132/132}{The symbolic approach}{0}}
 \headcommand {\beamer@framepages {132}{132}}
-\headcommand {\slideentry {2}{8}{2}{133/133}{Vectorizing in context: pre-training and fine-tuning}{0}}
+\headcommand {\beamer@subsectionpages {92}{132}}
+\headcommand {\beamer@subsectionentry {0}{4}{3}{133}{The statistical approach}}
+\headcommand {\slideentry {4}{3}{1}{133/133}{The statistical approach}{0}}
 \headcommand {\beamer@framepages {133}{133}}
-\headcommand {\slideentry {2}{8}{3}{134/134}{Vectorizing in context: pre-training and fine-tuning}{0}}
+\headcommand {\beamer@subsubsectionentry {0}{4}{3}{1}{134}{Vectorizing words and documents}}
+\headcommand {\slideentry {4}{3}{2}{134/134}{The statistical approach}{0}}
 \headcommand {\beamer@framepages {134}{134}}
-\headcommand {\slideentry {2}{8}{4}{135/135}{Vectorizing in context: pre-training and fine-tuning}{0}}
+\headcommand {\slideentry {4}{3}{3}{135/135}{The statistical approach}{0}}
 \headcommand {\beamer@framepages {135}{135}}
-\headcommand {\slideentry {2}{8}{5}{136/136}{Vectorizing in context: pre-training and fine-tuning}{0}}
+\headcommand {\slideentry {4}{3}{4}{136/136}{The statistical approach}{0}}
 \headcommand {\beamer@framepages {136}{136}}
-\headcommand {\slideentry {2}{8}{6}{137/137}{Vectorizing in context: pre-training and fine-tuning}{0}}
+\headcommand {\slideentry {4}{3}{5}{137/137}{The statistical approach}{0}}
 \headcommand {\beamer@framepages {137}{137}}
-\headcommand {\slideentry {2}{8}{7}{138/138}{Vectorizing in context: pre-training and fine-tuning}{0}}
+\headcommand {\slideentry {4}{3}{6}{138/138}{The statistical approach}{0}}
 \headcommand {\beamer@framepages {138}{138}}
-\headcommand {\slideentry {2}{8}{8}{139/139}{Vectorizing in context: pre-training and fine-tuning}{0}}
+\headcommand {\slideentry {4}{3}{7}{139/139}{The statistical approach}{0}}
 \headcommand {\beamer@framepages {139}{139}}
-\headcommand {\slideentry {2}{8}{9}{140/140}{Vectorizing in context: pre-training and fine-tuning}{0}}
+\headcommand {\slideentry {4}{3}{8}{140/140}{The statistical approach}{0}}
 \headcommand {\beamer@framepages {140}{140}}
-\headcommand {\slideentry {2}{8}{10}{141/141}{Vectorizing in context: pre-training and fine-tuning}{0}}
+\headcommand {\slideentry {4}{3}{9}{141/141}{The statistical approach}{0}}
 \headcommand {\beamer@framepages {141}{141}}
-\headcommand {\beamer@partpages {1}{141}}
-\headcommand {\beamer@subsectionpages {132}{141}}
-\headcommand {\beamer@sectionpages {13}{141}}
-\headcommand {\beamer@documentpages {141}}
-\headcommand {\gdef \inserttotalframenumber {129}}
+\headcommand {\slideentry {4}{3}{10}{142/142}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {142}{142}}
+\headcommand {\slideentry {4}{3}{11}{143/143}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {143}{143}}
+\headcommand {\slideentry {4}{3}{12}{144/144}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {144}{144}}
+\headcommand {\slideentry {4}{3}{13}{145/145}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {145}{145}}
+\headcommand {\slideentry {4}{3}{14}{146/146}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {146}{146}}
+\headcommand {\slideentry {4}{3}{15}{147/147}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {147}{147}}
+\headcommand {\slideentry {4}{3}{16}{148/148}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {148}{148}}
+\headcommand {\slideentry {4}{3}{17}{149/149}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {149}{149}}
+\headcommand {\slideentry {4}{3}{18}{150/150}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {150}{150}}
+\headcommand {\slideentry {4}{3}{19}{151/151}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {151}{151}}
+\headcommand {\slideentry {4}{3}{20}{152/152}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {152}{152}}
+\headcommand {\slideentry {4}{3}{21}{153/153}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {153}{153}}
+\headcommand {\slideentry {4}{3}{22}{154/154}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {154}{154}}
+\headcommand {\beamer@subsubsectionentry {0}{4}{3}{2}{155}{Vectorizing in context: recurrent models}}
+\headcommand {\slideentry {4}{3}{23}{155/155}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {155}{155}}
+\headcommand {\slideentry {4}{3}{24}{156/156}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {156}{156}}
+\headcommand {\slideentry {4}{3}{25}{157/157}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {157}{157}}
+\headcommand {\slideentry {4}{3}{26}{158/158}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {158}{158}}
+\headcommand {\slideentry {4}{3}{27}{159/159}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {159}{159}}
+\headcommand {\slideentry {4}{3}{28}{160/160}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {160}{160}}
+\headcommand {\slideentry {4}{3}{29}{161/161}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {161}{161}}
+\headcommand {\slideentry {4}{3}{30}{162/162}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {162}{162}}
+\headcommand {\beamer@subsubsectionentry {0}{4}{3}{3}{163}{Vectorizing in context: sequence-to-sequence and attention}}
+\headcommand {\slideentry {4}{3}{31}{163/163}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {163}{163}}
+\headcommand {\slideentry {4}{3}{32}{164/164}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {164}{164}}
+\headcommand {\slideentry {4}{3}{33}{165/165}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {165}{165}}
+\headcommand {\slideentry {4}{3}{34}{166/166}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {166}{166}}
+\headcommand {\slideentry {4}{3}{35}{167/167}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {167}{167}}
+\headcommand {\slideentry {4}{3}{36}{168/168}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {168}{168}}
+\headcommand {\slideentry {4}{3}{37}{169/169}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {169}{169}}
+\headcommand {\slideentry {4}{3}{38}{170/170}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {170}{170}}
+\headcommand {\slideentry {4}{3}{39}{171/171}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {171}{171}}
+\headcommand {\slideentry {4}{3}{40}{172/172}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {172}{172}}
+\headcommand {\slideentry {4}{3}{41}{173/173}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {173}{173}}
+\headcommand {\slideentry {4}{3}{42}{174/174}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {174}{174}}
+\headcommand {\slideentry {4}{3}{43}{175/175}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {175}{175}}
+\headcommand {\slideentry {4}{3}{44}{176/176}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {176}{176}}
+\headcommand {\slideentry {4}{3}{45}{177/177}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {177}{177}}
+\headcommand {\beamer@subsubsectionentry {0}{4}{3}{4}{178}{Vectorizing in context: transformers}}
+\headcommand {\slideentry {4}{3}{46}{178/178}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {178}{178}}
+\headcommand {\slideentry {4}{3}{47}{179/179}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {179}{179}}
+\headcommand {\slideentry {4}{3}{48}{180/180}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {180}{180}}
+\headcommand {\slideentry {4}{3}{49}{181/181}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {181}{181}}
+\headcommand {\slideentry {4}{3}{50}{182/182}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {182}{182}}
+\headcommand {\slideentry {4}{3}{51}{183/183}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {183}{183}}
+\headcommand {\slideentry {4}{3}{52}{184/184}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {184}{184}}
+\headcommand {\slideentry {4}{3}{53}{185/185}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {185}{185}}
+\headcommand {\slideentry {4}{3}{54}{186/186}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {186}{186}}
+\headcommand {\slideentry {4}{3}{55}{187/187}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {187}{187}}
+\headcommand {\slideentry {4}{3}{56}{188/188}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {188}{188}}
+\headcommand {\slideentry {4}{3}{57}{189/189}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {189}{189}}
+\headcommand {\slideentry {4}{3}{58}{190/190}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {190}{190}}
+\headcommand {\slideentry {4}{3}{59}{191/191}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {191}{191}}
+\headcommand {\slideentry {4}{3}{60}{192/192}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {192}{192}}
+\headcommand {\slideentry {4}{3}{61}{193/193}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {193}{193}}
+\headcommand {\slideentry {4}{3}{62}{194/194}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {194}{194}}
+\headcommand {\slideentry {4}{3}{63}{195/195}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {195}{195}}
+\headcommand {\slideentry {4}{3}{64}{196/196}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {196}{196}}
+\headcommand {\slideentry {4}{3}{65}{197/197}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {197}{197}}
+\headcommand {\slideentry {4}{3}{66}{198/198}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {198}{198}}
+\headcommand {\slideentry {4}{3}{67}{199/199}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {199}{199}}
+\headcommand {\slideentry {4}{3}{68}{200/200}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {200}{200}}
+\headcommand {\beamer@subsubsectionentry {0}{4}{3}{5}{201}{Vectorizing in context: pre-training and fine-tuning}}
+\headcommand {\slideentry {4}{3}{69}{201/201}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {201}{201}}
+\headcommand {\slideentry {4}{3}{70}{202/202}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {202}{202}}
+\headcommand {\slideentry {4}{3}{71}{203/203}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {203}{203}}
+\headcommand {\slideentry {4}{3}{72}{204/204}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {204}{204}}
+\headcommand {\slideentry {4}{3}{73}{205/205}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {205}{205}}
+\headcommand {\slideentry {4}{3}{74}{206/206}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {206}{206}}
+\headcommand {\slideentry {4}{3}{75}{207/207}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {207}{207}}
+\headcommand {\slideentry {4}{3}{76}{208/208}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {208}{208}}
+\headcommand {\slideentry {4}{3}{77}{209/209}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {209}{209}}
+\headcommand {\slideentry {4}{3}{78}{210/210}{The statistical approach}{0}}
+\headcommand {\beamer@framepages {210}{210}}
+\headcommand {\beamer@sectionpages {74}{210}}
+\headcommand {\beamer@subsectionpages {133}{210}}
+\headcommand {\sectionentry {5}{Usages and use-cases}{211}{Usages and use-cases}{0}}
+\headcommand {\slideentry {5}{0}{1}{211/211}{}{0}}
+\headcommand {\beamer@framepages {211}{211}}
+\headcommand {\beamer@subsectionpages {211}{211}}
+\headcommand {\beamer@subsectionentry {0}{5}{1}{212}{Sentiment mining}}
+\headcommand {\slideentry {5}{1}{1}{212/212}{Sentiment mining}{0}}
+\headcommand {\beamer@framepages {212}{212}}
+\headcommand {\slideentry {5}{1}{2}{213/213}{Sentiment mining}{0}}
+\headcommand {\beamer@framepages {213}{213}}
+\headcommand {\slideentry {5}{1}{3}{214/214}{Sentiment mining}{0}}
+\headcommand {\beamer@framepages {214}{214}}
+\headcommand {\beamer@subsectionpages {212}{214}}
+\headcommand {\beamer@subsectionentry {0}{5}{2}{215}{Information extraction}}
+\headcommand {\slideentry {5}{2}{1}{215/215}{Information extraction}{0}}
+\headcommand {\beamer@framepages {215}{215}}
+\headcommand {\slideentry {5}{2}{2}{216/216}{Information extraction}{0}}
+\headcommand {\beamer@framepages {216}{216}}
+\headcommand {\slideentry {5}{2}{3}{217/217}{Information extraction}{0}}
+\headcommand {\beamer@framepages {217}{217}}
+\headcommand {\slideentry {5}{2}{4}{218/218}{Information extraction}{0}}
+\headcommand {\beamer@framepages {218}{218}}
+\headcommand {\beamer@subsectionpages {215}{218}}
+\headcommand {\beamer@subsectionentry {0}{5}{3}{219}{Chatbots}}
+\headcommand {\slideentry {5}{3}{1}{219/219}{Chatbots}{0}}
+\headcommand {\beamer@framepages {219}{219}}
+\headcommand {\slideentry {5}{3}{2}{220/220}{Chatbots}{0}}
+\headcommand {\beamer@framepages {220}{220}}
+\headcommand {\slideentry {5}{3}{3}{221/221}{Chatbots}{0}}
+\headcommand {\beamer@framepages {221}{221}}
+\headcommand {\slideentry {5}{3}{4}{222/222}{Chatbots}{0}}
+\headcommand {\beamer@framepages {222}{222}}
+\headcommand {\slideentry {5}{3}{5}{223/223}{Chatbots}{0}}
+\headcommand {\beamer@framepages {223}{223}}
+\headcommand {\beamer@subsectionpages {219}{223}}
+\headcommand {\beamer@subsectionentry {0}{5}{4}{224}{Models behind the usages}}
+\headcommand {\slideentry {5}{4}{1}{224/224}{Models behind the usages}{0}}
+\headcommand {\beamer@framepages {224}{224}}
+\headcommand {\slideentry {5}{4}{2}{225/225}{Models behind the usages}{0}}
+\headcommand {\beamer@framepages {225}{225}}
+\headcommand {\slideentry {5}{4}{3}{226/226}{Models behind the usages}{0}}
+\headcommand {\beamer@framepages {226}{226}}
+\headcommand {\slideentry {5}{4}{4}{227/227}{Models behind the usages}{0}}
+\headcommand {\beamer@framepages {227}{227}}
+\headcommand {\slideentry {5}{4}{5}{228/228}{Models behind the usages}{0}}
+\headcommand {\beamer@framepages {228}{228}}
+\headcommand {\slideentry {5}{4}{6}{229/229}{Models behind the usages}{0}}
+\headcommand {\beamer@framepages {229}{229}}
+\headcommand {\slideentry {5}{4}{7}{230/230}{Models behind the usages}{0}}
+\headcommand {\beamer@framepages {230}{230}}
+\headcommand {\beamer@partpages {1}{230}}
+\headcommand {\beamer@subsectionpages {224}{230}}
+\headcommand {\beamer@sectionpages {211}{230}}
+\headcommand {\beamer@documentpages {230}}
+\headcommand {\gdef \inserttotalframenumber {228}}

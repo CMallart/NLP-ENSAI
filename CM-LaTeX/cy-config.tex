@@ -1,6 +1,16 @@
 % cy-config.tex
 
 %------------------------------------------------------------------------------
+% General package imports
+%------------------------------------------------------------------------------
+
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{cancel} % for strikethrough in math environments, \cancel
+
+
+%------------------------------------------------------------------------------
 % Font setup 
 %------------------------------------------------------------------------------
 \usepackage{fontspec}
@@ -32,6 +42,10 @@
 % Use sans-serif for everything
 \usefonttheme{professionalfonts}
 
+%IPA fonts
+\newfontfamily\ipafont{Arial}
+\newcommand{\ipa}[1]{{\ipafont [#1]}}
+
 %------------------------------------------------------------------------------
 % Pictures and images setup
 %------------------------------------------------------------------------------
@@ -53,19 +67,14 @@
 }
 
 
-\AtBeginSection{
-  \begin{frame}[plain,noframenumbering]
-      \sectionpage
-  \end{frame}
+%------------------------------------------------------------------------------
+% Custom blocks - code and pros/cons
+%------------------------------------------------------------------------------
+\usepackage{listings}
+\usepackage[most]{tcolorbox}
 
 
-\AtBeginSubsection{
-  \begin{frame}[plain,noframenumbering]
-    \subsectionpage
-  \end{frame}
-}
-}
-
+ 
 % \proscons{<pros items>}{<cons items>}
 % Small two-column "Pros / Cons" blocks, to place just before \end{frame}.
 % Each argument is a list of \item entries, e.g.
@@ -82,4 +91,32 @@
         \small\begin{itemize}#2\end{itemize}
       \end{block}
   \end{columns}%
+}
+
+
+%Listings fonts and breaklines 
+\lstset{
+  breaklines=true,
+  breakatwhitespace=false,
+  basicstyle=\ttfamily\scriptsize,
+  xleftmargin=0.8em,
+  framexleftmargin=0.6em,
+  frameshape={}{}{}{} % optional clean spacing
+}
+
+
+% Custom code block with a vertical accent2 bar on the left
+\newtcblisting{codelisting}[1][]{%
+  listing only,
+  blanker,
+  borderline west={3pt}{0pt}{accent2},
+  right=0.7em,
+  top=2pt,
+  bottom=2pt,
+  listing options={
+    breaklines=true,
+    breakatwhitespace=false,
+    basicstyle=\ttfamily\scriptsize,
+    #1
+  }
 }

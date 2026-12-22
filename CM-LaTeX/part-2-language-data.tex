@@ -1,6 +1,6 @@
 
 % ======================================================================
-\section{Language data}
+\section{Representing language data}
 
 
 % ----------------------------------------------------------------------
@@ -173,6 +173,16 @@ print(tokens)
 \end{block}
 \end{frame}
 
+\begin{frame}{Language Data in the Wild}
+  \begin{alertblock}{Takeaway}
+    \begin{itemize}
+      \item Raw text from reviews and social media is noisy, informal, and inconsistent.
+      \item Tokenization splits text into sentences and tokens : language-specific rules, edge cases...
+      \item Sub-word tokenization (BPE, WordPiece, Unigram/SentencePiece) uses on statistics rather than formal linguistics.
+    \end{itemize}
+  \end{alertblock}
+\end{frame}
+
 
 \begin{frame}{Representing "words"}
 
@@ -191,7 +201,6 @@ print(tokens)
   \end{itemize}
   \vspace{2em}
 \end{frame}
-
 
 \begin{frame}{Representing "words"}
   So how to represent all that with math/a computer ?
@@ -291,7 +300,6 @@ This part focuses on the \textbf{task-oriented} representation of language
     \end{column}
   \end{columns}
 \end{frame}
-
 
 % ----------------------------------------------------------------------
 \subsubsection{Counting: documents as bags of words}
@@ -618,8 +626,19 @@ Pretend the BoW counts are samples, coming from an \textbf{underlying probabilis
 
 We lost the sequential nature of language
 \end{frame}
+
+
+\begin{frame}{Bags of Words and Latent Models}
+  \begin{alertblock}{Takeaway}
+    \begin{itemize}
+      \item Bag-of-Words and TF-IDF turn documents into sparse vectors in a vector space.
+      \item Standard BoW ignores word order and structure and struggles with synonyms and unseen terms.
+      \item LSI (SVD) and LDA project into a lower-dimensional latent topics, though sequential order remains lost.
+    \end{itemize}
+  \end{alertblock}
+\end{frame}
 % ----------------------------------------------------------------------
-\subsection{Counting: n-gram language models}
+\subsubsection{Counting: n-gram language models}
 
 
 \begin{frame}{Language models: what for?}
@@ -1006,6 +1025,16 @@ Trigrams         & 0 1 1: 6 & 1 1 0: 6 & $p(1|01)=6/7, \ p(0|01)=1/7$ \\
 
 \end{frame}
 
+\begin{frame}{N-gram Language Models}
+  \begin{alertblock}{Takeaway}
+    \begin{itemize}
+      \item Language models assign probabilities to word sequences.
+      \item The Markov and n-gram approximations limit history to $n-1$ prior words, which can be represented as probability tables or graphs.
+      \item Maximum likelihood estimates probabilities from corpus counts, but : zero counts, limited context, and missing semantics.
+    \end{itemize}
+  \end{alertblock}
+\end{frame}
+
 %% ----------------------------------------------------------------------
 %\begin{frame}{Estimation: Zipf still sucks}
 %  % Zipf's law in estimation
@@ -1031,7 +1060,8 @@ Trigrams         & 0 1 1: 6 & 1 1 0: 6 & $p(1|01)=6/7, \ p(0|01)=1/7$ \\
 
 
 % ----------------------------------------------------------------------
-\subsection{Vectorizing words and documents}
+\subsection{The statistical approach}
+\subsubsection{Vectorizing words and documents}
 
 \begin{frame}[fragile]{Distributional semantics}
   % Distributional semantics
@@ -1140,6 +1170,14 @@ Train a very simple, one-layer neural network to predict tokens of a text, based
 
 \includegraphics[width=8cm]{figs/cprob.eps}
 \end{frame}
+
+\begin{frame}{The word2vec models}
+\includegraphics[width=8cm]{figs/word2vec-nn.png}
+\tiny Rong 2016, fig. 2 and 3
+
+\end{frame}
+
+
 
 \begin{frame}{The word2vec principle}
   % word2vec models
@@ -1330,8 +1368,19 @@ When representing documents, isn't all that just a smarter BoW ?
 %\end{frame}
 
 
+\begin{frame}{Distributional Semantics and Word Embeddings}
+  \begin{alertblock}{Takeaway}
+    \begin{itemize}
+      \item Distributional semantics represents words by their contexts
+      \item Co-occurrence/SVD matrices can be transformed into dense embeddings.
+      \item Models like word2vec (CBOW/skip-gram), GloVe, and fastText (sub-words) capture similarity and analogies.
+      \item Word and feed-forward neural LMs restore semantic vectors, though word order and full sequence memory are not there yet.
+    \end{itemize}
+  \end{alertblock}
+\end{frame}
+
 % ----------------------------------------------------------------------
-\subsection{Vectorizing in context: recurrent models}
+\subsubsection{Vectorizing in context: recurrent models}
 
 \begin{frame}{Recurrent Neural Networks}
 
@@ -1424,53 +1473,53 @@ $\Rightarrow$ $h_n$ = summary of document
 \end{frame}
 
 
+%\begin{frame}{Teaser}
+
+%\centering
+%\begin{alertblock}{What if we didn’t read text left-to-right?}
+
+%\medskip
+%\normalsize
+%Attention and Transformers
+
+%\medskip
+%The building blocks of ChatGPT
+%\end{alertblock}
+
+%\end{frame}
+
+\begin{frame}{Recurrent Models}
+  \begin{alertblock}{Takeaway}
+    \begin{itemize}
+      \item RNNs summarize sequence history into a single vector. 
+      \item Return of the context, and word order !
+      \item Context can be captured from both directions of the sequence : bidirectional RNNs
+    \end{itemize}
+  \end{alertblock}
 \end{frame}
 
-
-
-\begin{frame}{Take-home and where the line blurs}
-
-\begin{itemize}
-  \item Many different ways to represent documents  
-        \hfill (\textit{not the same as representing language})
-  \begin{itemize}
-    \item Naive counts
-    \item Counts as features
-    \item Capturing semantics with underlying topics
-    \item Capturing semantics with embeddings
-  \end{itemize}
-
-  \vspace{0.5em}
-
-  \item All we do is capture semantics \textbf{with a task in mind}
-
-  \vspace{0.5em}
-
-  \item Some other models were not designed for classification or clustering,
-        but to represent language as a whole
-  \item Their knowledge of word semantics
-        makes them excellent feature extractors for classifiers
-\end{itemize}
-\end{frame}
-
-\begin{frame}{Teaser}
-
-\centering
-\begin{alertblock}{What if we didn’t read text left-to-right?}
-
-\medskip
-\normalsize
-Attention and Transformers
-
-\medskip
-The building blocks of ChatGPT
-\end{alertblock}
-
-\end{frame}
-
+%\begin{frame}{Take-home and where the line blurs}
+%\begin{itemize}
+  %\item Many different ways to represent documents  
+     %   \hfill (\textit{not the same as representing language})
+ % \begin{itemize}
+ %   \item Naive counts
+  %  \item Counts as features
+  %  \item Capturing semantics with underlying topics
+  %  \item Capturing semantics with embeddings
+  %\end{itemize}
+ % \vspace{0.5em}
+ % \item All we do is capture semantics \textbf{with a task in mind}
+ % \vspace{0.5em}
+ % \item Some other models were not designed for classification or clustering,
+        %but to represent language as a whole
+  %\item Their knowledge of word semantics
+      %  makes them excellent feature extractors for classifiers
+%\end{itemize}
+%\end{frame}
 
 % ----------------------------------------------------------------------
-\subsection{Vectorizing in context: sequence-to-sequence and attention}
+\subsubsection{Vectorizing in context: sequence-to-sequence and attention}
 
 \begin{frame}{Conditioning LMs on text (aka seq2seq)}
 
@@ -1802,8 +1851,18 @@ At decoder time step $t$:
 \end{frame}
 
 
+\begin{frame}{Seq2Seq and Attention}
+  \begin{alertblock}{Key Takeaway}
+    \begin{itemize}
+      \item Encoder-decoder seq2seq use 2 RNNS : one to compress an input sequence into a single context state vector, and one to generate target sequences from the context state.
+      \item Compressing  into a fixed vector $h_T$ creates a bottleneck.
+      \item Attention lets the decoder ``see'' the input sequence, and weight all encoder states via alignment scores and context vectors.
+    \end{itemize}
+  \end{alertblock}
+\end{frame}
+
 % ----------------------------------------------------------------------
-\subsection{Vectorizing in context: transformers}
+\subsubsection{Vectorizing in context: transformers}
 
 %\begin{frame}{Attention mechanisms are not limited to seq2seq}
 %  \includegraphics[width=\textwidth]{figs/bilstm-crf-attention.eps}
@@ -1844,7 +1903,9 @@ c_t = \sum_s a_{ts} h_s
 
 \medskip
 
-Attention already performs global, content-based interaction. $Rightarrow$ no need for a RNN 
+Attention already performs global, content-based interaction. 
+
+No need for a RNN !
 \end{frame}
 
 \begin{frame}{Why attention works (intuition)}
@@ -2063,9 +2124,17 @@ Position information injected via deterministic or learned encodings.
   \includegraphics[height=0.75\textheight]{figs/Transformer-Model-Architecture.png}
 \end{frame}
 
-
+\begin{frame}{Transformers}
+  \begin{alertblock}{Takeaways}
+    \begin{itemize}
+      \item Attention allows global, parallelizable interaction across positions without sequences.
+      \item Self-attention adds weights on the input tokens based on the other input tokens, that improves the understanding of context. 
+      \item Transformer blocks pair multi-head attention with feed-forward networks, layer norm, and positional encodings. It is not a single big invention, but a layer cake of many smart ideas. 
+    \end{itemize}
+  \end{alertblock}
+\end{frame}
 % ----------------------------------------------------------------------
-\subsection{Vectorizing in context: pre-training and fine-tuning}
+\subsubsection{Vectorizing in context: pre-training and fine-tuning}
 
 \begin{frame}{Pretraining objectives for language models}
 
@@ -2157,8 +2226,20 @@ Position information injected via deterministic or learned encodings.
   %\includegraphics[width=\textwidth]{figs/chain-of-thought.eps}
 \end{frame}
 
-\begin{frame}{Take-home on Representation of Words}
 
+
+\begin{frame}{Pre-training, Adaptation, and Representation}
+  \begin{alertblock}{Takeaway}
+    \begin{itemize}
+      \item Models are pre-trained via masked language modeling, next-token prediction, or denoising objectives.
+      \item Pre-training scales with data, compute, and parameters.
+      \item Pre-trained models adapt via fine-tuning, frozen feature extraction, and instruction/chain-of-thought prompting.
+      \item Modern NLP bridges symbolic structure and statistical/neural representations.
+    \end{itemize}
+  \end{alertblock}
+\end{frame}
+
+\begin{frame}{Take-home on Representation of Words}
 \begin{itemize}
   \item \textbf{Symbolic View:} Meaning is compositional and discrete, derived from logical relationships and human-defined structures.
   \item \textbf{Statistical View:} Meaning is distributional and continuous, inferred from usage patterns in data.

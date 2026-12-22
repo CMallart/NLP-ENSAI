@@ -1,12 +1,9 @@
-\frametitle{Distributional semantics}
-
-  \texttt{[...] the parts of a language do not occur arbitrarily to each other: each element occurs in certain positions relative to certain other elements.}\\
-\vspace{1em}
-  Zellig S. Harris, Distributional structure, in Word, 10(23):146–162, 1954
-
-  \vspace{3em}
-
-
-  \texttt{You should know a word by the company it keeps.}\\
-\vspace{1em}
-  J. R. Firth, A synopsis of linguistic theory 1930-1955 in Studies, in Linguistic Analysis, 1–32, 1957
+\frametitle{...with basic rules}
+To try it out : \url{https://www.masswerk.at/elizabot/}
+  \begin{block}{Sample rules for ELIZA}
+  \begin{lstlisting}[breaklines=true]
+  s/.* all .*/IN WHAT WAY?/1 \\
+  s/.*I am (depressed).*/I AM SORRY TO HEAR YOU ARE \1/1
+  s/.* always .*/CAN YOU THINK OF A SPECIFIC EXAMPLE/1
+  \end{lstlisting}
+  \end{block}

@@ -48,6 +48,47 @@
 \setbeamertemplate{navigation symbols}{}
 
 % ---------------------------------------------------------------------
+% Define numbering conventions
+% ---------------------------------------------------------------------
+% I.A.a numbering. Beamer's \insert...number macros ignore \the...,
+% so both have to be redefined.
+\renewcommand{\thesection}{\@Roman\c@section}
+\renewcommand{\thesubsection}{\thesection.\@Alph\c@subsection}
+\renewcommand{\thesubsubsection}{\thesubsection.\@alph\c@subsubsection}
+\def\insertsectionnumber{\thesection}
+\def\insertsubsectionnumber{\thesubsection}
+\def\insertsubsubsectionnumber{\thesubsubsection}
+ 
+% ---------------------------------------------------------------------
+% Table of contents
+% ---------------------------------------------------------------------
+\setcounter{tocdepth}{3} % 2 hides subsubsections from the TOC
+
+\setbeamerfont{subsection in toc}{size=\scriptsize}
+\setbeamerfont{subsubsection in toc}{size=\tiny} % keep smaller than above
+\setbeamercolor{subsubsection in toc}{fg=notquiteblack}
+
+\setbeamercolor{section in toc}{fg=notquiteblack, bg=accent1}
+\setbeamercolor{subsection in toc}{fg=notquiteblack}
+
+% The TOC stores its numbers separately, so they are formatted here
+\newcommand{\cy@tocsecnum}{\@Roman{\inserttocsectionnumber}}
+\newcommand{\cy@tocsubsecnum}{\@Alph{\inserttocsubsectionnumber}}%{\cy@tocsecnum.\@Alph{\inserttocsubsectionnumber}}
+\newcommand{\cy@tocsubsubsecnum}{\@alph{\inserttocsubsubsectionnumber}}%{\cy@tocsubsecnum.\@alph{\inserttocsubsubsectionnumber}}
+
+\setbeamertemplate{section in toc}{%
+  \begin{beamercolorbox}[wd=\linewidth, sep=2pt]{section in toc}
+    \cy@tocsecnum.~\inserttocsection
+  \end{beamercolorbox}%
+}
+\setbeamertemplate{subsection in toc}{%
+  \leavevmode\leftskip=1.5em\cy@tocsubsecnum.~\inserttocsubsection\par}
+  
+\setbeamertemplate{subsubsection in toc}{%
+  \leavevmode\usebeamerfont{subsubsection in toc}\leftskip=3em%
+  \cy@tocsubsubsecnum.~\inserttocsubsubsection\par}
+
+% ---------------------------------------------------------------------
 % Custom Title Page
 % ---------------------------------------------------------------------
 \setbeamertemplate{title page}{
@@ -119,35 +160,105 @@
 }
 
 % ------------------------------------------------------------
-% Section page (clean, minimal)
+% Section page 
 % ------------------------------------------------------------
-\setbeamercolor{section title}{fg=notquiteblack,bg=accent1}
-\setbeamerfont{section title}{size=\Large,series=\bfseries}
+\setbeamercolor{section title}{fg=notquiteblack, bg=accent1}
+\setbeamerfont{section title}{size=\LARGE, series=\bfseries}
 
 \setbeamertemplate{section page}{
   \begin{centering}
     \vfill
     \begin{beamercolorbox}[sep=12pt, center]{section title}
-      \usebeamerfont{section title}\insertsection
+      \usebeamerfont{section title}%
+      \ifx\insertsectionnumber\empty\else\insertsectionnumber.~\fi
+      \insertsection
     \end{beamercolorbox}
     \vfill
   \end{centering}
 }
 
 % ------------------------------------------------------------
-% Subsection page (clean, minimal)
+% Subsection page 
 % ------------------------------------------------------------
-\setbeamerfont{subsection title}{series=\itshape}
-\setbeamercolor{subsection title}{fg=notquiteblack,bg=accent2}
+\setbeamercolor{subsection parent}{fg=notquiteblack, bg=background}
+\setbeamerfont{subsection parent}{size=\small, series=\normalfont}
+
+\setbeamercolor{subsection title}{fg=notquiteblack, bg=accent2}
+\setbeamerfont{subsection title}{size=\Large, series=\bfseries, shape=\itshape}
 
 \setbeamertemplate{subsection page}{
   \begin{centering}
     \vfill
+    \begin{beamercolorbox}[sep=4pt, center]{subsection parent}
+      \usebeamerfont{subsection parent}%
+      \ifx\insertsectionnumber\empty\else\insertsectionnumber.~\fi
+      \insertsection
+    \end{beamercolorbox}
+    \vskip0.4em
     \begin{beamercolorbox}[sep=12pt, center]{subsection title}
-      \usebeamerfont{subsection title}\insertsubsection
+      \usebeamerfont{subsection title}%
+      \ifx\insertsubsectionnumber\empty\else\insertsubsectionnumber.~\fi
+      \insertsubsection
     \end{beamercolorbox}
     \vfill
   \end{centering}
+}
+
+% ------------------------------------------------------------
+% Subsubsection page
+% ------------------------------------------------------------
+\setbeamercolor{subsubsection parent}{fg=notquiteblack, bg=background}
+\setbeamerfont{subsubsection parent}{size=\footnotesize, series=\normalfont}
+
+\setbeamercolor{subsubsection title}{fg=notquiteblack, bg=accent3}
+\setbeamerfont{subsubsection title}{size=\large, series=\bfseries}
+
+\defbeamertemplate*{subsubsection page}{cy}[1][]{%
+  \begin{centering}
+    \vfill
+    \begin{beamercolorbox}[sep=3pt, center]{subsubsection parent}
+      \usebeamerfont{subsubsection parent}%
+      \ifx\insertsectionnumber\empty\else\thesection.~\fi
+      \insertsection
+      \ifx\insertsubsection\empty\else
+        \ \textgreater\ %
+        \ifx\insertsubsectionnumber\empty\else\Alph{subsection}.~\fi
+        \insertsubsection
+      \fi
+    \end{beamercolorbox}
+    \vskip0.4em
+    \begin{beamercolorbox}[sep=10pt, center]{subsubsection title}
+      \usebeamerfont{subsubsection title}\insertsubsubsection
+    \end{beamercolorbox}
+    \vfill
+  \end{centering}
+}
+
+\newcommand{\subsubsectionpage}{\usebeamertemplate*{subsubsection page}}
+
+
+%------------------------------------------------------------------------------
+% Sections setup
+%------------------------------------------------------------------------------
+
+
+\AtBeginSection[]{
+  \begin{frame}[plain]
+    \sectionpage
+  \end{frame}
+}
+
+\AtBeginSubsection[]{
+  \begin{frame}[plain]
+    \subsectionpage
+  \end{frame}
+}
+
+
+\AtBeginSubsubsection[]{
+  \begin{frame}[plain]
+    \subsubsectionpage
+  \end{frame}
 }
 
 

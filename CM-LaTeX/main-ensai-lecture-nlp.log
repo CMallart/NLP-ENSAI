@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.12.3)  8 DEC 2026 16:55
+This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.12.3)  22 DEC 2026 19:26
  restricted system commands enabled.
 **main-ensai-lecture-nlp.tex
 (./main-ensai-lecture-nlp.tex
@@ -816,6 +816,19 @@ eX
 Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
 ) (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/fontspec/fontspec.cfg
 )))) (./cy-config.tex
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tools/array.sty
+Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen306
+\ar@mcellbox=\box78
+\extrarowheight=\dimen307
+\NC@list=\toks47
+\extratabsurround=\skip67
+\backup@length=\skip68
+\ar@cellbox=\box79
+)
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/cancel/cancel.sty
+Package: cancel 2013/04/12 v2.2 Cancel math terms
+)
 
 Package fontspec Info: 
 (fontspec)             Font family 'InclusiveSans(0)' created for font
@@ -862,6 +875,32 @@ node;script=latn;language=dflt;"
 
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/beamer/beamerfontthemep
 rofessionalfonts.sty)
+luaotfload | cache : Lookup cache loaded from C:/Users/cyrie/AppData/Local/MiKTe
+X/luatex-cache/generic/names/luaotfload-lookup-cache.luc.
+
+Package fontspec Info: 
+(fontspec)             Font family 'Arial(0)' created for font 'Arial' with
+(fontspec)             options [].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"name:Arial:mode=node;script=latn;language=dflt;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->"name:Arial:mode=node;script=latn;language=dflt;+smcp
+;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"name:Arial/B:mode=node;script=latn;language=dflt;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->"name:Arial/B:mode=node;script=latn;language=dflt;+sm
+cp;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"name:Arial/I:mode=node;script=latn;language=dflt;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"name:Arial/BI:mode=node;script=latn;language=dflt;"
+
+
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/pgf/frontendlayer/tikz.
 sty
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/pgf/basiclayer/pgf.sty
@@ -870,7 +909,7 @@ Package: pgf 2026-08-01 v3.1.12 (3.1.12)
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/generic/pgf/modules/pgfmodule
 shapes.code.tex
 File: pgfmoduleshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfnodeparttextbox=\box78
+\pgfnodeparttextbox=\box80
 )
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/generic/pgf/modules/pgfmodule
 plot.code.tex
@@ -879,8 +918,8 @@ File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/pgf/compatibility/pgfco
 mp-version-0-65.sty
 Package: pgfcomp-version-0-65 2026-08-01 v3.1.12 (3.1.12)
-\pgf@nodesepstart=\dimen306
-\pgf@nodesepend=\dimen307
+\pgf@nodesepstart=\dimen308
+\pgf@nodesepend=\dimen309
 )
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/pgf/compatibility/pgfco
 mp-version-1-18.sty
@@ -891,10 +930,10 @@ y
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgffor.
 code.tex
 Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
-\pgffor@iter=\dimen308
-\pgffor@skip=\dimen309
-\pgffor@stack=\toks47
-\pgffor@toks=\toks48
+\pgffor@iter=\dimen310
+\pgffor@skip=\dimen311
+\pgffor@stack=\toks48
+\pgffor@toks=\toks49
 ))
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tik
 z/tikz.code.tex
@@ -904,20 +943,20 @@ Package: tikz 2026-08-01 v3.1.12 (3.1.12)
 aryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@plot@mark@count=\count368
-\pgfplotmarksize=\dimen310
+\pgfplotmarksize=\dimen312
 )
-\tikz@lastx=\dimen311
-\tikz@lasty=\dimen312
-\tikz@lastxsaved=\dimen313
-\tikz@lastysaved=\dimen314
-\tikz@lastmovetox=\dimen315
-\tikz@lastmovetoy=\dimen316
-\tikzleveldistance=\dimen317
-\tikzsiblingdistance=\dimen318
-\tikz@figbox=\box79
-\tikz@figbox@bg=\box80
-\tikz@tempbox=\box81
-\tikz@tempbox@bg=\box82
+\tikz@lastx=\dimen313
+\tikz@lasty=\dimen314
+\tikz@lastxsaved=\dimen315
+\tikz@lastysaved=\dimen316
+\tikz@lastmovetox=\dimen317
+\tikz@lastmovetoy=\dimen318
+\tikzleveldistance=\dimen319
+\tikzsiblingdistance=\dimen320
+\tikz@figbox=\box81
+\tikz@figbox@bg=\box82
+\tikz@tempbox=\box83
+\tikz@tempbox@bg=\box84
 \tikztreelevel=\count369
 \tikznumberofchildren=\count370
 \tikznumberofcurrentchild=\count371
@@ -939,20 +978,20 @@ File: tikzlibrarytopaths.code.tex 2026-08-01 v3.1.12 (3.1.12)
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tik
 z/libraries/tikzlibrarypositioning.code.tex
 File: tikzlibrarypositioning.code.tex 2026-08-01 v3.1.12 (3.1.12)
-))
+)
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/listings/listings.sty
 \lst@mode=\count377
-\lst@gtempboxa=\box83
-\lst@token=\toks49
+\lst@gtempboxa=\box85
+\lst@token=\toks50
 \lst@length=\count378
-\lst@currlwidth=\dimen319
+\lst@currlwidth=\dimen321
 \lst@column=\count379
 \lst@pos=\count380
-\lst@lostspace=\dimen320
-\lst@width=\dimen321
+\lst@lostspace=\dimen322
+\lst@width=\dimen323
 \lst@newlines=\count381
 \lst@lineno=\count382
-\lst@maxwidth=\dimen322
+\lst@maxwidth=\dimen324
 
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/listings/lstpatch.sty
 File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
@@ -961,53 +1000,173 @@ File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
 \c@lstnumber=\count383
 \lst@skipnumbers=\count384
-\lst@framebox=\box84
+\lst@framebox=\box86
 )
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/listings/listings.cfg
 File: listings.cfg 2025/11/14 1.11b listings configuration
 ))
 Package: listings 2025/11/14 1.11b (Carsten Heinz)
-(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tools/array.sty
-Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
-\col@sep=\dimen323
-\ar@mcellbox=\box85
-\extrarowheight=\dimen324
-\NC@list=\toks50
-\extratabsurround=\skip67
-\backup@length=\skip68
-\ar@cellbox=\box86
+
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcolorbox.sty
+Package: tcolorbox 2026/05/28 version 6.10.0 text color boxes
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tools/verbatim.sty
+Package: verbatim 2026-08-17 v1.5z LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks51
+\verbatim@line=\toks52
+\verbatim@in@stream=\read3
 )
-(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/cancel/cancel.sty
-Package: cancel 2013/04/12 v2.2 Cancel math terms
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/environ/environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/trimspaces/trimspaces.s
+ty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+))
+\tcb@titlebox=\box87
+\tcb@upperbox=\box88
+\tcb@lowerbox=\box89
+\tcb@phantombox=\box90
+\c@tcbbreakpart=\count385
+\c@tcblayer=\count386
+\c@tcolorbox@number=\count387
+\l__tcobox_tmpa_box=\box91
+\l__tcobox_tmpa_dim=\dimen325
+\tcb@temp=\box92
+\tcb@temp=\box93
+\tcb@temp=\box94
+\tcb@temp=\box95
+
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcbraster.cod
+e.tex
+Library (tcolorbox): 'tcbraster.code.tex' version '6.10.0'
+\c@tcbrastercolumn=\count388
+\c@tcbrasterrow=\count389
+\c@tcbrasternum=\count390
+\c@tcbraster=\count391
 )
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcbskins.code
+.tex
+Library (tcolorbox): 'tcbskins.code.tex' version '6.10.0'
+
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tikzfill/tikzfill.image
+.sty
+Package: tikzfill.image 2026/04/23 v1.2.0 Image filling library for TikZ
+
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tikzfill/tikzlibraryfil
+l.image.code.tex
+File: tikzlibraryfill.image.code.tex 2026/04/23 v1.2.0 Image filling library
+\l__tikzfill_tmpa_dim=\dimen326
+\l__tikzfill_tmpb_dim=\dimen327
+\l__tikzfill_img_box=\box96
+))
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcbskinsjigsa
+w.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.10.0'
+))
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcbbreakable.
+code.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.10.0'
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/pdfcol/pdfcol.sty
+Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
+)
+Package pdfcol Info: New color stack `tcb@breakable' = 1 on input line 23.
+\tcb@testbox=\box97
+\tcb@totalupperbox=\box98
+\tcb@totallowerbox=\box99
+
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/generic/iftex/ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+))
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcbhooks.code
+.tex
+Library (tcolorbox): 'tcbhooks.code.tex' version '6.10.0'
+)
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcbtheorems.c
+ode.tex
+Library (tcolorbox): 'tcbtheorems.code.tex' version '6.10.0'
+)
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcbfitting.co
+de.tex
+Library (tcolorbox): 'tcbfitting.code.tex' version '6.10.0'
+\tcbfitdim=\dimen328
+\tcb@lowerfitdim=\dimen329
+\tcb@upperfitdim=\dimen330
+\tcb@cur@hbadness=\count392
+)
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcblistingsut
+f8.code.tex
+Library (tcolorbox): 'tcblistingsutf8.code.tex' version '6.10.0'
+
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcblistings.c
+ode.tex
+Library (tcolorbox): 'tcblistings.code.tex' version '6.10.0'
+
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcblistingsco
+re.code.tex
+Library (tcolorbox): 'tcblistingscore.code.tex' version '6.10.0'
+
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcbprocessing
+.code.tex
+Library (tcolorbox): 'tcbprocessing.code.tex' version '6.10.0'
+)
+\c@tcblisting=\count393
+))
+Package tcolorbox Info: Library `listingsutf8' is compatible with pdftex only. 
+Library `listings` is loaded instead. on input line 29.
+)
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcbexternal.c
+ode.tex
+Library (tcolorbox): 'tcbexternal.code.tex' version '6.10.0'
+)
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcbmagazine.c
+ode.tex
+Library (tcolorbox): 'tcbmagazine.code.tex' version '6.10.0'
+)
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcbvignette.c
+ode.tex
+Library (tcolorbox): 'tcbvignette.code.tex' version '6.10.0'
+
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tik
+z/libraries/tikzlibraryfadings.code.tex
+File: tikzlibraryfadings.code.tex 2026-08-01 v3.1.12 (3.1.12)
+
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/pgflibr
+aryfadings.code.tex
+File: pgflibraryfadings.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)))
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/tcolorbox/tcbposter.cod
+e.tex
+Library (tcolorbox): 'tcbposter.code.tex' version '6.10.0'
+)))
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/l3kernel/l3backend-luat
 ex.def
 File: l3backend-luatex.def 2026-09-09 L3 backend support: PDF output (LuaTeX)
-\l__color_backend_stack_int=\count385
-Inserting `l3color' in `luaotfload.parse_color'.)
-No file main-ensai-lecture-nlp.aux.
-
+\l__color_backend_stack_int=\count394
+Inserting `l3color' in `luaotfload.parse_color'.) (./main-ensai-lecture-nlp.aux
+)
 \openout1 = main-ensai-lecture-nlp.aux
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+
 *geometry* driver: auto-detecting
 *geometry* detected driver: luatex
 *geometry* verbose mode - [ preamble ] result:
@@ -1046,17 +1205,17 @@ LaTeX Font Info:    ... okay on input line 22.
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/context/base/mkii/supp-pdf.mk
 ii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count386
-\scratchdimen=\dimen325
-\scratchbox=\box87
-\nofMPsegments=\count387
-\nofMParguments=\count388
-\everyMPshowfont=\toks51
-\MPscratchCnt=\count389
-\MPscratchDim=\dimen326
-\MPnumerator=\count390
-\makeMPintoPDFobject=\count391
-\everyMPtoPDFconversion=\toks52
+\scratchcounter=\count395
+\scratchdimen=\dimen331
+\scratchbox=\box100
+\nofMPsegments=\count396
+\nofMParguments=\count397
+\everyMPshowfont=\toks53
+\MPscratchCnt=\count398
+\MPscratchDim=\dimen332
+\MPnumerator=\count399
+\makeMPintoPDFobject=\count400
+\everyMPtoPDFconversion=\toks54
 )
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/epstopdf-pkg/epstopdf-b
 ase.sty
@@ -1068,7 +1227,8 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 fg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-Package hyperref Info: Link coloring OFF on input line 22.
+Package hyperref Info: Link coloring OFF on input line 14.
+ (./main-ensai-lecture-nlp.out) (./main-ensai-lecture-nlp.out)
 \@outlinefile=\write5
 
 \openout5 = main-ensai-lecture-nlp.out
@@ -1104,76 +1264,76 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup6
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 22.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 22.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 22.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 22.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 22.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 22.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 22.
-LaTeX Font Info:    Redeclaring math accent \check on input line 22.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 22.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 22.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 22.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 22.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 22.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 22.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 22.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 22.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 22.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 22.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 22.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 22.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 22.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 22.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 22.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 22.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 14.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 14.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 14.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 14.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 14.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 14.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 14.
+LaTeX Font Info:    Redeclaring math accent \check on input line 14.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 14.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 14.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 14.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 14.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 14.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 14.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 14.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 14.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 14.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 14.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 14.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 14.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 14.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 14.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 14.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 14.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 22.
+(Font)              `operators' in the math version `normal' on input line 14.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 22.
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 14.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 22.
+(Font)              `operators' in the math version `bold' on input line 14.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 22.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 14.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 22.
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 14.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 22.
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 14.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 22.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 14.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
 (Font)                  OT1/cmss/m/n --> TU/InclusiveSans(0)/m/n on input line 
-22.
+14.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 22.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 14.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 22.
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 14.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 22.
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 14.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
 (Font)                  OT1/cmss/bx/n --> TU/InclusiveSans(0)/b/n on input line
- 22.
+ 14.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 22.
-\c@lstlisting=\count392
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 14.
+\c@lstlisting=\count401
  (./main-ensai-lecture-nlp.nav)
-<figs/ensai.png, id=14, 163.5711pt x 91.542pt>
+<figs/ensai.png, id=118, 163.5711pt x 91.542pt>
 File: figs/ensai.png Graphic file (type png)
 <use figs/ensai.png>
-Package luatex.def Info: figs/ensai.png  used on input line 27.
+Package luatex.def Info: figs/ensai.png  used on input line 20.
 (luatex.def)             Requested size: 138.2795pt x 77.39063pt.
  [1
 
 {C:/Users/cyrie/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}<./figs/ensai.p
 ng>]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 35.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 29.
 
 
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 35.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 29.
 
 
 (C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/umsb.fd
@@ -1183,33 +1343,253 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 
 ] [3
 
-] [4
+] (./main-ensai-lecture-nlp.toc) (./main-ensai-lecture-nlp.toc) [4
 
-] [5
+]
+[5
 
-] (./part-1.5-definitions.tex [6
+] (./part-1-webmining.tex [6
+
+] [7
+
+]
+
+LaTeX Font Warning: Font shape `TU/NeueMachina(0)/m/it' undefined
+(Font)              using `TU/NeueMachina(0)/m/n' instead on input line 22.
+
+
+LaTeX Font Warning: Font shape `TU/NeueMachina(0)/b/it' undefined
+(Font)              using `TU/NeueMachina(0)/b/n' instead on input line 22.
+
+[8
+
+] [9
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+ (./main-ensai-lecture-nlp.vrb
+\g__tcobox_out_iow=\write6
+
+\openout6 = main-ensai-lecture-nlp.listing
+
+(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(./main-ensai-lecture-nlp.listing
+LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <8> not available
+(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 1.
+)
+Overfull \hbox (1.75258pt too wide) in paragraph at lines 12--12
+[]\TU/lmtt/m/n/6 <!DOCTYPE html><html class="client-nojs vector-feature-language
+-in-header-enabled vector-feature-
+ []
+
+
+Overfull \hbox (8.12459pt too wide) in paragraph at lines 12--12
+\TU/lmtt/m/n/6 language-in-main-menu-disabled vector-feature-language-in-main-pa
+ge-header-disabled vector-feature-
+ []
+
+
+Overfull \hbox (4.93858pt too wide) in paragraph at lines 12--12
+\TU/lmtt/m/n/6 page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1
+ vector-feature-main-menu-pinned-
+ []
+
+
+Overfull \hbox (20.8686pt too wide) in paragraph at lines 12--12
+\TU/lmtt/m/n/6 disabled vector-feature-limited-width-clientpref-1 vector-feature
+-limited-width-content-enabled vector-
+ []
+
+) [10
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+ (./main-ensai-lecture-nlp.vrb
+\openout6 = main-ensai-lecture-nlp.listing
+ (./main-ensai-lecture-nlp.listing)
+Overfull \hbox (8.12459pt too wide) in paragraph at lines 11--11
+[]\TU/lmtt/m/n/6 <html class="client-nojs vector-feature-language-in-header-enab
+led vector-feature-language-in-main-
+ []
+
+
+Overfull \hbox (11.3106pt too wide) in paragraph at lines 11--11
+\TU/lmtt/m/n/6 menu-disabled vector-feature-language-in-main-page-header-disable
+d vector-feature-page-tools-pinned-
+ []
+
+
+Overfull \hbox (24.05461pt too wide) in paragraph at lines 11--11
+\TU/lmtt/m/n/6 disabled vector-feature-toc-pinned-clientpref-1 vector-feature-ma
+in-menu-pinned-disabled vector-feature-
+ []
+
+
+Overfull \hbox (8.12459pt too wide) in paragraph at lines 11--11
+\TU/lmtt/m/n/6 limited-width-clientpref-1 vector-feature-limited-width-content-e
+nabled vector-feature-custom-font-
+ []
+
+
+Overfull \hbox (1.75258pt too wide) in paragraph at lines 11--11
+\TU/lmtt/m/n/6 size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 
+skin-theme-clientpref-day vector-
+ []
+
+
+Overfull \hbox (24.05461pt too wide) in paragraph at lines 11--11
+\TU/lmtt/m/n/6 sticky-header-enabled vector-toc-available skin-thumbsize-clientp
+ref-standard skin-underline-clientpref-
+ []
+
+
+Overfull \hbox (1.75258pt too wide) in paragraph at lines 18--18
+[]   \TU/lmtt/m/n/6 (function(){var className="client-js vector-feature-language
+-in-header-enabled vector-feature-
+ []
+
+
+Overfull \hbox (8.12459pt too wide) in paragraph at lines 18--18
+\TU/lmtt/m/n/6 language-in-main-menu-disabled vector-feature-language-in-main-pa
+ge-header-disabled vector-feature-
+ []
+
+
+Overfull \hbox (4.93858pt too wide) in paragraph at lines 18--18
+\TU/lmtt/m/n/6 page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1
+ vector-feature-main-menu-pinned-
+ []
+
+
+Overfull \hbox (20.8686pt too wide) in paragraph at lines 18--18
+\TU/lmtt/m/n/6 disabled vector-feature-limited-width-clientpref-1 vector-feature
+-limited-width-content-enabled vector-
+ []
+
+
+Overfull \hbox (30.42662pt too wide) in paragraph at lines 18--18
+\TU/lmtt/m/n/6 feature-custom-font-size-clientpref-1 vector-feature-appearance-p
+inned-clientpref-1 skin-theme-clientpref-
+ []
+
+
+Overfull \hbox (24.05461pt too wide) in paragraph at lines 18--18
+\TU/lmtt/m/n/6 day vector-sticky-header-enabled vector-toc-available skin-thumbs
+ize-clientpref-standard skin-underline-
+ []
+
+) [11
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+ (./main-ensai-lecture-nlp.vrb
+\openout6 = main-ensai-lecture-nlp.listing
+ (./main-ensai-lecture-nlp.listing)
+Overfull \hbox (1515.10478pt too wide) in paragraph at lines 11--11
+[]\TU/lmtt/m/n/6 Cheese is a type of dairy product produced in a range of flavor
+s, textures, and forms by curdling of milk, usually from cows, goats or sheep, 
+and sometimes of water buffalo. During production, milk is usually acidified and
+ either the enzymes of rennet or bacterial enzymes with similar activity are add
+ed to cause the protein casein to coagulate. The solid curds, consisting of prot
+eins and milkfat, are then separated from the liquid whey and pressed into finis
+hed cheese.[1] Some cheeses have aromatic molds on the outer layer or rind, whil
+e others have them throughout.[] 
+ []
+
+
+Overfull \hbox (1550.15083pt too wide) in paragraph at lines 12--12
+[]\TU/lmtt/m/n/6 Over a thousand types of cheese exist, produced in various coun
+tries. Their styles, textures and flavors depend on the origin of the milk (incl
+uding the animal's diet), whether they have been pasteurised, the butterfat cont
+ent, the bacteria and mold, the processing, and how long they have been aged. He
+rbs, spices, or wood smoke may be used as flavoring agents. Other added ingredie
+nts may include black pepper, garlic, chives or cranberries. A cheesemonger, or specialist seller of cheeses, may have expertise with selecting, purchasing, receiving, storing and ripening cheeses.[2][] 
+ []
+
+
+Overfull \hbox (903.39189pt too wide) in paragraph at lines 13--13
+[]\TU/lmtt/m/n/6 Most cheeses are acidified by bacteria, which turn milk sugars into lactic acid; the addition of rennet completes the curdling. Vegetarian varieties of rennet are available; most are produced through fermentation by the fungus Mucor miehei, but others have been extracted from Cynara thistles. For a few cheeses, the milk is curdled by adding acids such as vinegar or lemon juice.[] 
+ []
+
+) [12
+
+] [13
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+ (./main-ensai-lecture-nlp.vrb
+\openout6 = main-ensai-lecture-nlp.listing
+ (./main-ensai-lecture-nlp.listing)
+Overfull \hbox (310.79503pt too wide) in paragraph at lines 8--8
+[]\TU/lmtt/m/n/6 {"id":11749910,"key":"Cheese","title":"Cheese","latest":{"id":1
+389148414,"timestamp":"2026-12-02T02:00:03Z"},"content_model":"wikitext","licens
+e":{"url":"https://creativecommons.org/licenses/by-
+ []
+
+
+Overfull \hbox (243.88893pt too wide) in paragraph at lines 8--8
+\TU/lmtt/m/n/6 sa/4.0/deed.en","title":"Creative Commons Attribution-Share Alike
+ 4.0"},"source":"{{Short description|Curdled milk food product}}\\n{{Other uses}
+}\\n{{pp|small=yes}}\\n{{pp-
+ []
+
+
+Overfull \hbox (4341.0909pt too wide) in paragraph at lines 8--8
+\TU/lmtt/m/n/6 move}}\\n{{Use American English|date=August 2026}}\\n{{Use mdy da
+tes|date=August 2026}}\\n{{Infobox food\\n| name               = Cheese\\n| imag
+e              = File:International cheese platters.jpg\\n| image_size         
+= 300px\\n| caption            = A platter with cheese and [[Garnish (cooking)|g
+arnish]]\\n| alt                = photograph\\n| country            = [[The Midd
+le East]] and [[Fertile Crescent]]\\n| creator            = \\n| type          
+     = [[Dairy]]\\n| served             = \\n| main_ingredient    = [[Milk]]\\n|
+ variations         = [[Blue cheese]], Cheese with holes, and more\\n| calories           = 60 to 135\\n| other              = \\n}}\\n[[File:Clara Peeters - Still Life with Cheeses, Almonds and Pretzels.jpg|thumb|alt=|link=| upright=1.2 |Cheeses in art: \'\'[[Still Life with Cheeses, Almonds and Pretzels]]\'\', [[Clara Peeters]], {{circa |1615}}]]\\n\'\'\'Cheese\'\'\' is a type of [[dairy product]] produced in a range of flavors, [[Mouthfeel|textures]], and forms by [[curdling]] of [[milk]], usually from [[cow]]s, [[goat]]s or [[sheep milk|sheep]], and sometimes of [[water buffalo]]. During production, milk is usually [[acid]]ified and either the enzymes of [[rennet]] or bacterial enzymes with similar activity are added to cause the protein [[casein]] to coagulate. The solid [[curd]]s, consisting of proteins and [[milkfat]], are then separated from the liquid [[whey]] and pressed into finished cheese}}[] 
+ []
+
+) [14
+
+] [15
+
+] [16
+
+] [17
+
+] [18
+
+] [19
+
+]
+
+LaTeX Warning: Hyper reference `study' on page 20 undefined on input line 211.
+
+[20
+
+] [21
+
+]) (./part-1.5-definitions.tex [22
 
 ]
 Overfull \vbox (31.65944pt too high) detected at line 13
  []
 
-[7
+[23
 
-] [8
+] [24
 
-] [9
+] [25
 
 ]
-<figs/warning.png, id=96, 80.3pt x 80.3pt>
+<figs/warning.png, id=398, 80.3pt x 80.3pt>
 File: figs/warning.png Graphic file (type png)
 <use figs/warning.png>
 Package luatex.def Info: figs/warning.png  used on input line 47.
 (luatex.def)             Requested size: 30.73085pt x 30.73119pt.
- [10
+ [26
 
 <./figs/warning.png>]
 <figs/Timeline-showing-the-development-of-representation-learning-in-NLP-Liu-Li
-n-Sun-2020.png, id=106, 284.39583pt x 93.68333pt>
+n-Sun-2020.png, id=408, 284.39583pt x 93.68333pt>
 File: figs/Timeline-showing-the-development-of-representation-learning-in-NLP-L
 iu-Lin-Sun-2020.png Graphic file (type png)
 <use figs/Timeline-showing-the-development-of-representation-learning-in-NLP-Li
@@ -1217,115 +1597,398 @@ u-Lin-Sun-2020.png>
 Package luatex.def Info: figs/Timeline-showing-the-development-of-representatio
 n-learning-in-NLP-Liu-Lin-Sun-2020.png  used on input line 53.
 (luatex.def)             Requested size: 307.28987pt x 101.23079pt.
- [11
+ [27
 
 <./figs/Timeline-showing-the-development-of-representation-learning-in-NLP-Liu-L
 in-Sun-2020.png>]
-<figs/timelinenlpsince2018.png, id=117, 722.7pt x 282.05376pt>
+<figs/timelinenlpsince2018.png, id=418, 722.7pt x 282.05376pt>
 File: figs/timelinenlpsince2018.png Graphic file (type png)
 <use figs/timelinenlpsince2018.png>
 Package luatex.def Info: figs/timelinenlpsince2018.png  used on input line 59.
 (luatex.def)             Requested size: 307.28987pt x 119.92935pt.
- [12
+ [28
 
-<./figs/timelinenlpsince2018.png>]) (./part-2-language-data.tex [13
-
-]
-
-LaTeX Font Warning: Font shape `TU/NeueMachina(0)/m/it' undefined
-(Font)              using `TU/NeueMachina(0)/m/n' instead on input line 7.
-
-[14
-
-]
-\openout4 = main-ensai-lecture-nlp.vrb
- (./main-ensai-lecture-nlp.vrb)
-Overfull \vbox (24.04086pt too high) detected at line 19
- []
-
-[15
-
-]
-\openout4 = main-ensai-lecture-nlp.vrb
- (./main-ensai-lecture-nlp.vrb)
-Overfull \vbox (9.34087pt too high) detected at line 34
- []
-
-[16
-
-] [17
-
-] [18
-
-]
-\openout4 = main-ensai-lecture-nlp.vrb
- (./main-ensai-lecture-nlp.vrb) [19
-
-]
-\openout4 = main-ensai-lecture-nlp.vrb
-
-(./main-ensai-lecture-nlp.vrb) [20
-
-]
-\openout4 = main-ensai-lecture-nlp.vrb
- (./main-ensai-lecture-nlp.vrb) [21
-
-]
-\openout4 = main-ensai-lecture-nlp.vrb
-
-(./main-ensai-lecture-nlp.vrb
-(C:/Users/cyrie/AppData/Local/Programs/MiKTeX/tex/latex/listings/lstlang1.sty
-File: lstlang1.sty 2025/11/14 1.11b listings language file
-)) [22
-
-]
-\openout4 = main-ensai-lecture-nlp.vrb
- (./main-ensai-lecture-nlp.vrb) [23
-
-]
-\openout4 = main-ensai-lecture-nlp.vrb
- (./main-ensai-lecture-nlp.vrb
-Overfull \hbox (146.0438pt too wide) in paragraph at lines 8--9
-[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][] 
- []
-
-) [24
-
-]
-\openout4 = main-ensai-lecture-nlp.vrb
- (./main-ensai-lecture-nlp.vrb) [25
-
-]
-File: figs/ensai.png Graphic file (type png)
-<use figs/ensai.png>
-Package luatex.def Info: figs/ensai.png  used on input line 193.
-(luatex.def)             Requested size: 12.91373pt x 7.22743pt.
- [26
-
-]
-File: figs/ensai.png Graphic file (type png)
-<use figs/ensai.png>
-Package luatex.def Info: figs/ensai.png  used on input line 193.
-(luatex.def)             Requested size: 12.91373pt x 7.22743pt.
- [27
-
-] [28
-
-] [29
+<./figs/timelinenlpsince2018.png>]) (./part-3-linguistics.tex [29
 
 ] [30
 
-]
-<figs/chomsky.jpg, id=291, 220.825pt x 294.09875pt>
-File: figs/chomsky.jpg Graphic file (type jpg)
-<use figs/chomsky.jpg>
-Package luatex.def Info: figs/chomsky.jpg  used on input line 236.
-(luatex.def)             Requested size: 61.45703pt x 81.84895pt.
- [31
+] [31
 
-<./figs/chomsky.jpg>] [32
+] [32
 
 ] [33
+
+]
+[34
+
+] [35
+
+] [36
+
+]
+Overfull \vbox (4.47038pt too high) detected at line 95
+ []
+
+[37
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+ (./main-ensai-lecture-nlp.vrb) [38
+
+] [39
+
+] [40
+
+] [41
+
+] [42
+
+] [43
+
+] [44
+
+]
+Package epstopdf Info: Source file: <figs/semnet.eps>
+(epstopdf)                    date: 2026-11-26 16:57:14
+(epstopdf)                    size: 6208466 bytes
+(epstopdf)             Output file: <figs/semnet-eps-converted-to.pdf>
+(epstopdf)                    date: 2026-12-07 12:21:52
+(epstopdf)                    size: 117268 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=figs/semnet-eps-conv
+erted-to.pdf figs/semnet.eps>
+(epstopdf)             \includegraphics on input line 224.
+Package epstopdf Info: Output file is already uptodate.
+<figs/semnet-eps-converted-to.pdf, id=562, 312.16624pt x 510.90875pt>
+File: figs/semnet-eps-converted-to.pdf Graphic file (type pdf)
+<use figs/semnet-eps-converted-to.pdf>
+Package luatex.def Info: figs/semnet-eps-converted-to.pdf  used on input line 2
+24.
+(luatex.def)             Requested size: 61.45703pt x 100.58179pt.
+
+Overfull \hbox (25.12619pt too wide) in alignment at lines 224--224
+ [][][] []
+ []
+
+[45
+
+<./figs/semnet-eps-converted-to.pdf>] [46
+
+] [47
+
+] [48
+
+] [49
+
+]
+Package epstopdf Info: Source file: <figs/constituency-parse.eps>
+(epstopdf)                    date: 2026-11-26 16:57:14
+(epstopdf)                    size: 5662370 bytes
+(epstopdf)             Output file: <figs/constituency-parse-eps-converted-to.p
+df>
+(epstopdf)                    date: 2026-12-07 12:22:04
+(epstopdf)                    size: 70965 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=figs/constituency-pa
+rse-eps-converted-to.pdf figs/constituency-parse.eps>
+(epstopdf)             \includegraphics on input line 270.
+Package epstopdf Info: Output file is already uptodate.
+<figs/constituency-parse-eps-converted-to.pdf, id=615, 478.78876pt x 303.1325pt
+>
+File: figs/constituency-parse-eps-converted-to.pdf Graphic file (type pdf)
+<use figs/constituency-parse-eps-converted-to.pdf>
+Package luatex.def Info: figs/constituency-parse-eps-converted-to.pdf  used on 
+input line 270.
+(luatex.def)             Requested size: 153.64493pt x 97.27728pt.
+Package epstopdf Info: Source file: <figs/dependency-parse.eps>
+(epstopdf)                    date: 2026-11-26 16:57:12
+(epstopdf)                    size: 1943925 bytes
+(epstopdf)             Output file: <figs/dependency-parse-eps-converted-to.pdf
+>
+(epstopdf)                    date: 2026-12-07 12:22:08
+(epstopdf)                    size: 34796 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=figs/dependency-pars
+e-eps-converted-to.pdf figs/dependency-parse.eps>
+(epstopdf)             \includegraphics on input line 270.
+Package epstopdf Info: Output file is already uptodate.
+<figs/dependency-parse-eps-converted-to.pdf, id=616, 470.75874pt x 106.3975pt>
+File: figs/dependency-parse-eps-converted-to.pdf Graphic file (type pdf)
+<use figs/dependency-parse-eps-converted-to.pdf>
+Package luatex.def Info: figs/dependency-parse-eps-converted-to.pdf  used on in
+put line 270.
+(luatex.def)             Requested size: 153.64493pt x 34.72488pt.
+
+Overfull \vbox (12.89648pt too high) detected at line 270
+ []
+
+[50
+
+<./figs/constituency-parse-eps-converted-to.pdf><./figs/dependency-parse-eps-con
+verted-to.pdf>]
+\openout4 = main-ensai-lecture-nlp.vrb
+ (./main-ensai-lecture-nlp.vrb
+Package epstopdf Info: Source file: <figs/dependency-parse-fr.eps>
+(epstopdf)                    date: 2026-11-26 16:57:04
+(epstopdf)                    size: 1413810 bytes
+(epstopdf)             Output file: <figs/dependency-parse-fr-eps-converted-to.
+pdf>
+(epstopdf)                    date: 2026-12-07 12:22:11
+(epstopdf)                    size: 22269 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=figs/dependency-pars
+e-fr-eps-converted-to.pdf figs/dependency-parse-fr.eps>
+(epstopdf)             \includegraphics on input line 5.
+Package epstopdf Info: Output file is already uptodate.
+<figs/dependency-parse-fr-eps-converted-to.pdf, id=635, 1521.685pt x 459.7175pt
+>
+File: figs/dependency-parse-fr-eps-converted-to.pdf Graphic file (type pdf)
+<use figs/dependency-parse-fr-eps-converted-to.pdf>
+Package luatex.def Info: figs/dependency-parse-fr-eps-converted-to.pdf  used on
+ input line 5.
+(luatex.def)             Requested size: 184.3758pt x 55.69682pt.
+) [51
+
+<./figs/dependency-parse-fr-eps-converted-to.pdf>] [52
+
+] [53
+
+]
+Package epstopdf Info: Source file: <figs/spacy-tagging-example.eps>
+(epstopdf)                    date: 2026-11-26 16:57:07
+(epstopdf)                    size: 8466278 bytes
+(epstopdf)             Output file: <figs/spacy-tagging-example-eps-converted-t
+o.pdf>
+(epstopdf)                    date: 2026-12-07 12:22:27
+(epstopdf)                    size: 102448 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=figs/spacy-tagging-e
+xample-eps-converted-to.pdf figs/spacy-tagging-example.eps>
+(epstopdf)             \includegraphics on input line 317.
+Package epstopdf Info: Output file is already uptodate.
+<figs/spacy-tagging-example-eps-converted-to.pdf, id=668, 1515.6625pt x 925.457
+5pt>
+File: figs/spacy-tagging-example-eps-converted-to.pdf Graphic file (type pdf)
+<use figs/spacy-tagging-example-eps-converted-to.pdf>
+Package luatex.def Info: figs/spacy-tagging-example-eps-converted-to.pdf  used 
+on input line 317.
+(luatex.def)             Requested size: 307.28987pt x 187.63005pt.
+ [54
+
+<./figs/spacy-tagging-example-eps-converted-to.pdf>]
+Overfull \hbox (21.8502pt too wide) in paragraph at lines 354--354
+[]|  []  
+ []
+
+[55
+
+] [56
+
+]
+Overfull \hbox (16.05028pt too wide) in paragraph at lines 400--400
+[][]  
+ []
+
+[57
+
+] [58
+
+] [59
+
+] [60
+
+] [61
+
+] [62
+
+] [63
+
+] [64
+
+]
+<figs/brill.jpg, id=772, 457.71pt x 195.73125pt>
+File: figs/brill.jpg Graphic file (type jpg)
+<use figs/brill.jpg>
+Package luatex.def Info: figs/brill.jpg  used on input line 500.
+(luatex.def)             Requested size: 215.10196pt x 91.98473pt.
+ [65
+
+<./figs/brill.jpg>]
+<figs/hmm-pos.png, id=781, 456.70625pt x 224.84pt>
+File: figs/hmm-pos.png Graphic file (type png)
+<use figs/hmm-pos.png>
+Package luatex.def Info: figs/hmm-pos.png  used on input line 512.
+(luatex.def)             Requested size: 199.73653pt x 98.32951pt.
+ [66
+
+<./figs/hmm-pos.png>]
+<figs/memm.png, id=791, 368.577pt x 165.0165pt>
+File: figs/memm.png Graphic file (type png)
+<use figs/memm.png>
+Package luatex.def Info: figs/memm.png  used on input line 524.
+(luatex.def)             Requested size: 169.01036pt x 75.66928pt.
+ [67
+
+<./figs/memm.png>]
+<figs/crf-chains.png, id=804, 174.6525pt x 94.01791pt>
+File: figs/crf-chains.png Graphic file (type png)
+<use figs/crf-chains.png>
+Package luatex.def Info: figs/crf-chains.png  used on input line 536.
+(luatex.def)             Requested size: 199.73653pt x 107.52725pt.
+ [68
+
+<./figs/crf-chains.png>]
+Package epstopdf Info: Source file: <figs/rnn-pos-tag.eps>
+(epstopdf)                    date: 2026-11-26 16:57:07
+(epstopdf)                    size: 10016744 bytes
+(epstopdf)             Output file: <figs/rnn-pos-tag-eps-converted-to.pdf>
+(epstopdf)                    date: 2026-12-07 12:23:44
+(epstopdf)                    size: 142023 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=figs/rnn-pos-tag-eps
+-converted-to.pdf figs/rnn-pos-tag.eps>
+(epstopdf)             \includegraphics on input line 555.
+Package epstopdf Info: Output file is already uptodate.
+<figs/rnn-pos-tag-eps-converted-to.pdf, id=814, 1722.435pt x 963.6pt>
+File: figs/rnn-pos-tag-eps-converted-to.pdf Graphic file (type pdf)
+<use figs/rnn-pos-tag-eps-converted-to.pdf>
+Package luatex.def Info: figs/rnn-pos-tag-eps-converted-to.pdf  used on input l
+ine 555.
+(luatex.def)             Requested size: 215.10196pt x 120.33208pt.
+ [69
+
+<./figs/rnn-pos-tag-eps-converted-to.pdf>]
+Overfull \hbox (113.24419pt too wide) in paragraph at lines 578--578
+[][]  
+ []
+
+Package epstopdf Info: Source file: <figs/rnn-h-to-dist.eps>
+(epstopdf)                    date: 2026-11-26 16:57:05
+(epstopdf)                    size: 2303617 bytes
+(epstopdf)             Output file: <figs/rnn-h-to-dist-eps-converted-to.pdf>
+(epstopdf)                    date: 2026-12-07 12:23:49
+(epstopdf)                    size: 43178 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=figs/rnn-h-to-dist-e
+ps-converted-to.pdf figs/rnn-h-to-dist.eps>
+(epstopdf)             \includegraphics on input line 578.
+Package epstopdf Info: Output file is already uptodate.
+<figs/rnn-h-to-dist-eps-converted-to.pdf, id=827, 847.165pt x 449.68pt>
+File: figs/rnn-h-to-dist-eps-converted-to.pdf Graphic file (type pdf)
+<use figs/rnn-h-to-dist-eps-converted-to.pdf>
+Package luatex.def Info: figs/rnn-h-to-dist-eps-converted-to.pdf  used on input
+ line 578.
+(luatex.def)             Requested size: 122.91406pt x 65.23965pt.
+[70
+
+<./figs/rnn-h-to-dist-eps-converted-to.pdf>]
+Package epstopdf Info: Source file: <figs/birnn-tagging.eps>
+(epstopdf)                    date: 2026-11-26 16:57:10
+(epstopdf)                    size: 12711986 bytes
+(epstopdf)             Output file: <figs/birnn-tagging-eps-converted-to.pdf>
+(epstopdf)                    date: 2026-12-07 12:24:10
+(epstopdf)                    size: 231359 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=figs/birnn-tagging-e
+ps-converted-to.pdf figs/birnn-tagging.eps>
+(epstopdf)             \includegraphics on input line 590.
+Package epstopdf Info: Output file is already uptodate.
+<figs/birnn-tagging-eps-converted-to.pdf, id=843, 1766.6pt x 1192.455pt>
+File: figs/birnn-tagging-eps-converted-to.pdf Graphic file (type pdf)
+<use figs/birnn-tagging-eps-converted-to.pdf>
+Package luatex.def Info: figs/birnn-tagging-eps-converted-to.pdf  used on input
+ line 590.
+(luatex.def)             Requested size: 230.46739pt x 155.55226pt.
+ [71
+
+<./figs/birnn-tagging-eps-converted-to.pdf>]
+<figs/bilstm-crf.png, id=857, 853.1875pt x 462.72874pt>
+File: figs/bilstm-crf.png Graphic file (type png)
+<use figs/bilstm-crf.png>
+Package luatex.def Info: figs/bilstm-crf.png  used on input line 626.
+(luatex.def)             Requested size: 215.10196pt x 116.65627pt.
+ [72
+
+<./figs/bilstm-crf.png>] [73
+
+]) (./part-2-language-data.tex
+[74
+
+] [75
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+ (./main-ensai-lecture-nlp.vrb)
+Overfull \vbox (46.04086pt too high) detected at line 19
+ []
+
+[76
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+ (./main-ensai-lecture-nlp.vrb) [77
+
+] [78
+
+] [79
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+
+(./main-ensai-lecture-nlp.vrb) [80
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+ (./main-ensai-lecture-nlp.vrb) [81
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+
+(./main-ensai-lecture-nlp.vrb) [82
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+ (./main-ensai-lecture-nlp.vrb) [83
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+
+(./main-ensai-lecture-nlp.vrb) [84
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+ (./main-ensai-lecture-nlp.vrb) [85
+
+]
+\openout4 = main-ensai-lecture-nlp.vrb
+
+(./main-ensai-lecture-nlp.vrb) [86
+
+] [87
+
+]
+File: figs/ensai.png Graphic file (type png)
+<use figs/ensai.png>
+Package luatex.def Info: figs/ensai.png  used on input line 203.
+(luatex.def)             Requested size: 12.91373pt x 7.22743pt.
+ [88
+
+]
+File: figs/ensai.png Graphic file (type png)
+<use figs/ensai.png>
+Package luatex.def Info: figs/ensai.png  used on input line 203.
+(luatex.def)             Requested size: 12.91373pt x 7.22743pt.
+ [89
+
+] [90
+
+] [91
+
+] [92
+
+]
+<figs/chomsky.jpg, id=1045, 220.825pt x 294.09875pt>
+File: figs/chomsky.jpg Graphic file (type jpg)
+<use figs/chomsky.jpg>
+Package luatex.def Info: figs/chomsky.jpg  used on input line 245.
+(luatex.def)             Requested size: 61.45703pt x 81.84895pt.
+ [93
+
+<./figs/chomsky.jpg>] [94
+
+] [95
 
 ]
 Package epstopdf Info: Source file: <figs/wordnet-struct.eps>
@@ -1336,13 +1999,13 @@ Package epstopdf Info: Source file: <figs/wordnet-struct.eps>
 (epstopdf)                    size: 192707 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/wordnet-struct-
 eps-converted-to.pdf figs/wordnet-struct.eps>
-(epstopdf)             \includegraphics on input line 293.
+(epstopdf)             \includegraphics on input line 302.
 Package epstopdf Info: Output file is already uptodate.
-<figs/wordnet-struct-eps-converted-to.pdf, id=321, 994.71625pt x 491.8375pt>
+<figs/wordnet-struct-eps-converted-to.pdf, id=1073, 994.71625pt x 491.8375pt>
 File: figs/wordnet-struct-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/wordnet-struct-eps-converted-to.pdf>
 Package luatex.def Info: figs/wordnet-struct-eps-converted-to.pdf  used on inpu
-t line 293.
+t line 302.
 (luatex.def)             Requested size: 184.3758pt x 91.16112pt.
 Package epstopdf Info: Source file: <figs/wordnet1.eps>
 (epstopdf)                    date: 2026-11-26 16:57:22
@@ -1352,22 +2015,24 @@ Package epstopdf Info: Source file: <figs/wordnet1.eps>
 (epstopdf)                    size: 321373 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/wordnet1-eps-co
 nverted-to.pdf figs/wordnet1.eps>
-(epstopdf)             \includegraphics on input line 293.
+(epstopdf)             \includegraphics on input line 302.
 Package epstopdf Info: Output file is already uptodate.
-<figs/wordnet1-eps-converted-to.pdf, id=322, 529.98pt x 576.1525pt>
+<figs/wordnet1-eps-converted-to.pdf, id=1074, 529.98pt x 576.1525pt>
 File: figs/wordnet1-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/wordnet1-eps-converted-to.pdf>
 Package luatex.def Info: figs/wordnet1-eps-converted-to.pdf  used on input line
- 293.
+ 302.
 (luatex.def)             Requested size: 153.64493pt x 167.02719pt.
- [34
+ [96
 
 <./figs/wordnet-struct-eps-converted-to.pdf><./figs/wordnet1-eps-converted-to.pd
-f>] [35
+f>] [97
+
+] [98
 
 ]
 \openout4 = main-ensai-lecture-nlp.vrb
- (./main-ensai-lecture-nlp.vrb) [36
+ (./main-ensai-lecture-nlp.vrb) [99
 
 ]
 Package epstopdf Info: Source file: <figs/idea.eps>
@@ -1378,16 +2043,16 @@ Package epstopdf Info: Source file: <figs/idea.eps>
 (epstopdf)                    size: 13180 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/idea-eps-conver
 ted-to.pdf figs/idea.eps>
-(epstopdf)             \includegraphics on input line 351.
+(epstopdf)             \includegraphics on input line 359.
 Package epstopdf Info: Output file is already uptodate.
-<figs/idea-eps-converted-to.pdf, id=357, 192.72pt x 203.76125pt>
+<figs/idea-eps-converted-to.pdf, id=1118, 192.72pt x 203.76125pt>
 File: figs/idea-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/idea-eps-converted-to.pdf>
-Package luatex.def Info: figs/idea-eps-converted-to.pdf  used on input line 351
+Package luatex.def Info: figs/idea-eps-converted-to.pdf  used on input line 359
 .
 (luatex.def)             Requested size: 32.29144pt x 34.14322pt.
 
-Overfull \hbox (10.77892pt too wide) in paragraph at lines 351--351
+Overfull \hbox (10.77892pt too wide) in paragraph at lines 359--359
 [][]  
  []
 
@@ -1399,36 +2064,37 @@ Package epstopdf Info: Source file: <figs/bow-principle.eps>
 (epstopdf)                    size: 71976 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/bow-principle-e
 ps-converted-to.pdf figs/bow-principle.eps>
-(epstopdf)             \includegraphics on input line 351.
+(epstopdf)             \includegraphics on input line 359.
 Package epstopdf Info: Output file is already uptodate.
-<figs/bow-principle-eps-converted-to.pdf, id=358, 901.3675pt x 396.48125pt>
+<figs/bow-principle-eps-converted-to.pdf, id=1119, 901.3675pt x 396.48125pt>
 File: figs/bow-principle-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/bow-principle-eps-converted-to.pdf>
 Package luatex.def Info: figs/bow-principle-eps-converted-to.pdf  used on input
- line 351.
+ line 359.
 (luatex.def)             Requested size: 307.28987pt x 135.16483pt.
-[37
+[100
 
 <./figs/idea-eps-converted-to.pdf><./figs/bow-principle-eps-converted-to.pdf>] 
-[38
+[101
 
-] [39
-
-]
-\openout4 = main-ensai-lecture-nlp.vrb
- (./main-ensai-lecture-nlp.vrb) [40
+] [102
 
 ]
 \openout4 = main-ensai-lecture-nlp.vrb
- (./main-ensai-lecture-nlp.vrb) [41
+ (./main-ensai-lecture-nlp.vrb) [103
 
 ]
-<figs/cosine_similarity.png, id=416, 722.7pt x 574.145pt>
+\openout4 = main-ensai-lecture-nlp.vrb
+
+(./main-ensai-lecture-nlp.vrb) [104
+
+]
+<figs/cosine_similarity.png, id=1171, 722.7pt x 574.145pt>
 File: figs/cosine_similarity.png Graphic file (type png)
 <use figs/cosine_similarity.png>
-Package luatex.def Info: figs/cosine_similarity.png  used on input line 444.
+Package luatex.def Info: figs/cosine_similarity.png  used on input line 452.
 (luatex.def)             Requested size: 153.64493pt x 122.06332pt.
- [42
+ [105
 
 <./figs/cosine_similarity.png>]
 Package epstopdf Info: Source file: <figs/vsm-ir.eps>
@@ -1439,20 +2105,21 @@ Package epstopdf Info: Source file: <figs/vsm-ir.eps>
 (epstopdf)                    size: 144439 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/vsm-ir-eps-conv
 erted-to.pdf figs/vsm-ir.eps>
-(epstopdf)             \includegraphics on input line 464.
+(epstopdf)             \includegraphics on input line 472.
 Package epstopdf Info: Output file is already uptodate.
-<figs/vsm-ir-eps-converted-to.pdf, id=426, 638.385pt x 331.2375pt>
+<figs/vsm-ir-eps-converted-to.pdf, id=1181, 638.385pt x 331.2375pt>
 File: figs/vsm-ir-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/vsm-ir-eps-converted-to.pdf>
 Package luatex.def Info: figs/vsm-ir-eps-converted-to.pdf  used on input line 4
-64.
+72.
 (luatex.def)             Requested size: 245.83282pt x 127.55463pt.
- [43
 
-<./figs/vsm-ir-eps-converted-to.pdf>] [44
+[106
+
+<./figs/vsm-ir-eps-converted-to.pdf>] [107
 
 ]
-Overfull \hbox (1.70844pt too wide) detected at line 516
+Overfull \hbox (1.70844pt too wide) detected at line 524
 \OML/cmm/m/it/10.95 p\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 c\OMS/cmsy/m/n/10.
 95 j\OML/cmm/m/it/10.95 d\OT1/cmr/m/n/10.95 ) = []
  []
@@ -1465,13 +2132,13 @@ Package epstopdf Info: Source file: <figs/nn-classif.eps>
 (epstopdf)                    size: 38111 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/nn-classif-eps-
 converted-to.pdf figs/nn-classif.eps>
-(epstopdf)             \includegraphics on input line 516.
+(epstopdf)             \includegraphics on input line 524.
 Package epstopdf Info: Output file is already uptodate.
-<figs/nn-classif-eps-converted-to.pdf, id=448, 1927.2pt x 1740.5025pt>
+<figs/nn-classif-eps-converted-to.pdf, id=1203, 1927.2pt x 1740.5025pt>
 File: figs/nn-classif-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/nn-classif-eps-converted-to.pdf>
 Package luatex.def Info: figs/nn-classif-eps-converted-to.pdf  used on input li
-ne 516.
+ne 524.
 (luatex.def)             Requested size: 92.1879pt x 83.23244pt.
 Package epstopdf Info: Source file: <figs/svm.eps>
 (epstopdf)                    date: 2026-11-26 16:57:12
@@ -1481,66 +2148,69 @@ Package epstopdf Info: Source file: <figs/svm.eps>
 (epstopdf)                    size: 198670 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/svm-eps-convert
 ed-to.pdf figs/svm.eps>
-(epstopdf)             \includegraphics on input line 516.
+(epstopdf)             \includegraphics on input line 524.
 Package epstopdf Info: Output file is already uptodate.
-<figs/svm-eps-converted-to.pdf, id=449, 758.835pt x 737.75626pt>
+<figs/svm-eps-converted-to.pdf, id=1204, 758.835pt x 737.75626pt>
 File: figs/svm-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/svm-eps-converted-to.pdf>
-Package luatex.def Info: figs/svm-eps-converted-to.pdf  used on input line 516.
+Package luatex.def Info: figs/svm-eps-converted-to.pdf  used on input line 524.
 
 (luatex.def)             Requested size: 92.1879pt x 89.61888pt.
-[45
+[108
 
 <./figs/nn-classif-eps-converted-to.pdf><./figs/svm-eps-converted-to.pdf>]
-[46
+[109
 
-] [47
+] [110
 
-] [48
+] [111
 
-] [49
+] [112
 
-] [50
+] [113
 
-] [51
+] [114
 
-] [52
+] [115
 
-] [53
+] [116
 
-] [54
+] [117
 
-] [55
+] [118
 
-] [56
+] [119
 
-] [57
-
-] [58
+] [120
 
 ]
-<figs/Markov-Chains-in-NLP.png, id=575, 665.48625pt x 501.875pt>
+[121
+
+] [122
+
+]
+<figs/Markov-Chains-in-NLP.png, id=1339, 665.48625pt x 501.875pt>
 File: figs/Markov-Chains-in-NLP.png Graphic file (type png)
 <use figs/Markov-Chains-in-NLP.png>
-Package luatex.def Info: figs/Markov-Chains-in-NLP.png  used on input line 762.
+Package luatex.def Info: figs/Markov-Chains-in-NLP.png  used on input line 781.
 
 (luatex.def)             Requested size: 122.9164pt x 92.69226pt.
-<figs/hidden-markov-chain.png, id=576, 695.59875pt x 642.4pt>
+<figs/hidden-markov-chain.png, id=1340, 695.59875pt x 642.4pt>
 File: figs/hidden-markov-chain.png Graphic file (type png)
 <use figs/hidden-markov-chain.png>
-Package luatex.def Info: figs/hidden-markov-chain.png  used on input line 762.
+Package luatex.def Info: figs/hidden-markov-chain.png  used on input line 781.
 (luatex.def)             Requested size: 122.9164pt x 113.50972pt.
 
-Overfull \hbox (9.7148pt too wide) detected at line 762
+Overfull \hbox (9.7148pt too wide) detected at line 781
 \OML/cmm/m/it/10.95 P\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 x[] \OMS/cmsy/m/n/
 10.95 j \OML/cmm/m/it/10.95 x[]; [] ; x[]\OT1/cmr/m/n/10.95 ) \OMS/cmsy/m/n/10.
 95  \OML/cmm/m/it/10.95 P\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 x[] \OMS/cmsy
 /m/n/10.95 j \OML/cmm/m/it/10.95 x[]\OT1/cmr/m/n/10.95 )
  []
 
-[59
+[123
 
-<./figs/Markov-Chains-in-NLP.png><./figs/hidden-markov-chain.png>] [60
+<./figs/Markov-Chains-in-NLP.png><./figs/hidden-markov-chain.png>] [124
 
 ]
 Package epstopdf Info: Source file: <figs/distrib1.eps>
@@ -1551,13 +2221,13 @@ Package epstopdf Info: Source file: <figs/distrib1.eps>
 (epstopdf)                    size: 14608 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/distrib1-eps-co
 nverted-to.pdf figs/distrib1.eps>
-(epstopdf)             \includegraphics on input line 823.
+(epstopdf)             \includegraphics on input line 842.
 Package epstopdf Info: Output file is already uptodate.
-<figs/distrib1-eps-converted-to.pdf, id=594, 886.31125pt x 162.6075pt>
+<figs/distrib1-eps-converted-to.pdf, id=1358, 886.31125pt x 162.6075pt>
 File: figs/distrib1-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/distrib1-eps-converted-to.pdf>
 Package luatex.def Info: figs/distrib1-eps-converted-to.pdf  used on input line
- 823.
+ 842.
 (luatex.def)             Requested size: 184.37273pt x 36.98706pt.
 Package epstopdf Info: Source file: <figs/distrib2.eps>
 (epstopdf)                    date: 2026-11-26 16:57:13
@@ -1567,13 +2237,13 @@ Package epstopdf Info: Source file: <figs/distrib2.eps>
 (epstopdf)                    size: 14220 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/distrib2-eps-co
 nverted-to.pdf figs/distrib2.eps>
-(epstopdf)             \includegraphics on input line 823.
+(epstopdf)             \includegraphics on input line 842.
 Package epstopdf Info: Output file is already uptodate.
-<figs/distrib2-eps-converted-to.pdf, id=595, 897.3525pt x 161.60374pt>
+<figs/distrib2-eps-converted-to.pdf, id=1359, 897.3525pt x 161.60374pt>
 File: figs/distrib2-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/distrib2-eps-converted-to.pdf>
 Package luatex.def Info: figs/distrib2-eps-converted-to.pdf  used on input line
- 823.
+ 842.
 (luatex.def)             Requested size: 184.36922pt x 36.98807pt.
 Package epstopdf Info: Source file: <figs/distrib3.eps>
 (epstopdf)                    date: 2026-11-26 16:57:13
@@ -1583,16 +2253,16 @@ Package epstopdf Info: Source file: <figs/distrib3.eps>
 (epstopdf)                    size: 15027 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/distrib3-eps-co
 nverted-to.pdf figs/distrib3.eps>
-(epstopdf)             \includegraphics on input line 823.
+(epstopdf)             \includegraphics on input line 842.
 Package epstopdf Info: Output file is already uptodate.
-<figs/distrib3-eps-converted-to.pdf, id=596, 894.34125pt x 231.86626pt>
+<figs/distrib3-eps-converted-to.pdf, id=1360, 894.34125pt x 231.86626pt>
 File: figs/distrib3-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/distrib3-eps-converted-to.pdf>
 Package luatex.def Info: figs/distrib3-eps-converted-to.pdf  used on input line
- 823.
+ 842.
 (luatex.def)             Requested size: 184.36462pt x 36.98613pt.
 
-[61
+[125
 
 <./figs/distrib1-eps-converted-to.pdf><./figs/distrib2-eps-converted-to.pdf><./f
 igs/distrib3-eps-converted-to.pdf>]
@@ -1604,51 +2274,55 @@ Package epstopdf Info: Source file: <figs/graph3.eps>
 (epstopdf)                    size: 166778 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/graph3-eps-conv
 erted-to.pdf figs/graph3.eps>
-(epstopdf)             \includegraphics on input line 884.
+(epstopdf)             \includegraphics on input line 903.
 Package epstopdf Info: Output file is already uptodate.
-<figs/graph3-eps-converted-to.pdf, id=618, 790.955pt x 724.7075pt>
+<figs/graph3-eps-converted-to.pdf, id=1381, 790.955pt x 724.7075pt>
 File: figs/graph3-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/graph3-eps-converted-to.pdf>
-Package luatex.def Info: figs/graph3-eps-converted-to.pdf  used on input line 8
-84.
+Package luatex.def Info: figs/graph3-eps-converted-to.pdf  used on input line 9
+03.
 (luatex.def)             Requested size: 138.2795pt x 126.69301pt.
- [62
+ [126
 
-<./figs/graph3-eps-converted-to.pdf>] [63
+<./figs/graph3-eps-converted-to.pdf>] [127
 
-] [64
+] [128
 
 ]
 
-LaTeX Font Warning: Command \tiny invalid in math mode on input line 960.
+LaTeX Font Warning: Command \tiny invalid in math mode on input line 979.
 
 
-Overfull \hbox (4.4446pt too wide) detected at line 960
+Overfull \hbox (4.4446pt too wide) detected at line 979
 [] \OML/cmm/m/it/10.95 P\OT1/cmr/m/n/10.95 [\OMS/cmsy/m/n/10.95 C\OT1/cmr/m/n/1
 0.95 ] = [] [] \OML/cmm/m/it/10.95 P\OT1/cmr/m/n/10.95 [\OML/cmm/m/it/10.95 S[]
 \OT1/cmr/m/n/10.95 ] = [] []
  []
 
-[65
+[129
 
 ]
-Overfull \hbox (13.62024pt too wide) in paragraph at lines 999--999
+Overfull \hbox (13.62024pt too wide) in paragraph at lines 1018--1018
  [] 
  []
 
 
-Overfull \vbox (62.7608pt too high) detected at line 999
+Overfull \vbox (62.7608pt too high) detected at line 1018
  []
 
-[66
+[130
 
-] [67
+] [131
 
-] [68
+] [132
+
+] [133
+
+] [134
 
 ]
 \openout4 = main-ensai-lecture-nlp.vrb
- (./main-ensai-lecture-nlp.vrb) [69
+ (./main-ensai-lecture-nlp.vrb) [135
 
 ]
 Package epstopdf Info: Source file: <figs/context.eps>
@@ -1659,15 +2333,15 @@ Package epstopdf Info: Source file: <figs/context.eps>
 (epstopdf)                    size: 178700 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/context-eps-con
 verted-to.pdf figs/context.eps>
-(epstopdf)             \includegraphics on input line 1066.
+(epstopdf)             \includegraphics on input line 1096.
 Package epstopdf Info: Output file is already uptodate.
-<figs/context-eps-converted-to.pdf, id=690, 977.6525pt x 401.5pt>
+<figs/context-eps-converted-to.pdf, id=1471, 977.6525pt x 401.5pt>
 File: figs/context-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/context-eps-converted-to.pdf>
 Package luatex.def Info: figs/context-eps-converted-to.pdf  used on input line 
-1066.
+1096.
 (luatex.def)             Requested size: 184.3758pt x 75.71603pt.
- [70
+ [136
 
 <./figs/context-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/cocc-matrix.eps>
@@ -1678,15 +2352,15 @@ Package epstopdf Info: Source file: <figs/cocc-matrix.eps>
 (epstopdf)                    size: 57529 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/cocc-matrix-eps
 -converted-to.pdf figs/cocc-matrix.eps>
-(epstopdf)             \includegraphics on input line 1087.
+(epstopdf)             \includegraphics on input line 1117.
 Package epstopdf Info: Output file is already uptodate.
-<figs/cocc-matrix-eps-converted-to.pdf, id=703, 702.625pt x 314.17375pt>
+<figs/cocc-matrix-eps-converted-to.pdf, id=1484, 702.625pt x 314.17375pt>
 File: figs/cocc-matrix-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/cocc-matrix-eps-converted-to.pdf>
 Package luatex.def Info: figs/cocc-matrix-eps-converted-to.pdf  used on input l
-ine 1087.
+ine 1117.
 (luatex.def)             Requested size: 215.10196pt x 96.18pt.
- [71
+ [137
 
 <./figs/cocc-matrix-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/wscatter.eps>
@@ -1697,15 +2371,16 @@ Package epstopdf Info: Source file: <figs/wscatter.eps>
 (epstopdf)                    size: 24042 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/wscatter-eps-co
 nverted-to.pdf figs/wscatter.eps>
-(epstopdf)             \includegraphics on input line 1103.
+(epstopdf)             \includegraphics on input line 1133.
 Package epstopdf Info: Output file is already uptodate.
-<figs/wscatter-eps-converted-to.pdf, id=717, 521.95pt x 487.8225pt>
+<figs/wscatter-eps-converted-to.pdf, id=1497, 521.95pt x 487.8225pt>
 File: figs/wscatter-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/wscatter-eps-converted-to.pdf>
 Package luatex.def Info: figs/wscatter-eps-converted-to.pdf  used on input line
- 1103.
+ 1133.
 (luatex.def)             Requested size: 184.3758pt x 172.31847pt.
- [72
+
+[138
 
 <./figs/wscatter-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/1hot-embed.eps>
@@ -1716,28 +2391,28 @@ Package epstopdf Info: Source file: <figs/1hot-embed.eps>
 (epstopdf)                    size: 165527 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/1hot-embed-eps-
 converted-to.pdf figs/1hot-embed.eps>
-(epstopdf)             \includegraphics on input line 1121.
+(epstopdf)             \includegraphics on input line 1151.
 Package epstopdf Info: Output file is already uptodate.
-<figs/1hot-embed-eps-converted-to.pdf, id=730, 781.92125pt x 414.54875pt>
+<figs/1hot-embed-eps-converted-to.pdf, id=1510, 781.92125pt x 414.54875pt>
 File: figs/1hot-embed-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/1hot-embed-eps-converted-to.pdf>
 Package luatex.def Info: figs/1hot-embed-eps-converted-to.pdf  used on input li
-ne 1121.
+ne 1151.
 (luatex.def)             Requested size: 199.16928pt x 105.5915pt.
 
-Overfull \hbox (14.79349pt too wide) in paragraph at lines 1121--1121
+Overfull \hbox (14.79349pt too wide) in paragraph at lines 1151--1151
 [][]  
  []
 
-[73
+[139
 
 <./figs/1hot-embed-eps-converted-to.pdf>]
-<figs/embedding.png, id=743, 661.47125pt x 340.27126pt>
+<figs/embedding.png, id=1523, 661.47125pt x 340.27126pt>
 File: figs/embedding.png Graphic file (type png)
 <use figs/embedding.png>
-Package luatex.def Info: figs/embedding.png  used on input line 1131.
+Package luatex.def Info: figs/embedding.png  used on input line 1161.
 (luatex.def)             Requested size: 245.83282pt x 126.45914pt.
- [74
+ [140
 
 <./figs/embedding.png>]
 Package epstopdf Info: Source file: <figs/cprob.eps>
@@ -1748,18 +2423,26 @@ Package epstopdf Info: Source file: <figs/cprob.eps>
 (epstopdf)                    size: 140117 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/cprob-eps-conve
 rted-to.pdf figs/cprob.eps>
-(epstopdf)             \includegraphics on input line 1142.
+(epstopdf)             \includegraphics on input line 1172.
 Package epstopdf Info: Output file is already uptodate.
-<figs/cprob-eps-converted-to.pdf, id=753, 1115.16624pt x 357.335pt>
+<figs/cprob-eps-converted-to.pdf, id=1533, 1115.16624pt x 357.335pt>
 File: figs/cprob-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/cprob-eps-converted-to.pdf>
 Package luatex.def Info: figs/cprob-eps-converted-to.pdf  used on input line 11
-42.
+72.
 (luatex.def)             Requested size: 227.62204pt x 72.93245pt.
 
-[75
+[141
 
-<./figs/cprob-eps-converted-to.pdf>] [76
+<./figs/cprob-eps-converted-to.pdf>]
+<figs/word2vec-nn.png, id=1547, 274.626pt x 180.675pt>
+File: figs/word2vec-nn.png Graphic file (type png)
+<use figs/word2vec-nn.png>
+Package luatex.def Info: figs/word2vec-nn.png  used on input line 1178.
+(luatex.def)             Requested size: 227.62204pt x 149.75067pt.
+ [142
+
+<./figs/word2vec-nn.png>] [143
 
 ]
 Package epstopdf Info: Source file: <figs/puzzled.eps>
@@ -1770,20 +2453,20 @@ Package epstopdf Info: Source file: <figs/puzzled.eps>
 (epstopdf)                    size: 156655 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/puzzled-eps-con
 verted-to.pdf figs/puzzled.eps>
-(epstopdf)             \includegraphics on input line 1182.
+(epstopdf)             \includegraphics on input line 1220.
 Package epstopdf Info: Output file is already uptodate.
-<figs/puzzled-eps-converted-to.pdf, id=774, 333.245pt x 294.09875pt>
+<figs/puzzled-eps-converted-to.pdf, id=1565, 333.245pt x 294.09875pt>
 File: figs/puzzled-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/puzzled-eps-converted-to.pdf>
 Package luatex.def Info: figs/puzzled-eps-converted-to.pdf  used on input line 
-1182.
+1220.
 (luatex.def)             Requested size: 22.76228pt x 20.0864pt.
 
-Overfull \hbox (1.24976pt too wide) in paragraph at lines 1182--1182
+Overfull \hbox (1.24976pt too wide) in paragraph at lines 1220--1220
 [][]  
  []
 
-[77
+[144
 
 <./figs/puzzled-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/w2v-tsne.eps>
@@ -1794,15 +2477,15 @@ Package epstopdf Info: Source file: <figs/w2v-tsne.eps>
 (epstopdf)                    size: 479717 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/w2v-tsne-eps-co
 nverted-to.pdf figs/w2v-tsne.eps>
-(epstopdf)             \includegraphics on input line 1187.
+(epstopdf)             \includegraphics on input line 1225.
 Package epstopdf Info: Output file is already uptodate.
-<figs/w2v-tsne-eps-converted-to.pdf, id=788, 1606.0pt x 1582.91376pt>
+<figs/w2v-tsne-eps-converted-to.pdf, id=1578, 1606.0pt x 1582.91376pt>
 File: figs/w2v-tsne-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/w2v-tsne-eps-converted-to.pdf>
 Package luatex.def Info: figs/w2v-tsne-eps-converted-to.pdf  used on input line
- 1187.
+ 1225.
 (luatex.def)             Requested size: 230.94035pt x 227.62204pt.
- [78
+ [145
 
 <./figs/w2v-tsne-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/glove-example.eps>
@@ -1813,30 +2496,31 @@ Package epstopdf Info: Source file: <figs/glove-example.eps>
 (epstopdf)                    size: 659874 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/glove-example-e
 ps-converted-to.pdf figs/glove-example.eps>
-(epstopdf)             \includegraphics on input line 1195.
+(epstopdf)             \includegraphics on input line 1233.
 Package epstopdf Info: Output file is already uptodate.
-<figs/glove-example-eps-converted-to.pdf, id=801, 1256.695pt x 780.9175pt>
+<figs/glove-example-eps-converted-to.pdf, id=1591, 1256.695pt x 780.9175pt>
 File: figs/glove-example-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/glove-example-eps-converted-to.pdf>
 Package luatex.def Info: figs/glove-example-eps-converted-to.pdf  used on input
- line 1195.
+ line 1233.
 (luatex.def)             Requested size: 245.83282pt x 152.76088pt.
- [79
+ [146
 
-<./figs/glove-example-eps-converted-to.pdf>] [80
+<./figs/glove-example-eps-converted-to.pdf>] [147
 
-] [81
+] [148
 
-] [82
+] [149
 
 ]
-<figs/Word_vector_illustration.jpg, id=845, 250.9375pt x 250.9375pt>
+<figs/Word_vector_illustration.jpg, id=1634, 250.9375pt x 250.9375pt>
 File: figs/Word_vector_illustration.jpg Graphic file (type jpg)
 <use figs/Word_vector_illustration.jpg>
 Package luatex.def Info: figs/Word_vector_illustration.jpg  used on input line 
-1267.
+1305.
 (luatex.def)             Requested size: 153.64493pt x 153.65364pt.
- [83
+
+[150
 
 <./figs/Word_vector_illustration.jpg>]
 Package epstopdf Info: Source file: <figs/embed-classif.eps>
@@ -1847,15 +2531,15 @@ Package epstopdf Info: Source file: <figs/embed-classif.eps>
 (epstopdf)                    size: 120908 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/embed-classif-e
 ps-converted-to.pdf figs/embed-classif.eps>
-(epstopdf)             \includegraphics on input line 1274.
+(epstopdf)             \includegraphics on input line 1312.
 Package epstopdf Info: Output file is already uptodate.
-<figs/embed-classif-eps-converted-to.pdf, id=854, 2637.855pt x 867.24pt>
+<figs/embed-classif-eps-converted-to.pdf, id=1643, 2637.855pt x 867.24pt>
 File: figs/embed-classif-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/embed-classif-eps-converted-to.pdf>
 Package luatex.def Info: figs/embed-classif-eps-converted-to.pdf  used on input
- line 1274.
+ line 1312.
 (luatex.def)             Requested size: 307.28987pt x 101.02072pt.
- [84
+ [151
 
 <./figs/embed-classif-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/bengio-lm-03.eps>
@@ -1866,13 +2550,13 @@ Package epstopdf Info: Source file: <figs/bengio-lm-03.eps>
 (epstopdf)                    size: 283301 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/bengio-lm-03-ep
 s-converted-to.pdf figs/bengio-lm-03.eps>
-(epstopdf)             \includegraphics on input line 1294.
+(epstopdf)             \includegraphics on input line 1332.
 Package epstopdf Info: Output file is already uptodate.
-<figs/bengio-lm-03-eps-converted-to.pdf, id=867, 827.09pt x 696.6025pt>
+<figs/bengio-lm-03-eps-converted-to.pdf, id=1657, 827.09pt x 696.6025pt>
 File: figs/bengio-lm-03-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/bengio-lm-03-eps-converted-to.pdf>
 Package luatex.def Info: figs/bengio-lm-03-eps-converted-to.pdf  used on input 
-line 1294.
+line 1332.
 (luatex.def)             Requested size: 153.64493pt x 129.40091pt.
 Package epstopdf Info: Source file: <figs/schwenk-lm-07.eps>
 (epstopdf)                    date: 2026-11-26 16:57:13
@@ -1882,32 +2566,34 @@ Package epstopdf Info: Source file: <figs/schwenk-lm-07.eps>
 (epstopdf)                    size: 235874 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/schwenk-lm-07-e
 ps-converted-to.pdf figs/schwenk-lm-07.eps>
-(epstopdf)             \includegraphics on input line 1294.
+(epstopdf)             \includegraphics on input line 1332.
 Package epstopdf Info: Output file is already uptodate.
-<figs/schwenk-lm-07-eps-converted-to.pdf, id=868, 544.0325pt x 567.11874pt>
+<figs/schwenk-lm-07-eps-converted-to.pdf, id=1658, 544.0325pt x 567.11874pt>
 File: figs/schwenk-lm-07-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/schwenk-lm-07-eps-converted-to.pdf>
 Package luatex.def Info: figs/schwenk-lm-07-eps-converted-to.pdf  used on input
- line 1294.
+ line 1332.
 (luatex.def)             Requested size: 153.64493pt x 160.16808pt.
 
-Overfull \vbox (13.03242pt too high) detected at line 1294
+Overfull \vbox (13.03242pt too high) detected at line 1332
  []
 
-[85
+[152
 
 <./figs/bengio-lm-03-eps-converted-to.pdf><./figs/schwenk-lm-07-eps-converted-to
-.pdf>] [86
+.pdf>] [153
 
-] [87
+] [154
+
+] [155
 
 ]
-<figs/rnn-unfolded.png, id=902, 853.1875pt x 372.39125pt>
+<figs/rnn-unfolded.png, id=1701, 853.1875pt x 372.39125pt>
 File: figs/rnn-unfolded.png Graphic file (type png)
 <use figs/rnn-unfolded.png>
-Package luatex.def Info: figs/rnn-unfolded.png  used on input line 1353.
+Package luatex.def Info: figs/rnn-unfolded.png  used on input line 1402.
 (luatex.def)             Requested size: 153.64493pt x 67.06161pt.
- [88
+ [156
 
 <./figs/rnn-unfolded.png>]
 Package epstopdf Info: Source file: <figs/rnn-doc-embed-2.eps>
@@ -1919,15 +2605,15 @@ Package epstopdf Info: Source file: <figs/rnn-doc-embed-2.eps>
 (epstopdf)                    size: 49307 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/rnn-doc-embed-2
 -eps-converted-to.pdf figs/rnn-doc-embed-2.eps>
-(epstopdf)             \includegraphics on input line 1371.
+(epstopdf)             \includegraphics on input line 1420.
 Package epstopdf Info: Output file is already uptodate.
-<figs/rnn-doc-embed-2-eps-converted-to.pdf, id=912, 2019.545pt x 676.5275pt>
+<figs/rnn-doc-embed-2-eps-converted-to.pdf, id=1711, 2019.545pt x 676.5275pt>
 File: figs/rnn-doc-embed-2-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/rnn-doc-embed-2-eps-converted-to.pdf>
 Package luatex.def Info: figs/rnn-doc-embed-2-eps-converted-to.pdf  used on inp
-ut line 1371.
+ut line 1420.
 (luatex.def)             Requested size: 245.83282pt x 82.34628pt.
- [89
+ [157
 
 <./figs/rnn-doc-embed-2-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/rnn-bidir-classif.eps>
@@ -1939,33 +2625,33 @@ f>
 (epstopdf)                    size: 70158 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/rnn-bidir-class
 if-eps-converted-to.pdf figs/rnn-bidir-classif.eps>
-(epstopdf)             \includegraphics on input line 1376.
+(epstopdf)             \includegraphics on input line 1425.
 Package epstopdf Info: Output file is already uptodate.
-<figs/rnn-bidir-classif-eps-converted-to.pdf, id=925, 1587.9325pt x 949.5475pt>
-
+<figs/rnn-bidir-classif-eps-converted-to.pdf, id=1724, 1587.9325pt x 949.5475pt
+>
 File: figs/rnn-bidir-classif-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/rnn-bidir-classif-eps-converted-to.pdf>
 Package luatex.def Info: figs/rnn-bidir-classif-eps-converted-to.pdf  used on i
-nput line 1376.
+nput line 1425.
 (luatex.def)             Requested size: 307.28987pt x 183.74834pt.
- [90
+ [158
 
 <./figs/rnn-bidir-classif-eps-converted-to.pdf>]
-Underfull \hbox (badness 10000) in paragraph at lines 1393--1393
+Underfull \hbox (badness 10000) in paragraph at lines 1442--1442
 []|\TU/InclusiveSans(0)/m/n/10.95 We must find other
  []
 
 
-Underfull \hbox (badness 6094) in paragraph at lines 1393--1393
+Underfull \hbox (badness 6094) in paragraph at lines 1442--1442
 []|\TU/InclusiveSans(0)/m/n/10.95 I don’t be-lieve there
  []
 
 
-Overfull \hbox (6.86908pt too wide) in paragraph at lines 1393--1393
+Overfull \hbox (6.86908pt too wide) in paragraph at lines 1442--1442
 [][]  
  []
 
-[91
+[159
 
 ]
 Package epstopdf Info: Source file: <figs/rnn-2-utterance-classif.eps>
@@ -1977,32 +2663,24 @@ Package epstopdf Info: Source file: <figs/rnn-2-utterance-classif.eps>
 (epstopdf)                    size: 75775 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/rnn-2-utterance
 -classif-eps-converted-to.pdf figs/rnn-2-utterance-classif.eps>
-(epstopdf)             \includegraphics on input line 1398.
+(epstopdf)             \includegraphics on input line 1447.
 Package epstopdf Info: Output file is already uptodate.
-<figs/rnn-2-utterance-classif-eps-converted-to.pdf, id=947, 1648.1575pt x 1096.
-095pt>
+<figs/rnn-2-utterance-classif-eps-converted-to.pdf, id=1745, 1648.1575pt x 1096
+.095pt>
 File: figs/rnn-2-utterance-classif-eps-converted-to.pdf Graphic file (type pdf)
 
 <use figs/rnn-2-utterance-classif-eps-converted-to.pdf>
 Package luatex.def Info: figs/rnn-2-utterance-classif-eps-converted-to.pdf  use
-d on input line 1398.
+d on input line 1447.
 (luatex.def)             Requested size: 276.559pt x 183.92528pt.
- [92
+ [160
 
-<./figs/rnn-2-utterance-classif-eps-converted-to.pdf>] [93
+<./figs/rnn-2-utterance-classif-eps-converted-to.pdf>] [161
+
+] [162
 
 ]
-! Too many }'s.
-\endframe ->\egroup 
-                    \begingroup \def \@currenvir {frame}
-l.1427 \end{frame}
-                  
-? 
-[94
-
-] [95
-
-] [96
+[163
 
 ]
 Package epstopdf Info: Source file: <figs/seq2seq2.eps>
@@ -2013,15 +2691,15 @@ Package epstopdf Info: Source file: <figs/seq2seq2.eps>
 (epstopdf)                    size: 144297 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/seq2seq2-eps-co
 nverted-to.pdf figs/seq2seq2.eps>
-(epstopdf)             \includegraphics on input line 1490.
+(epstopdf)             \includegraphics on input line 1539.
 Package epstopdf Info: Output file is already uptodate.
-<figs/seq2seq2-eps-converted-to.pdf, id=994, 717.68124pt x 337.26pt>
+<figs/seq2seq2-eps-converted-to.pdf, id=1786, 717.68124pt x 337.26pt>
 File: figs/seq2seq2-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/seq2seq2-eps-converted-to.pdf>
 Package luatex.def Info: figs/seq2seq2-eps-converted-to.pdf  used on input line
- 1490.
+ 1539.
 (luatex.def)             Requested size: 245.83282pt x 115.52113pt.
- [97
+ [164
 
 <./figs/seq2seq2-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/seq2seq2.eps>
@@ -2032,19 +2710,19 @@ Package epstopdf Info: Source file: <figs/seq2seq2.eps>
 (epstopdf)                    size: 144297 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/seq2seq2-eps-co
 nverted-to.pdf figs/seq2seq2.eps>
-(epstopdf)             \includegraphics on input line 1531.
+(epstopdf)             \includegraphics on input line 1580.
 Package epstopdf Info: Output file is already uptodate.
 File: figs/seq2seq2-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/seq2seq2-eps-converted-to.pdf>
 Package luatex.def Info: figs/seq2seq2-eps-converted-to.pdf  used on input line
- 1531.
+ 1580.
 (luatex.def)             Requested size: 153.64493pt x 72.20071pt.
 
-Overfull \hbox (6.44283pt too wide) in paragraph at lines 1531--1531
+Overfull \hbox (6.44283pt too wide) in paragraph at lines 1580--1580
 []\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 h[]; x[]\OT1/cmr/m/n/10 )$  
  []
 
-[98
+[165
 
 ]
 Package epstopdf Info: Source file: <figs/seq2seq-autoencoder.eps>
@@ -2056,14 +2734,14 @@ pdf>
 (epstopdf)                    size: 7520 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/seq2seq-autoenc
 oder-eps-converted-to.pdf figs/seq2seq-autoencoder.eps>
-(epstopdf)             \includegraphics on input line 1568.
+(epstopdf)             \includegraphics on input line 1617.
 Package epstopdf Info: Output file is already uptodate.
-<figs/seq2seq-autoencoder-eps-converted-to.pdf, id=1017, 251.94125pt x 64.24pt>
+<figs/seq2seq-autoencoder-eps-converted-to.pdf, id=1809, 251.94125pt x 64.24pt>
 
 File: figs/seq2seq-autoencoder-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/seq2seq-autoencoder-eps-converted-to.pdf>
 Package luatex.def Info: figs/seq2seq-autoencoder-eps-converted-to.pdf  used on
- input line 1568.
+ input line 1617.
 (luatex.def)             Requested size: 153.64493pt x 39.17653pt.
 Package epstopdf Info: Source file: <figs/skip-thought.eps>
 (epstopdf)                    date: 2026-11-26 16:57:04
@@ -2073,13 +2751,13 @@ Package epstopdf Info: Source file: <figs/skip-thought.eps>
 (epstopdf)                    size: 44123 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/skip-thought-ep
 s-converted-to.pdf figs/skip-thought.eps>
-(epstopdf)             \includegraphics on input line 1568.
+(epstopdf)             \includegraphics on input line 1617.
 Package epstopdf Info: Output file is already uptodate.
-<figs/skip-thought-eps-converted-to.pdf, id=1018, 473.77pt x 75.28125pt>
+<figs/skip-thought-eps-converted-to.pdf, id=1810, 473.77pt x 75.28125pt>
 File: figs/skip-thought-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/skip-thought-eps-converted-to.pdf>
 Package luatex.def Info: figs/skip-thought-eps-converted-to.pdf  used on input 
-line 1568.
+line 1617.
 (luatex.def)             Requested size: 153.64493pt x 24.41327pt.
 Package epstopdf Info: Source file: <figs/seq2seq-mt.eps>
 (epstopdf)                    date: 2026-11-26 16:57:05
@@ -2089,25 +2767,25 @@ Package epstopdf Info: Source file: <figs/seq2seq-mt.eps>
 (epstopdf)                    size: 38813 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/seq2seq-mt-eps-
 converted-to.pdf figs/seq2seq-mt.eps>
-(epstopdf)             \includegraphics on input line 1568.
+(epstopdf)             \includegraphics on input line 1617.
 Package epstopdf Info: Output file is already uptodate.
-<figs/seq2seq-mt-eps-converted-to.pdf, id=1019, 801.99625pt x 293.095pt>
+<figs/seq2seq-mt-eps-converted-to.pdf, id=1811, 801.99625pt x 293.095pt>
 File: figs/seq2seq-mt-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/seq2seq-mt-eps-converted-to.pdf>
 Package luatex.def Info: figs/seq2seq-mt-eps-converted-to.pdf  used on input li
-ne 1568.
+ne 1617.
 (luatex.def)             Requested size: 153.64493pt x 56.14926pt.
- [99
+ [166
 
 <./figs/seq2seq-autoencoder-eps-converted-to.pdf><./figs/skip-thought-eps-conver
-ted-to.pdf><./figs/seq2seq-mt-eps-converted-to.pdf>] [100
+ted-to.pdf><./figs/seq2seq-mt-eps-converted-to.pdf>] [167
 
-] [101
+] [168
 
 ]
-[102
+[169
 
-] [103
+] [170
 
 ]
 Package epstopdf Info: Source file: <figs/seq2seq-attn.eps>
@@ -2118,24 +2796,24 @@ Package epstopdf Info: Source file: <figs/seq2seq-attn.eps>
 (epstopdf)                    size: 199664 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/seq2seq-attn-ep
 s-converted-to.pdf figs/seq2seq-attn.eps>
-(epstopdf)             \includegraphics on input line 1688.
+(epstopdf)             \includegraphics on input line 1737.
 Package epstopdf Info: Output file is already uptodate.
-<figs/seq2seq-attn-eps-converted-to.pdf, id=1073, 667.49374pt x 487.8225pt>
+<figs/seq2seq-attn-eps-converted-to.pdf, id=1864, 667.49374pt x 487.8225pt>
 File: figs/seq2seq-attn-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/seq2seq-attn-eps-converted-to.pdf>
 Package luatex.def Info: figs/seq2seq-attn-eps-converted-to.pdf  used on input 
-line 1688.
+line 1737.
 (luatex.def)             Requested size: 245.83282pt x 179.65782pt.
- [104
+ [171
 
 <./figs/seq2seq-attn-eps-converted-to.pdf>]
-<figs/attention_mechanism.png, id=1086, 853.1875pt x 512.91624pt>
+<figs/attention_mechanism.png, id=1878, 853.1875pt x 512.91624pt>
 File: figs/attention_mechanism.png Graphic file (type png)
 <use figs/attention_mechanism.png>
-Package luatex.def Info: figs/attention_mechanism.png  used on input line 1705.
+Package luatex.def Info: figs/attention_mechanism.png  used on input line 1754.
 
 (luatex.def)             Requested size: 153.64493pt x 92.36789pt.
- [105
+ [172
 
 <./figs/attention_mechanism.png>]
 Package epstopdf Info: Source file: <figs/attention-maps.eps>
@@ -2146,15 +2824,15 @@ Package epstopdf Info: Source file: <figs/attention-maps.eps>
 (epstopdf)                    size: 217990 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/attention-maps-
 eps-converted-to.pdf figs/attention-maps.eps>
-(epstopdf)             \includegraphics on input line 1749.
+(epstopdf)             \includegraphics on input line 1798.
 Package epstopdf Info: Output file is already uptodate.
-<figs/attention-maps-eps-converted-to.pdf, id=1096, 942.52126pt x 458.71375pt>
+<figs/attention-maps-eps-converted-to.pdf, id=1888, 942.52126pt x 458.71375pt>
 File: figs/attention-maps-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/attention-maps-eps-converted-to.pdf>
 Package luatex.def Info: figs/attention-maps-eps-converted-to.pdf  used on inpu
-t line 1749.
+t line 1798.
 (luatex.def)             Requested size: 307.28987pt x 149.55615pt.
- [106
+ [173
 
 <./figs/attention-maps-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/luong-layer-attention.eps>
@@ -2166,18 +2844,18 @@ o.pdf>
 (epstopdf)                    size: 102907 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/luong-layer-att
 ention-eps-converted-to.pdf figs/luong-layer-attention.eps>
-(epstopdf)             \includegraphics on input line 1782.
+(epstopdf)             \includegraphics on input line 1831.
 Package epstopdf Info: Output file is already uptodate.
-<figs/luong-layer-attention-eps-converted-to.pdf, id=1109, 1298.8525pt x 1240.6
+<figs/luong-layer-attention-eps-converted-to.pdf, id=1901, 1298.8525pt x 1240.6
 35pt>
 File: figs/luong-layer-attention-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/luong-layer-attention-eps-converted-to.pdf>
 Package luatex.def Info: figs/luong-layer-attention-eps-converted-to.pdf  used 
-on input line 1782.
+on input line 1831.
 (luatex.def)             Requested size: 92.1879pt x 88.04594pt.
- [107
+ [174
 
-<./figs/luong-layer-attention-eps-converted-to.pdf>] [108
+<./figs/luong-layer-attention-eps-converted-to.pdf>] [175
 
 ]
 Package epstopdf Info: Source file: <figs/gnmt.eps>
@@ -2188,33 +2866,34 @@ Package epstopdf Info: Source file: <figs/gnmt.eps>
 (epstopdf)                    size: 178414 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/gnmt-eps-conver
 ted-to.pdf figs/gnmt.eps>
-(epstopdf)             \includegraphics on input line 1802.
+(epstopdf)             \includegraphics on input line 1851.
 Package epstopdf Info: Output file is already uptodate.
-<figs/gnmt-eps-converted-to.pdf, id=1130, 539.01375pt x 293.095pt>
+<figs/gnmt-eps-converted-to.pdf, id=1922, 539.01375pt x 293.095pt>
 File: figs/gnmt-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/gnmt-eps-converted-to.pdf>
-Package luatex.def Info: figs/gnmt-eps-converted-to.pdf  used on input line 180
-2.
+Package luatex.def Info: figs/gnmt-eps-converted-to.pdf  used on input line 185
+1.
 (luatex.def)             Requested size: 307.28987pt x 167.09271pt.
- [109
+ [176
 
-<./figs/gnmt-eps-converted-to.pdf>] [110
+<./figs/gnmt-eps-converted-to.pdf>] [177
 
-] [111
+] [178
 
-] [112
+] [179
+
+] [180
 
 ]
-<figs/long-range-dep-attention.png, id=1169, 853.1875pt x 448.67625pt>
+<figs/long-range-dep-attention.png, id=1969, 853.1875pt x 448.67625pt>
 File: figs/long-range-dep-attention.png Graphic file (type png)
 <use figs/long-range-dep-attention.png>
 Package luatex.def Info: figs/long-range-dep-attention.png  used on input line 
-1859.
+1920.
 (luatex.def)             Requested size: 307.28987pt x 161.59863pt.
- [113
+ [181
 
-<./figs/long-range-dep-attention.png>]
-[114
+<./figs/long-range-dep-attention.png>] [182
 
 ]
 Package epstopdf Info: Source file: <figs/masked-self-attention-flow.eps>
@@ -2226,15 +2905,15 @@ ted-to.pdf>
 (epstopdf)                    size: 151141 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/masked-self-att
 ention-flow-eps-converted-to.pdf figs/masked-self-attention-flow.eps>
-(epstopdf)             \includegraphics on input line 1900.
+(epstopdf)             \includegraphics on input line 1961.
 Package epstopdf Info: Output file is already uptodate.
-<figs/masked-self-attention-flow-eps-converted-to.pdf, id=1187, 1720.4275pt x 6
+<figs/masked-self-attention-flow-eps-converted-to.pdf, id=1988, 1720.4275pt x 6
 68.4975pt>
 File: figs/masked-self-attention-flow-eps-converted-to.pdf Graphic file (type p
 df)
 <use figs/masked-self-attention-flow-eps-converted-to.pdf>
 Package luatex.def Info: figs/masked-self-attention-flow-eps-converted-to.pdf  
-used on input line 1900.
+used on input line 1961.
 (luatex.def)             Requested size: 184.3758pt x 71.63766pt.
 Package epstopdf Info: Source file: <figs/self-attention-flow.eps>
 (epstopdf)                    date: 2026-11-26 16:57:15
@@ -2245,20 +2924,20 @@ pdf>
 (epstopdf)                    size: 277689 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/self-attention-
 flow-eps-converted-to.pdf figs/self-attention-flow.eps>
-(epstopdf)             \includegraphics on input line 1900.
+(epstopdf)             \includegraphics on input line 1961.
 Package epstopdf Info: Output file is already uptodate.
-<figs/self-attention-flow-eps-converted-to.pdf, id=1188, 2376.88pt x 919.435pt>
+<figs/self-attention-flow-eps-converted-to.pdf, id=1989, 2376.88pt x 919.435pt>
 
 File: figs/self-attention-flow-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/self-attention-flow-eps-converted-to.pdf>
 Package luatex.def Info: figs/self-attention-flow-eps-converted-to.pdf  used on
- input line 1900.
+ input line 1961.
 (luatex.def)             Requested size: 184.3758pt x 71.31158pt.
 
-Overfull \vbox (2.1076pt too high) detected at line 1900
+Overfull \vbox (2.1076pt too high) detected at line 1961
  []
 
-[115
+[183
 
 <./figs/masked-self-attention-flow-eps-converted-to.pdf><./figs/self-attention-f
 low-eps-converted-to.pdf>]
@@ -2271,69 +2950,69 @@ ted-to.pdf>
 (epstopdf)                    size: 181176 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/self-attention-
 illustrated-eps-converted-to.pdf figs/self-attention-illustrated.eps>
-(epstopdf)             \includegraphics on input line 1907.
+(epstopdf)             \includegraphics on input line 1968.
 Package epstopdf Info: Output file is already uptodate.
-<figs/self-attention-illustrated-eps-converted-to.pdf, id=1205, 1658.195pt x 14
+<figs/self-attention-illustrated-eps-converted-to.pdf, id=2006, 1658.195pt x 14
 97.595pt>
 File: figs/self-attention-illustrated-eps-converted-to.pdf Graphic file (type p
 df)
 <use figs/self-attention-illustrated-eps-converted-to.pdf>
 Package luatex.def Info: figs/self-attention-illustrated-eps-converted-to.pdf  
-used on input line 1907.
+used on input line 1968.
 (luatex.def)             Requested size: 215.10196pt x 194.26001pt.
- [116
+ [184
 
-<./figs/self-attention-illustrated-eps-converted-to.pdf>] [117
+<./figs/self-attention-illustrated-eps-converted-to.pdf>] [185
 
-] [118
+] [186
 
 ]
-<figs/causal-mask.png, id=1234, 1224.575pt x 704.6325pt>
+<figs/causal-mask.png, id=2035, 1224.575pt x 704.6325pt>
 File: figs/causal-mask.png Graphic file (type png)
 <use figs/causal-mask.png>
-Package luatex.def Info: figs/causal-mask.png  used on input line 1956.
+Package luatex.def Info: figs/causal-mask.png  used on input line 2017.
 (luatex.def)             Requested size: 215.10196pt x 123.76411pt.
- [119
+ [187
 
 <./figs/causal-mask.png>]
-<figs/The-standard-transformer-block.png, id=1243, 193.72375pt x 168.63pt>
+<figs/The-standard-transformer-block.png, id=2044, 193.72375pt x 168.63pt>
 File: figs/The-standard-transformer-block.png Graphic file (type png)
 <use figs/The-standard-transformer-block.png>
 Package luatex.def Info: figs/The-standard-transformer-block.png  used on input
- line 1975.
+ line 2036.
 (luatex.def)             Requested size: 153.64493pt x 133.74371pt.
- [120
+ [188
 
 <./figs/The-standard-transformer-block.png>]
-<figs/MultiHead.png, id=1253, 451.6875pt x 319.1925pt>
+<figs/MultiHead.png, id=2054, 451.6875pt x 319.1925pt>
 File: figs/MultiHead.png Graphic file (type png)
 <use figs/MultiHead.png>
-Package luatex.def Info: figs/MultiHead.png  used on input line 1980.
+Package luatex.def Info: figs/MultiHead.png  used on input line 2041.
 (luatex.def)             Requested size: 307.28987pt x 217.16492pt.
- [121
+ [189
 
-<./figs/MultiHead.png>] [122
+<./figs/MultiHead.png>] [190
 
 ]
-<figs/multihead-attention-colormap.png, id=1271, 1887.05pt x 1282.7925pt>
+<figs/multihead-attention-colormap.png, id=2071, 1887.05pt x 1282.7925pt>
 File: figs/multihead-attention-colormap.png Graphic file (type png)
 <use figs/multihead-attention-colormap.png>
 Package luatex.def Info: figs/multihead-attention-colormap.png  used on input l
-ine 1998.
+ine 2059.
 (luatex.def)             Requested size: 305.24548pt x 207.51808pt.
 
-Overfull \vbox (7.97742pt too high) detected at line 1998
+Overfull \vbox (7.97742pt too high) detected at line 2059
  []
 
-[123
+[191
 
 <./figs/multihead-attention-colormap.png>]
-Overfull \vbox (2.87599pt too high) detected at line 2022
+Overfull \vbox (2.87599pt too high) detected at line 2083
  []
 
-[124
+[192
 
-] [125
+] [193
 
 ]
 Package epstopdf Info: Source file: <figs/posenc.eps>
@@ -2344,34 +3023,34 @@ Package epstopdf Info: Source file: <figs/posenc.eps>
 (epstopdf)                    size: 56709 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/posenc-eps-conv
 erted-to.pdf figs/posenc.eps>
-(epstopdf)             \includegraphics on input line 2039.
+(epstopdf)             \includegraphics on input line 2100.
 Package epstopdf Info: Output file is already uptodate.
-<figs/posenc-eps-converted-to.pdf, id=1297, 1053.9375pt x 1334.9875pt>
+<figs/posenc-eps-converted-to.pdf, id=2098, 1053.9375pt x 1334.9875pt>
 File: figs/posenc-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/posenc-eps-converted-to.pdf>
 Package luatex.def Info: figs/posenc-eps-converted-to.pdf  used on input line 2
-039.
+100.
 (luatex.def)             Requested size: 230.46739pt x 291.92595pt.
-<figs/pos-embedding-transformer.png, id=1298, 284.39583pt x 201.75375pt>
+<figs/pos-embedding-transformer.png, id=2099, 284.39583pt x 201.75375pt>
 File: figs/pos-embedding-transformer.png Graphic file (type png)
 <use figs/pos-embedding-transformer.png>
 Package luatex.def Info: figs/pos-embedding-transformer.png  used on input line
- 2039.
+ 2100.
 (luatex.def)             Requested size: 230.46739pt x 163.4966pt.
 
-Overfull \vbox (256.89284pt too high) detected at line 2039
+Overfull \vbox (256.89284pt too high) detected at line 2100
  []
 
-[126
+[194
 
 <./figs/posenc-eps-converted-to.pdf><./figs/pos-embedding-transformer.png>]
-<figs/bert_vs_gpt_vs_transformer.png, id=1312, 722.7pt x 429.605pt>
+<figs/bert_vs_gpt_vs_transformer.png, id=2113, 722.7pt x 429.605pt>
 File: figs/bert_vs_gpt_vs_transformer.png Graphic file (type png)
 <use figs/bert_vs_gpt_vs_transformer.png>
 Package luatex.def Info: figs/bert_vs_gpt_vs_transformer.png  used on input lin
-e 2044.
+e 2105.
 (luatex.def)             Requested size: 245.83282pt x 146.13586pt.
-[127
+[195
 
 <./figs/bert_vs_gpt_vs_transformer.png>]
 Package epstopdf Info: Source file: <figs/bidir-transformer.eps>
@@ -2383,16 +3062,16 @@ f>
 (epstopdf)                    size: 89509 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/bidir-transform
 er-eps-converted-to.pdf figs/bidir-transformer.eps>
-(epstopdf)             \includegraphics on input line 2049.
+(epstopdf)             \includegraphics on input line 2110.
 Package epstopdf Info: Output file is already uptodate.
-<figs/bidir-transformer-eps-converted-to.pdf, id=1321, 975.645pt x 1724.4425pt>
+<figs/bidir-transformer-eps-converted-to.pdf, id=2122, 975.645pt x 1724.4425pt>
 
 File: figs/bidir-transformer-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/bidir-transformer-eps-converted-to.pdf>
 Package luatex.def Info: figs/bidir-transformer-eps-converted-to.pdf  used on i
-nput line 2049.
+nput line 2110.
 (luatex.def)             Requested size: 102.72116pt x 181.57684pt.
- [128
+ [196
 
 <./figs/bidir-transformer-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/causal-transformer.eps>
@@ -2404,15 +3083,15 @@ df>
 (epstopdf)                    size: 83761 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/causal-transfor
 mer-eps-converted-to.pdf figs/causal-transformer.eps>
-(epstopdf)             \includegraphics on input line 2054.
+(epstopdf)             \includegraphics on input line 2115.
 Package epstopdf Info: Output file is already uptodate.
-<figs/causal-transformer-eps-converted-to.pdf, id=1334, 955.57pt x 1714.405pt>
+<figs/causal-transformer-eps-converted-to.pdf, id=2135, 955.57pt x 1714.405pt>
 File: figs/causal-transformer-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/causal-transformer-eps-converted-to.pdf>
 Package luatex.def Info: figs/causal-transformer-eps-converted-to.pdf  used on 
-input line 2054.
+input line 2115.
 (luatex.def)             Requested size: 108.42287pt x 194.54745pt.
- [129
+ [197
 
 <./figs/causal-transformer-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <figs/xform-encoder-decoder.eps>
@@ -2424,86 +3103,197 @@ o.pdf>
 (epstopdf)                    size: 162260 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=figs/xform-encoder-d
 ecoder-eps-converted-to.pdf figs/xform-encoder-decoder.eps>
-(epstopdf)             \includegraphics on input line 2059.
+(epstopdf)             \includegraphics on input line 2120.
 Package epstopdf Info: Output file is already uptodate.
-<figs/xform-encoder-decoder-eps-converted-to.pdf, id=1347, 2236.355pt x 1895.08
+<figs/xform-encoder-decoder-eps-converted-to.pdf, id=2148, 2236.355pt x 1895.08
 pt>
 File: figs/xform-encoder-decoder-eps-converted-to.pdf Graphic file (type pdf)
 <use figs/xform-encoder-decoder-eps-converted-to.pdf>
 Package luatex.def Info: figs/xform-encoder-decoder-eps-converted-to.pdf  used 
-on input line 2059.
+on input line 2120.
 (luatex.def)             Requested size: 229.55205pt x 194.54745pt.
 
-[130
+[198
 
 <./figs/xform-encoder-decoder-eps-converted-to.pdf>]
-<figs/Transformer-Model-Architecture.png, id=1360, 853.1875pt x 569.12625pt>
+<figs/Transformer-Model-Architecture.png, id=2161, 853.1875pt x 569.12625pt>
 File: figs/Transformer-Model-Architecture.png Graphic file (type png)
 <use figs/Transformer-Model-Architecture.png>
 Package luatex.def Info: figs/Transformer-Model-Architecture.png  used on input
- line 2064.
+ line 2125.
 (luatex.def)             Requested size: 291.65517pt x 194.54745pt.
- [131
+ [199
 
-<./figs/Transformer-Model-Architecture.png>] [132
+<./figs/Transformer-Model-Architecture.png>] [200
 
-] [133
+] [201
+
+] [202
 
 ]
-<figs/transfer-learning-families.png, id=1389, 602.25pt x 489.83pt>
+<figs/transfer-learning-families.png, id=2199, 602.25pt x 489.83pt>
 File: figs/transfer-learning-families.png Graphic file (type png)
 <use figs/transfer-learning-families.png>
 Package luatex.def Info: figs/transfer-learning-families.png  used on input lin
-e 2106.
+e 2175.
 (luatex.def)             Requested size: 261.19826pt x 212.44649pt.
- [134
+ [203
 
 <./figs/transfer-learning-families.png>]
-<figs/fine-tuning.png, id=1399, 722.7pt x 404.51125pt>
+<figs/fine-tuning.png, id=2209, 722.7pt x 404.51125pt>
 File: figs/fine-tuning.png Graphic file (type png)
 <use figs/fine-tuning.png>
-Package luatex.def Info: figs/fine-tuning.png  used on input line 2115.
+Package luatex.def Info: figs/fine-tuning.png  used on input line 2184.
 (luatex.def)             Requested size: 215.10196pt x 120.3976pt.
- [135
+ [204
 
 <./figs/fine-tuning.png>]
-<figs/feature-extraction-transfer-learning.png, id=1408, 1686.3pt x 843.15pt>
+<figs/feature-extraction-transfer-learning.png, id=2218, 1686.3pt x 843.15pt>
 File: figs/feature-extraction-transfer-learning.png Graphic file (type png)
 <use figs/feature-extraction-transfer-learning.png>
 Package luatex.def Info: figs/feature-extraction-transfer-learning.png  used on
- input line 2125.
+ input line 2194.
 (luatex.def)             Requested size: 215.10196pt x 107.542pt.
- [136
+ [205
 
 <./figs/feature-extraction-transfer-learning.png>]
-<figs/scaling-laws-kaplan.png, id=1417, 1461.46pt x 608.2725pt>
+<figs/scaling-laws-kaplan.png, id=2227, 1461.46pt x 608.2725pt>
 File: figs/scaling-laws-kaplan.png Graphic file (type png)
 <use figs/scaling-laws-kaplan.png>
-Package luatex.def Info: figs/scaling-laws-kaplan.png  used on input line 2138.
+Package luatex.def Info: figs/scaling-laws-kaplan.png  used on input line 2207.
 
 (luatex.def)             Requested size: 307.28987pt x 127.8895pt.
- [137
+ [206
 
-<./figs/scaling-laws-kaplan.png>] [138
+<./figs/scaling-laws-kaplan.png>] [207
 
-] [139
+] [208
 
-] [140
-
-]) [141
+] [209
 
 ]
-\tf@nav=\write6
+[210
 
-\openout6 = main-ensai-lecture-nlp.nav
-\tf@toc=\write7
+]) (./part-4-usages.tex [211
 
-\openout7 = main-ensai-lecture-nlp.toc
-\tf@snm=\write8
+] [212
 
-\openout8 = main-ensai-lecture-nlp.snm
+] [213
 
-(./main-ensai-lecture-nlp.aux)
+]
+<figs/sentiment-analysis.png, id=2292, 911.405pt x 721.69624pt>
+File: figs/sentiment-analysis.png Graphic file (type png)
+<use figs/sentiment-analysis.png>
+Package luatex.def Info: figs/sentiment-analysis.png  used on input line 27.
+(luatex.def)             Requested size: 307.28987pt x 243.32521pt.
+
+Overfull \vbox (28.14404pt too high) detected at line 27
+ []
+
+[214
+
+<./figs/sentiment-analysis.png>] [215
+
+]
+<figs/entity-linking.png, id=2310, 416.55624pt x 121.45375pt>
+File: figs/entity-linking.png Graphic file (type png)
+<use figs/entity-linking.png>
+Package luatex.def Info: figs/entity-linking.png  used on input line 51.
+(luatex.def)             Requested size: 215.10196pt x 62.71707pt.
+ [216
+
+<./figs/entity-linking.png>]
+[217
+
+]
+<figs/transformer-relation-extraction.png, id=2328, 204.765pt x 136.3494pt>
+File: figs/transformer-relation-extraction.png Graphic file (type png)
+<use figs/transformer-relation-extraction.png>
+Package luatex.def Info: figs/transformer-relation-extraction.png  used on inpu
+t line 74.
+(luatex.def)             Requested size: 307.28987pt x 204.63174pt.
+ [218
+
+<./figs/transformer-relation-extraction.png>] [219
+
+]
+<figs/turingtest.png, id=2346, 237.88875pt x 313.9228pt>
+File: figs/turingtest.png Graphic file (type png)
+<use figs/turingtest.png>
+Package luatex.def Info: figs/turingtest.png  used on input line 99.
+(luatex.def)             Requested size: 107.55333pt x 141.92976pt.
+
+Overfull \vbox (7.19499pt too high) detected at line 99
+ []
+
+[220
+
+<./figs/turingtest.png>]
+\openout4 = main-ensai-lecture-nlp.vrb
+ (./main-ensai-lecture-nlp.vrb) [221
+
+]
+<figs/gpt-playground.png, id=2367, 3314.63344pt x 1740.5025pt>
+File: figs/gpt-playground.png Graphic file (type png)
+<use figs/gpt-playground.png>
+Package luatex.def Info: figs/gpt-playground.png  used on input line 119.
+(luatex.def)             Requested size: 307.28987pt x 161.3392pt.
+ [222
+
+<./figs/gpt-playground.png>]
+Package epstopdf Info: Source file: <figs/slot-filling.eps>
+(epstopdf)                    date: 2026-11-26 16:57:07
+(epstopdf)                    size: 5088319 bytes
+(epstopdf)             Output file: <figs/slot-filling-eps-converted-to.pdf>
+(epstopdf)                    date: 2026-12-07 12:24:21
+(epstopdf)                    size: 160509 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=figs/slot-filling-ep
+s-converted-to.pdf figs/slot-filling.eps>
+(epstopdf)             \includegraphics on input line 134.
+Package epstopdf Info: Output file is already uptodate.
+<figs/slot-filling-eps-converted-to.pdf, id=2377, 469.755pt x 278.03876pt>
+File: figs/slot-filling-eps-converted-to.pdf Graphic file (type pdf)
+<use figs/slot-filling-eps-converted-to.pdf>
+Package luatex.def Info: figs/slot-filling-eps-converted-to.pdf  used on input 
+line 134.
+(luatex.def)             Requested size: 215.10196pt x 127.3139pt.
+
+Overfull \vbox (3.97325pt too high) detected at line 134
+ []
+
+[223
+
+<./figs/slot-filling-eps-converted-to.pdf>] [224
+
+] [225
+
+] [226
+
+]
+<figs/bertopic.png, id=2414, 1104.125pt x 979.66pt>
+File: figs/bertopic.png Graphic file (type png)
+<use figs/bertopic.png>
+Package luatex.def Info: figs/bertopic.png  used on input line 163.
+(luatex.def)             Requested size: 215.10196pt x 190.84607pt.
+ [227
+
+<./figs/bertopic.png>] [228
+
+] [229
+
+]) [230
+
+]
+\tf@nav=\write7
+
+\openout7 = main-ensai-lecture-nlp.nav
+\tf@toc=\write8
+
+\openout8 = main-ensai-lecture-nlp.toc
+\tf@snm=\write9
+
+\openout9 = main-ensai-lecture-nlp.snm
+ (./main-ensai-lecture-nlp.aux)
  ***********
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
@@ -2513,55 +3303,57 @@ L3 programming layer <2026-09-09>
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 
-Package rerunfilecheck Warning: File `main-ensai-lecture-nlp.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
+LaTeX Warning: There were undefined references.
 
-Package rerunfilecheck Info: Checksums for `main-ensai-lecture-nlp.out':
-(rerunfilecheck)             Before: <no file>
-(rerunfilecheck)             After:  696E7FA43044BDDFCC8D90B5B2B5CAFD;2373.
+Package rerunfilecheck Info: File `main-ensai-lecture-nlp.out' has not changed.
+
+(rerunfilecheck)             Checksum: 411B174C53895D6268E60064979F2547;3273.
 )
 
 Here is how much of LuaTeX's memory you used:
- 30890 strings out of 475522
- 381554,1373583 words of node,token memory allocated
- 1668 words of node memory still in use:
-   20 hlist, 8 vlist, 3 rule, 1 disc, 2 local_par, 31 glue, 14 kern, 10 penalty,
- 21 glyph, 102 attribute, 62 glue_spec, 102 attribute_list, 4 write, 7 pdf_actio
-n, 16 pdf_colorstack nodes
-   avail lists: 1:1,2:5103,3:503,4:344,5:10414,6:59,7:13607,8:60,9:20486,10:28,1
-1:1141
- 52497 multiletter control sequences out of 65536+600000
- 95 fonts using 7409071 bytes
- 128i,15n,116p,397b,977s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 37277 strings out of 475522
+ 381555,1648299 words of node,token memory allocated
+ 2622 words of node memory still in use:
+   44 hlist, 8 vlist, 15 rule, 1 disc, 2 local_par, 31 glue, 14 kern, 10 penalty
+, 21 glyph, 192 attribute, 62 glue_spec, 192 attribute_list, 4 write, 24 pdf_lit
+eral, 24 pdf_action, 40 pdf_colorstack nodes
+   avail lists: 1:2,2:5107,3:1185,4:609,5:10394,6:106,7:14004,8:60,9:20492,10:31
+,11:1141
+ 58384 multiletter control sequences out of 65536+600000
+ 115 fonts using 13981103 bytes
+ 128i,15n,116p,1912b,1238s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/users/cyrie/appdata/local/programs/miktex/fonts/opentype/public/lm/lmroman8-
 regular.otf><c:/users/cyrie/appdata/local/programs/miktex/fonts/opentype/public/
 lm/lmromandemi10-regular.otf><c:/users/cyrie/appdata/local/programs/miktex/fonts
-/opentype/public/lm/lmroman10-regular.otf><c:/users/cyrie/appdata/local/programs
-/miktex/fonts/opentype/public/lm/lmmono10-regular.otf><./fonts/neue-machina/Neue
-Machina-Ultrabold.otf><./fonts/Inclusive-Sans/static/InclusiveSans-Italic.ttf><.
-/fonts/Inclusive-Sans/static/InclusiveSans-Bold.ttf><./fonts/Inclusive-Sans/stat
-ic/InclusiveSans-Regular.ttf><./fonts/neue-machina/NeueMachina-Regular.otf><C:/U
-sers/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.p
-fb><C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
-cmmi10.pfb><C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsf
-onts/cm/cmmi5.pfb><C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/publ
-ic/amsfonts/cm/cmmi6.pfb><C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fonts/typ
-e1/public/amsfonts/cm/cmmi7.pfb><C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fo
-nts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/cyrie/AppData/Local/Programs/Mi
-KTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/cyrie/AppData/Local/Prog
-rams/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/cyrie/AppData/Loca
-l/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/cyrie/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/cyrie/
-AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/User
-s/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><
-C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy
-8.pfb><C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/
-cm/cmtt10.pfb><C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/public/a
-msfonts/symbols/msbm10.pfb>
-Output written on main-ensai-lecture-nlp.pdf (141 pages, 8979421 bytes).
+/opentype/public/lm/lmmono10-italic.otf><c:/users/cyrie/appdata/local/programs/m
+iktex/fonts/opentype/public/lm/lmroman10-regular.otf><c:/users/cyrie/appdata/loc
+al/programs/miktex/fonts/opentype/public/lm/lmmono10-regular.otf><C:/WINDOWS/Fon
+ts/arial.ttf><c:/users/cyrie/appdata/local/programs/miktex/fonts/opentype/public
+/lm/lmmono8-regular.otf><c:/users/cyrie/appdata/local/programs/miktex/fonts/open
+type/public/lm/lmmonolt10-bold.otf><./fonts/neue-machina/NeueMachina-Ultrabold.o
+tf><./fonts/Inclusive-Sans/static/InclusiveSans-Italic.ttf><./fonts/Inclusive-Sa
+ns/static/InclusiveSans-Bold.ttf><./fonts/Inclusive-Sans/static/InclusiveSans-Re
+gular.ttf><./fonts/neue-machina/NeueMachina-Regular.otf><C:/Users/cyrie/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/cyrie/
+AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/User
+s/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi5.pfb><
+C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi
+6.pfb><C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/
+cm/cmmi7.pfb><C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/public/am
+sfonts/cm/cmmi8.pfb><C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/pu
+blic/amsfonts/cm/cmr10.pfb><C:/Users/cyrie/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/amsfonts/cm/cmr6.pfb><C:/Users/cyrie/AppData/Local/Programs/MiKTeX/f
+onts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/cyrie/AppData/Local/Programs/Mi
+KTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/cyrie/AppData/Local/Progr
+ams/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/cyrie/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/cyrie/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/cyr
+ie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt8.pfb><C:/Us
+ers/cyrie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm
+10.pfb>
+Output written on main-ensai-lecture-nlp.pdf (230 pages, 12339116 bytes).
 
-PDF statistics: 1588 PDF objects out of 1728 (max. 8388607)
- 294 named destinations out of 1000 (max. 1048576)
- 16 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 2608 PDF objects out of 2984 (max. 8388607)
+ 489 named destinations out of 1000 (max. 1048576)
+ 392 words of extra memory for PDF output out of 10000 (max. 100000000)
 

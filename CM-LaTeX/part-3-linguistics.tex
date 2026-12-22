@@ -107,6 +107,15 @@
   \end{block}
 \end{frame}
 
+\begin{frame}{Summary: Levels of Language and Lexical Units}
+  \begin{alertblock}{Takeaway}
+    \begin{itemize}
+      \item Language = phonological, graphical, lexical, morphological, syntactic, semantic, and pragmatic levels.
+      \item Because "word" is ambiguous, linguistics and NLP distinguish tokens, lexemes, wordforms, morphemes, lemmas, stems, and parts of speech.
+      \item Morphology forms words through inflection, derivation, and composition. This allows stemming, lemmatization, and POS tagging.
+    \end{itemize}
+  \end{alertblock}
+\end{frame}
 
 % ----------------------------------------------------------------------
 \subsection{Semantics vs. the rest: the story of context}
@@ -225,9 +234,19 @@
   \end{itemize}
 \end{frame}
 
+\begin{frame}{Semantics and Context}
+  \begin{alertblock}{Takeaway}
+    \begin{itemize}
+      \item Interpreting language includes reference, figurative language, common sense, and context.
+      \item Syntax, semantics, and pragmatics interact across linguistic levels to resolve ambiguity.
 
+    \end{itemize}
+  \end{alertblock}
+\end{frame}
 % ----------------------------------------------------------------------
-\subsection{Grammar: parsing}
+\subsection{Grammar: parsing, tagging and applications}
+
+\subsubsection{Syntactic parsing}
 
 \begin{frame}{Representing the syntactic level}
   % Parsing
@@ -260,7 +279,7 @@
 
 
 % ----------------------------------------------------------------------
-\subsection{Grammar: why tag ?}
+\subsubsection{Why tag ?}
 
 \begin{frame}{Tagging solves (almost) everything}
   % Tagging
@@ -382,7 +401,7 @@
 
 
 % ----------------------------------------------------------------------
-\subsection{Grammar: where tags come from}
+\subsubsection{Where tags come from}
 
 \begin{frame}{\href{https://www.ling.upenn.edu/courses/Fall_2003/ling001/penn_treebank_pos.html}{Penn Treebank Tagset (POS)}}
 
@@ -443,9 +462,29 @@
 
 \end{frame}
 
+\begin{frame}{Syntactic Parsing}
+  \begin{alertblock}{Takeaway}
+    \begin{itemize}
+      \item Syntactic parsing = expose sentence structure.
+      \item Parsing includes constituency (phrase structure) or dependency grammars.
+      \item Practical parsing tools (such as MALT, Stanford CoreNLP, and spaCy) extract grammatical relations across languages.
+    \end{itemize}
+  \end{alertblock}
+\end{frame}
+
+
+\begin{frame}{Sequence Tagging}
+  \begin{alertblock}{Takeaway}
+    \begin{itemize}
+      \item Assigning per-token labels : tasks like sentence segmentation, POS tagging, and dependency labeling become just matter of tagging.
+      \item IOB tagging represents spans for entities, chunks, slots
+      \item  POS tags helps filtering and feature selection
+    \end{itemize}
+  \end{alertblock}
+\end{frame}
 
 % ----------------------------------------------------------------------
-\subsection{Grammar: modeling approaches, from rules to neural nets}
+\subsubsection{Modeling approaches to tagging}
 
 \begin{frame}{Rule-Based Tagging}
 
@@ -587,17 +626,19 @@ Modern taggers use embeddings, CNNs/BiLSTMs or
 \end{frame}
 
 
-% ----------------------------------------------------------------------
-\subsection{Application: simplifying text for an RL model}
-
-% Notes: Application: simplifier pour modele RL (phrase / txt en CM interactif) + kahoot
-\begin{frame}{TBD: Application: simplify a sentence / text for an RL model (interactive)}
-  \centering
-  \vfill
-  {\Huge TBD}
-  \vfill
+\begin{frame}{Tagsets and Tagging }
+  \begin{alertblock}{Takeaway}
+    \begin{itemize}
+      \item Human-annotated corpora like the Penn Treebank and Stanford tagsets established foundational POS and dependency labels.
+      \item Universal Dependencies standardizes cross-linguistic tagging via coarse UPOS tags alongside language-specific XPOS tags.
+    \end{itemize}
+    
+    \begin{itemize}
+      \item Tagging evolved from hand-crafted rules and generative HMMs to discriminative MEMMs and CRFs.
+      \item Modern neural taggers use RNNs, BiRNNs, CNNs, and transformers to learn contextual representations end to end.
+    \end{itemize}
+  \end{alertblock}
 \end{frame}
-
 
 % ======================================================================
 % Supplementary Material
